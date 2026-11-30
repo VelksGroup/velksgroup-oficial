@@ -17,7 +17,8 @@ import { localizedPath, type PageId } from './routes';
 import { faqMeta } from './faqMetadata';
 import { aboutMeta } from './aboutMetadata';
 import { velksProfiles } from './velksProfiles';
-import { siteLegalDocument, siteZaaskCopy, zaaskPreferenceKey } from './siteLegalContent';
+import { siteLegalDocument } from './siteLegalContent';
+import { zaaskWidgetPath, zaaskWidgetUrl } from './zaaskWidget';
 
 const desktopFooter = '(min-width: 64rem)';
 const LegalProviderDetails = lazy(() => import('./LegalProviderDetails'));
@@ -139,21 +140,6 @@ export function LabTrustFooter({ locale, light, release = false, privacyRequest 
   const [root, setRoot] = useState<ShadowRoot | null>(null);
   const [documentType, setDocumentType] = useState<LegalDocumentType | null>(null);
   const [demoContact, setDemoContact] = useState(false);
-  const [zaaskAllowed, setZaaskAllowed] = useState(false);
-  const zaaskCopy = siteZaaskCopy(locale);
-
-  useEffect(() => {
-    try { setZaaskAllowed(localStorage.getItem(zaaskPreferenceKey) === 'allow'); } catch { /* Leave the badge disabled. */ }
-  }, []);
-
-  function updateZaaskPreference(allow: boolean) {
-    setZaaskAllowed(allow);
-    try {
-      if (allow) localStorage.setItem(zaaskPreferenceKey, 'allow');
-      else localStorage.removeItem(zaaskPreferenceKey);
-    } catch { /* Apply the selection in this tab. */ }
-  }
-
   useLayoutEffect(() => {
     const element = host.current;
     if (element) setRoot(element.shadowRoot ?? element.attachShadow({ mode: 'open' }));
@@ -202,10 +188,11 @@ export function LabTrustFooter({ locale, light, release = false, privacyRequest 
             brandMark={<BrandEmblem className="lab-footer-brand-mark" />}
             trustBadge={(
               <a className="lab-footer-zaask" href={velksProfiles.zaask} target="_blank" rel="noopener noreferrer">
-                {zaaskAllowed ? (
-                  <img src="https://www.zaask.pt/widget?user=1097706&widget=pro-findme" width={141} height={45}
+                <picture>
+                  <source srcSet={zaaskWidgetPath} />
+                  <img src={zaaskWidgetUrl} width={141} height={45}
                     decoding="async" fetchPriority="low" alt={zaaskProfileAlt[locale]} />
-                ) : 'Zaask'}
+                </picture>
               </a>
             )}
             extraPaymentMark={<img className="lab-footer-mb-way" src="/payment-icons/mb-way.svg" width="80" height="39" alt="MB WAY" />}
@@ -231,10 +218,7 @@ export function LabTrustFooter({ locale, light, release = false, privacyRequest 
               className="footer-legal-dialog glass-premium max-w-2xl w-full max-h-[85vh] overflow-y-auto rounded-3xl border border-gold/30 p-6 md:p-8 flex flex-col gap-6">
               <LegalDialogBody language={language} type={documentType} onClose={closeDocument} document={siteLegalDocument(locale, documentType)}>
                 {documentType === 'legal' && <Suspense fallback={null}><LegalProviderDetails locale={locale} /></Suspense>}
-                {documentType === 'cookies' && <label className="lab-footer-zaask-preference">
-                  <input type="checkbox" checked={zaaskAllowed} onChange={event => updateZaaskPreference(event.currentTarget.checked)} />
-                  <span>{zaaskCopy.preference}</span>
-                </label>}
+
               </LegalDialogBody>
             </dialog>
           )}

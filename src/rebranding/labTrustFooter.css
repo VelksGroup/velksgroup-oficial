@@ -71,15 +71,6 @@
   object-fit: contain;
 }
 
-.lab-footer-zaask-preference {
-  display: flex;
-  gap: .625rem;
-  align-items: center;
-  width: fit-content;
-  color: var(--footer-text, inherit);
-}
-.lab-footer-zaask-preference input { accent-color: #b9862f; }
-
 .lab-footer-mb-way {
   box-sizing: content-box;
   width: 76px;

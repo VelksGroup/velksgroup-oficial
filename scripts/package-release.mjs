@@ -34,7 +34,7 @@ for (const locale of ['pt','en','fr','es']) {
   // The read-only function handles the index and its search, category and pagination parameters.
   await rm(join(site,locale,'blog','index.html'));
 }
-for (const [entry,outfile] of [['release/proxy.ts','proxy.ts'],['release/insights.ts','api/insights.js']]) {
+for (const [entry,outfile] of [['release/proxy.ts','proxy.ts'],['release/insights.ts','api/insights.js'],['api/zaask-widget.ts','api/zaask-widget.js']]) {
   await build({entryPoints:[entry],outfile:join(folder,outfile),bundle:true,platform:'node',target:'node24',format:'esm',legalComments:'none'});
 }
 const config = JSON.parse(await readFile('vercel.json','utf8'));

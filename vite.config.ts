@@ -9,6 +9,8 @@ import { localeRedirect } from './src/rebranding/localeRedirect';
 import { resolveRoute } from './src/rebranding/routes';
 import { headFor } from './src/rebranding/routeMetadata';
 import { themeBootstrap } from './src/rebranding/theme';
+import { zaaskWidgetPath } from './src/rebranding/zaaskWidget';
+import zaaskWidget from './api/zaask-widget';
 import { createEditorialHandler, isEditorialPath } from './server/editorial/handler';
 import { localStore, previewSeedStore } from './server/editorial/store';
 import type { Shells } from './server/editorial/document';
@@ -91,9 +93,11 @@ function isolatePreview(release: boolean): Plugin {
   return {
     name: 'velks-preview-isolation',
     configureServer(server) {
+      server.middlewares.use(zaaskWidgetPath, zaaskWidget);
       server.middlewares.use(labRoutes(true, release));
     },
     configurePreviewServer(server) {
+      server.middlewares.use(zaaskWidgetPath, zaaskWidget);
       server.middlewares.use(editorialPreview(server.config.root,release));
       server.middlewares.use(labRoutes(false, release));
     },
