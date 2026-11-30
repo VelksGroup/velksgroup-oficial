@@ -200,16 +200,13 @@ export function LabTrustFooter({ locale, light, release = false, privacyRequest 
             ) : undefined}
             legalNavigation={<slot name="legal-knowledge" />}
             brandMark={<BrandEmblem className="lab-footer-brand-mark" />}
-            trustBadge={zaaskAllowed ? (
+            trustBadge={(
               <a className="lab-footer-zaask" href={velksProfiles.zaask} target="_blank" rel="noopener noreferrer">
-                <img src="https://www.zaask.pt/widget?user=1097706&widget=pro-findme" width={141} height={45}
-                  decoding="async" fetchPriority="low" alt={zaaskProfileAlt[locale]} />
+                {zaaskAllowed ? (
+                  <img src="https://www.zaask.pt/widget?user=1097706&widget=pro-findme" width={141} height={45}
+                    decoding="async" fetchPriority="low" alt={zaaskProfileAlt[locale]} />
+                ) : 'Zaask'}
               </a>
-            ) : (
-              <div className="lab-footer-zaask lab-footer-zaask-options">
-                <button type="button" onClick={() => setDocumentType('cookies')}>{zaaskCopy.load}</button>
-                <a href={velksProfiles.zaask} target="_blank" rel="noopener noreferrer">{zaaskCopy.profile}</a>
-              </div>
             )}
             extraPaymentMark={<img className="lab-footer-mb-way" src="/payment-icons/mb-way.svg" width="80" height="39" alt="MB WAY" />}
             cardMark={<CardMark />}

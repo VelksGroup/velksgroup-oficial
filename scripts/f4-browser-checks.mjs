@@ -102,22 +102,37 @@ export async function runReleaseAudit({send,call,evaluate,until,go,click,screens
         await until('!!document.querySelector(".lab-footer-faq-link")?.assignedSlot','FAQ is placed with legal navigation');
         const footer=await call(()=>{
           const root=document.querySelector('#rodape').shadowRoot;
-          const badge=root.querySelector('.lab-footer-zaask a');
+          const badge=root.querySelector('a.lab-footer-zaask');
           const links=[...root.querySelectorAll('a')].map(a=>a.href);
           const legal=[...root.querySelectorAll('.footer-legal button')];
-          return {profile:badge.href,target:badge.target,widget:badge.querySelector('img')?.src,links,legal:legal.length};
+          return {profile:badge.href,target:badge.target,widget:badge.querySelector('img')?.src,text:badge.textContent.trim(),afterLinkedIn:badge.previousElementSibling?.href?.includes('linkedin.com/company/'),links,legal:legal.length};
         });
         assert.equal(footer.profile,'https://www.zaask.pt/user/grupovelks');
         assert.equal(footer.target,'_blank');
         assert.equal(footer.widget,undefined,suffix+' no Zaask image before consent');
-        await call(()=>document.querySelector('#rodape').shadowRoot.querySelector('.lab-footer-zaask-options button').click());
+        assert.equal(footer.text,'Zaask');
+        assert.equal(footer.afterLinkedIn,true);
+        assert.equal(await evaluate('performance.getEntriesByType("resource").some(r=>r.name.startsWith("https://www.zaask.pt/widget?"))'),false);
+        await call(()=>document.querySelector('#rodape').shadowRoot.querySelectorAll('.footer-legal button')[1].click());
         const footerRoot='document.querySelector("#rodape").shadowRoot';
         const preference=footerRoot+'.querySelector(".lab-footer-zaask-preference input")';
         const widget=footerRoot+'.querySelector(".lab-footer-zaask img")';
         await until(preference+' && !'+preference+'.checked','Zaask preference starts disabled');
         await evaluate(preference+'.click()');
         await until(widget+'?.src==="https://www.zaask.pt/widget?user=1097706&widget=pro-findme"','Zaask badge loads with consent');
+        const dimensions=await evaluate('['+widget+'.width,'+widget+'.height]');
+        assert.deepEqual(dimensions,[141,45]);
         assert.equal(await evaluate('localStorage.getItem("velks-zaask-consent")'),'allow');
+        if (proof && process.env.VELKS_ZAASK_VISUAL === '1') {
+          await until(widget + '?.complete && ' + widget + '.naturalWidth > 0', 'official Zaask image renders');
+          await send('Input.dispatchKeyEvent',{type:'rawKeyDown',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
+          await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
+          await until('!' + footerRoot + '.querySelector(".footer-legal-dialog")?.open','cookie settings close for capture');
+          await evaluate(widget + '.scrollIntoView({block:"center",behavior:"instant"})');
+          await screenshot('zaask-' + suffix);
+          await call(()=>document.querySelector('#rodape').shadowRoot.querySelectorAll('.footer-legal button')[1].click());
+          await until(preference + '?.checked','saved consent appears in cookie settings');
+        }
         await evaluate(preference+'.click()');
         await until('!'+widget,'Zaask badge removed after withdrawal');
         assert.equal(await evaluate('localStorage.getItem("velks-zaask-consent")'),null);

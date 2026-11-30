@@ -10,7 +10,7 @@ type SiteLegalCopy = {
   cookies: LegalSection[];
   terms: LegalSection;
   legal: LegalSection;
-  zaask: { load: string; profile: string; preference: string };
+  zaask: { preference: string };
 };
 
 const contact = velksContacts.email;
@@ -58,7 +58,7 @@ const copy: Record<Locale, SiteLegalCopy> = {
       'Lucca Farias Gagliardi é o prestador efetivo deste site, trabalhador independente estabelecido em Viseu, Portugal, que opera sob a marca VELKS Group. Contacto público: ' + contact + '.',
       'VELKS Group é a marca comercial apresentada neste website. As partes, a faturação e as condições aplicáveis a cada serviço são indicadas na proposta e na documentação contratual.',
     ] },
-    zaask: { load: 'Preferências do selo Zaask', profile: 'Perfil na Zaask', preference: 'Carregar o selo externo Zaask' },
+    zaask: { preference: 'Carregar o selo externo Zaask' },
   },
   en: {
     privacy: [
@@ -96,7 +96,7 @@ const copy: Record<Locale, SiteLegalCopy> = {
       'Lucca Farias Gagliardi operates this site as a self-employed professional established in Viseu, Portugal, under the VELKS Group trading name. Public contact: ' + contact + '.',
       'VELKS Group is the trading brand shown on this website. Each service proposal and its contractual documentation identify the parties, invoicing arrangements and applicable terms.',
     ] },
-    zaask: { load: 'Zaask badge settings', profile: 'Zaask profile', preference: 'Load the external Zaask badge' },
+    zaask: { preference: 'Load the external Zaask badge' },
   },
   fr: {
     privacy: [
@@ -134,7 +134,7 @@ const copy: Record<Locale, SiteLegalCopy> = {
       'Lucca Farias Gagliardi exploite ce site en tant que travailleur indépendant établi à Viseu, au Portugal, sous le nom commercial VELKS Group. Contact public : ' + contact + '.',
       'VELKS Group est la marque commerciale présentée sur ce site. Le devis et la documentation contractuelle indiquent les parties, les modalités de facturation et les conditions de chaque prestation.',
     ] },
-    zaask: { load: 'Préférences du badge Zaask', profile: 'Profil Zaask', preference: 'Charger le badge externe Zaask' },
+    zaask: { preference: 'Charger le badge externe Zaask' },
   },
   es: {
     privacy: [
@@ -172,7 +172,7 @@ const copy: Record<Locale, SiteLegalCopy> = {
       'Lucca Farias Gagliardi presta los servicios de este sitio como trabajador autónomo establecido en Viseu, Portugal, bajo la marca VELKS Group. Contacto público: ' + contact + '.',
       'VELKS Group es la marca comercial que se presenta en este sitio. La propuesta y la documentación contractual identifican a las partes, la facturación y las condiciones de cada servicio.',
     ] },
-    zaask: { load: 'Preferencias del sello Zaask', profile: 'Perfil en Zaask', preference: 'Cargar el sello externo de Zaask' },
+    zaask: { preference: 'Cargar el sello externo de Zaask' },
   },
 };
 
