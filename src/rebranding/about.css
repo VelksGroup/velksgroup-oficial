@@ -229,6 +229,12 @@
   .about-presence { grid-template-columns: 1fr; }
 }
 @media (max-width: 570px) {
+  .about-hero {
+    padding-block-start: clamp(20px, 3.2svh, 29px);
+    row-gap: clamp(13px, 3.5vw, 17px);
+  }
+  .about-hero-copy > p { margin-block: 15px 17px; }
+  .about-hero .about-portrait { max-width: min(100%, max(280px, 47svh)); }
   .about-timeline { grid-template-columns: 1fr; border-block-start: 0; border-inline-start: 1px solid var(--about-rule); gap: 21px; }
   .about-timeline li { padding: 0 0 0 14px; }
   .about-timeline li::before { inset: 9px auto auto -4px; }
