@@ -195,7 +195,7 @@ export function LabTrustFooter({ locale, light, release = false, privacyRequest 
                 </picture>
               </a>
             )}
-            extraPaymentMark={<img className="lab-footer-mb-way" src="/payment-icons/mb-way.svg" width="80" height="39" alt="MB WAY" />}
+            extraPaymentMark={<img className="lab-footer-mb-way" src={light ? "/payment-icons/mb-way.svg" : "/payment-icons/mb-way-dark.svg"} width="80" height="39" alt="MB WAY" />}
             cardMark={<CardMark />}
             commercialContacts={<CommercialContacts locale={locale} />}
             officeDetails={<OfficeDetails locale={locale} />}

@@ -80,6 +80,10 @@
   background: #f5f3ee;
 }
 .lab-footer-mb-way { background: transparent; }
+:host([data-footer-theme='dark']) .lab-footer-mb-way {
+  aspect-ratio: 143.2 / 69.57;
+  object-fit: contain;
+}
 
 @media (width < 48rem) {
   [data-extra-payment] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
