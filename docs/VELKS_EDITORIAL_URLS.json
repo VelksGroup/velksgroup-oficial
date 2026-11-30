@@ -1,0 +1,892 @@
+{
+  "index": {
+    "pt-PT": "/rebranding-preview/pt/blog/",
+    "en": "/rebranding-preview/en/blog/",
+    "fr": "/rebranding-preview/fr/blog/",
+    "es": "/rebranding-preview/es/blog/"
+  },
+  "articles": [
+    {
+      "groupId": "website-social",
+      "locale": "pt-PT",
+      "title": "Website ou redes sociais: de que precisa realmente a sua empresa?",
+      "preview": "/rebranding-preview/pt/blog/website-ou-redes-sociais/",
+      "candidate": "/pt/blog/website-ou-redes-sociais/"
+    },
+    {
+      "groupId": "website-social",
+      "locale": "en",
+      "title": "Website or social media: what does your business really need?",
+      "preview": "/rebranding-preview/en/blog/website-or-social-media/",
+      "candidate": "/en/blog/website-or-social-media/"
+    },
+    {
+      "groupId": "website-social",
+      "locale": "fr",
+      "title": "Site web ou réseaux sociaux : de quoi votre entreprise a-t-elle besoin ?",
+      "preview": "/rebranding-preview/fr/blog/site-web-ou-reseaux-sociaux/",
+      "candidate": "/fr/blog/site-web-ou-reseaux-sociaux/"
+    },
+    {
+      "groupId": "website-social",
+      "locale": "es",
+      "title": "Sitio web o redes sociales: ¿qué necesita realmente tu empresa?",
+      "preview": "/rebranding-preview/es/blog/sitio-web-o-redes-sociales/",
+      "candidate": "/es/blog/sitio-web-o-redes-sociales/"
+    },
+    {
+      "groupId": "workwear",
+      "locale": "pt-PT",
+      "title": "Fardamento personalizado: como reforçar a identidade da sua equipa sem desperdiçar orçamento",
+      "preview": "/rebranding-preview/pt/blog/fardamento-personalizado/",
+      "candidate": "/pt/blog/fardamento-personalizado/"
+    },
+    {
+      "groupId": "workwear",
+      "locale": "en",
+      "title": "Custom workwear: strengthen your team’s identity without wasting budget",
+      "preview": "/rebranding-preview/en/blog/custom-workwear/",
+      "candidate": "/en/blog/custom-workwear/"
+    },
+    {
+      "groupId": "workwear",
+      "locale": "fr",
+      "title": "Tenues personnalisées : renforcer l’identité de votre équipe sans gaspiller votre budget",
+      "preview": "/rebranding-preview/fr/blog/tenues-de-travail-personnalisees/",
+      "candidate": "/fr/blog/tenues-de-travail-personnalisees/"
+    },
+    {
+      "groupId": "workwear",
+      "locale": "es",
+      "title": "Ropa de trabajo personalizada: refuerza la identidad de tu equipo sin malgastar el presupuesto",
+      "preview": "/rebranding-preview/es/blog/ropa-de-trabajo-personalizada/",
+      "candidate": "/es/blog/ropa-de-trabajo-personalizada/"
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "pt-PT",
+      "title": "Zaask, Google e website próprio: como diversificar a aquisição de clientes",
+      "preview": "/rebranding-preview/pt/blog/zaask-google-e-website/",
+      "candidate": "/pt/blog/zaask-google-e-website/"
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "en",
+      "title": "Zaask, Google and your own website: how to diversify customer acquisition",
+      "preview": "/rebranding-preview/en/blog/zaask-google-and-your-website/",
+      "candidate": "/en/blog/zaask-google-and-your-website/"
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "fr",
+      "title": "Zaask, Google et site web : comment diversifier l’acquisition de clients",
+      "preview": "/rebranding-preview/fr/blog/zaask-google-et-site-web/",
+      "candidate": "/fr/blog/zaask-google-et-site-web/"
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "es",
+      "title": "Zaask, Google y web propia: cómo diversificar la captación de clientes",
+      "preview": "/rebranding-preview/es/blog/zaask-google-y-web-propia/",
+      "candidate": "/es/blog/zaask-google-y-web-propia/"
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "pt-PT",
+      "title": "Quanto custa perder uma chamada? Um guia de atendimento fora do horário",
+      "preview": "/rebranding-preview/pt/blog/rececionista-ia-chamadas-fora-do-horario/",
+      "candidate": "/pt/blog/rececionista-ia-chamadas-fora-do-horario/"
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "en",
+      "title": "What does a missed call cost? A guide to after-hours answering",
+      "preview": "/rebranding-preview/en/blog/ai-receptionist-after-hours-calls/",
+      "candidate": "/en/blog/ai-receptionist-after-hours-calls/"
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "fr",
+      "title": "Combien coûte un appel manqué ? Organiser l’accueil téléphonique hors horaires",
+      "preview": "/rebranding-preview/fr/blog/receptionniste-ia-appels-hors-horaires/",
+      "candidate": "/fr/blog/receptionniste-ia-appels-hors-horaires/"
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "es",
+      "title": "¿Cuánto cuesta perder una llamada? Atención telefónica fuera de horario",
+      "preview": "/rebranding-preview/es/blog/recepcionista-ia-llamadas-fuera-de-horario/",
+      "candidate": "/es/blog/recepcionista-ia-llamadas-fuera-de-horario/"
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "pt-PT",
+      "title": "Como conseguir mais avaliações no Google com placas NFC",
+      "preview": "/rebranding-preview/pt/blog/placas-nfc-avaliacoes-google/",
+      "candidate": "/pt/blog/placas-nfc-avaliacoes-google/"
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "en",
+      "title": "How to make it easier to leave Google reviews with NFC signs",
+      "preview": "/rebranding-preview/en/blog/nfc-signs-google-reviews/",
+      "candidate": "/en/blog/nfc-signs-google-reviews/"
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "fr",
+      "title": "Comment faciliter les avis Google avec des plaques NFC",
+      "preview": "/rebranding-preview/fr/blog/plaques-nfc-avis-google/",
+      "candidate": "/fr/blog/plaques-nfc-avis-google/"
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "es",
+      "title": "Cómo facilitar las reseñas de Google con placas NFC",
+      "preview": "/rebranding-preview/es/blog/placas-nfc-resenas-google/",
+      "candidate": "/es/blog/placas-nfc-resenas-google/"
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "pt-PT",
+      "title": "IA para pequenas empresas: como reduzir tarefas repetitivas e organizar o negócio",
+      "preview": "/rebranding-preview/pt/blog/inteligencia-artificial-pequenas-empresas/",
+      "candidate": "/pt/blog/inteligencia-artificial-pequenas-empresas/"
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "en",
+      "title": "AI for small businesses: how to reduce repetitive work and organise operations",
+      "preview": "/rebranding-preview/en/blog/ai-small-business-repetitive-tasks/",
+      "candidate": "/en/blog/ai-small-business-repetitive-tasks/"
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "fr",
+      "title": "IA pour les petites entreprises : réduire les tâches répétitives et mieux s’organiser",
+      "preview": "/rebranding-preview/fr/blog/ia-petites-entreprises-taches-repetitives/",
+      "candidate": "/fr/blog/ia-petites-entreprises-taches-repetitives/"
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "es",
+      "title": "IA para pequeñas empresas: cómo reducir tareas repetitivas y organizar el negocio",
+      "preview": "/rebranding-preview/es/blog/ia-pequenas-empresas-tareas-repetitivas/",
+      "candidate": "/es/blog/ia-pequenas-empresas-tareas-repetitivas/"
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "pt-PT",
+      "title": "Quanto custa criar um website profissional para uma pequena empresa?",
+      "preview": "/rebranding-preview/pt/blog/quanto-custa-website-profissional-pequena-empresa/",
+      "candidate": "/pt/blog/quanto-custa-website-profissional-pequena-empresa/"
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "en",
+      "title": "How much does a professional website cost for a small business?",
+      "preview": "/rebranding-preview/en/blog/how-much-does-a-small-business-website-cost/",
+      "candidate": "/en/blog/how-much-does-a-small-business-website-cost/"
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "fr",
+      "title": "Combien coûte un site internet professionnel pour une petite entreprise ?",
+      "preview": "/rebranding-preview/fr/blog/combien-coute-site-internet-petite-entreprise/",
+      "candidate": "/fr/blog/combien-coute-site-internet-petite-entreprise/"
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "es",
+      "title": "¿Cuánto cuesta crear una web profesional para una pequeña empresa?",
+      "preview": "/rebranding-preview/es/blog/cuanto-cuesta-web-profesional-pequena-empresa/",
+      "candidate": "/es/blog/cuanto-cuesta-web-profesional-pequena-empresa/"
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "pt-PT",
+      "title": "Lonas, montras e sinalética: como tornar um estabelecimento mais visível?",
+      "preview": "/rebranding-preview/pt/blog/lonas-montras-sinaletica-visibilidade-lojas/",
+      "candidate": "/pt/blog/lonas-montras-sinaletica-visibilidade-lojas/"
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "en",
+      "title": "Banners, window graphics and signage: how can a shopfront stand out?",
+      "preview": "/rebranding-preview/en/blog/banners-window-graphics-shopfront-signage/",
+      "candidate": "/en/blog/banners-window-graphics-shopfront-signage/"
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "fr",
+      "title": "Bâches, vitrines et signalétique : comment rendre un commerce plus visible ?",
+      "preview": "/rebranding-preview/fr/blog/baches-vitrines-signaletique-visibilite-commerce/",
+      "candidate": "/fr/blog/baches-vitrines-signaletique-visibilite-commerce/"
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "es",
+      "title": "Lonas, escaparates y señalética: ¿cómo hacer más visible un comercio?",
+      "preview": "/rebranding-preview/es/blog/lonas-escaparates-senaletica-visibilidad-comercio/",
+      "candidate": "/es/blog/lonas-escaparates-senaletica-visibilidad-comercio/"
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "pt-PT",
+      "title": "SEO, AEO e GEO: como ajudar a sua empresa a ser encontrada na pesquisa e na IA?",
+      "preview": "/rebranding-preview/pt/blog/seo-aeo-geo-descoberta-google-ia/",
+      "candidate": "/pt/blog/seo-aeo-geo-descoberta-google-ia/"
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "en",
+      "title": "SEO, AEO and GEO: how can a business be found in search and AI?",
+      "preview": "/rebranding-preview/en/blog/seo-aeo-geo-being-found-in-search-and-ai/",
+      "candidate": "/en/blog/seo-aeo-geo-being-found-in-search-and-ai/"
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "fr",
+      "title": "SEO, AEO et GEO : comment rendre son entreprise visible dans la recherche et l’IA ?",
+      "preview": "/rebranding-preview/fr/blog/seo-aeo-geo-visibilite-recherche-ia/",
+      "candidate": "/fr/blog/seo-aeo-geo-visibilite-recherche-ia/"
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "es",
+      "title": "SEO, AEO y GEO: ¿cómo facilitar que encuentren tu empresa en buscadores y en la IA?",
+      "preview": "/rebranding-preview/es/blog/seo-aeo-geo-visibilidad-buscadores-ia/",
+      "candidate": "/es/blog/seo-aeo-geo-visibilidad-buscadores-ia/"
+    }
+  ],
+  "services": {
+    "web": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/websites/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/websites/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/websites/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/websites/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/sites-web/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/sites-web/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/sitios-web/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/sitios-web/"
+        }
+      }
+    },
+    "ecommerce": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/e-commerce/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/e-commerce/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/ecommerce/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/ecommerce/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/e-commerce/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/e-commerce/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/e-commerce/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/e-commerce/"
+        }
+      }
+    },
+    "web3d": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/websites-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/websites-3d/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/3d-websites/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/3d-websites/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/sites-web-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/sites-web-3d/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/sitios-web-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/sitios-web-3d/"
+        }
+      }
+    },
+    "brand": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/branding-identidade-visual/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/branding-identidade-visual/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/branding-visual-identity/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/branding-visual-identity/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/branding-identite-visuelle/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/branding-identite-visuelle/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/branding-identidad-visual/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/branding-identidad-visual/"
+        }
+      }
+    },
+    "profile": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/google-business-profile/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/google-business-profile/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/google-business-profile/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/google-business-profile/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/google-business-profile/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/google-business-profile/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/google-business-profile/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/google-business-profile/"
+        }
+      }
+    },
+    "paid": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/gestao-trafego-pago/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/gestao-trafego-pago/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/paid-advertising/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/paid-advertising/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/publicite-digitale/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/publicite-digitale/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/publicidad-digital/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/publicidad-digital/"
+        }
+      }
+    },
+    "social": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/gestao-redes-sociais/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/gestao-redes-sociais/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/social-media-management/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/social-media-management/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/gestion-reseaux-sociaux/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/gestion-reseaux-sociaux/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/gestion-redes-sociales/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/gestion-redes-sociales/"
+        }
+      }
+    },
+    "receptionist": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/rececionista-ia/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/rececionista-ia/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/ai-receptionist/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/ai-receptionist/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/receptionniste-ia/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/receptionniste-ia/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/recepcionista-ia/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/recepcionista-ia/"
+        }
+      }
+    },
+    "orion": {
+      "pt-PT": {
+        "preview": {
+          "kind": "external",
+          "href": "https://www.velks.space/"
+        },
+        "candidate": {
+          "kind": "external",
+          "href": "https://www.velks.space/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "external",
+          "href": "https://www.velks.space/"
+        },
+        "candidate": {
+          "kind": "external",
+          "href": "https://www.velks.space/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "external",
+          "href": "https://www.velks.space/"
+        },
+        "candidate": {
+          "kind": "external",
+          "href": "https://www.velks.space/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "external",
+          "href": "https://www.velks.space/"
+        },
+        "candidate": {
+          "kind": "external",
+          "href": "https://www.velks.space/"
+        }
+      }
+    },
+    "stock": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/app-estoque-ai/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/app-estoque-ai/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/app-estoque-ai/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/app-estoque-ai/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/app-estoque-ai/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/app-estoque-ai/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/app-estoque-ai/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/app-estoque-ai/"
+        }
+      }
+    },
+    "management": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/apps-de-gestao/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/apps-de-gestao/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/management-apps/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/management-apps/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/applications-de-gestion/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/applications-de-gestion/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/aplicaciones-de-gestion/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/aplicaciones-de-gestion/"
+        }
+      }
+    },
+    "visualizer": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/velks-ai-visualizer-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/velks-ai-visualizer-3d/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/velks-ai-visualizer-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/velks-ai-visualizer-3d/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/velks-ai-visualizer-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/velks-ai-visualizer-3d/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/velks-ai-visualizer-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/velks-ai-visualizer-3d/"
+        }
+      }
+    },
+    "custom": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/apps-personalizados/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/apps-personalizados/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/custom-applications/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/custom-applications/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/applications-sur-mesure/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/applications-sur-mesure/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/aplicaciones-personalizadas/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/aplicaciones-personalizadas/"
+        }
+      }
+    },
+    "menus": {
+      "pt-PT": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/pt/servicos/menus-digitais-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/pt/servicos/menus-digitais-3d/"
+        }
+      },
+      "en": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/en/services/3d-digital-menus/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/en/services/3d-digital-menus/"
+        }
+      },
+      "fr": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/fr/services/menus-numeriques-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/fr/services/menus-numeriques-3d/"
+        }
+      },
+      "es": {
+        "preview": {
+          "kind": "internal",
+          "href": "/rebranding-preview/es/servicios/menus-digitales-3d/"
+        },
+        "candidate": {
+          "kind": "internal",
+          "href": "/es/servicios/menus-digitales-3d/"
+        }
+      }
+    }
+  },
+  "products": {
+    "pt-PT": {
+      "catalogue": "/rebranding-preview/pt/#produtos",
+      "apparel": "apparelEnquiry",
+      "handling": "quote"
+    },
+    "en": {
+      "catalogue": "/rebranding-preview/en/#produtos",
+      "apparel": "apparelEnquiry",
+      "handling": "quote"
+    },
+    "fr": {
+      "catalogue": "/rebranding-preview/fr/#produtos",
+      "apparel": "apparelEnquiry",
+      "handling": "quote"
+    },
+    "es": {
+      "catalogue": "/rebranding-preview/es/#produtos",
+      "apparel": "apparelEnquiry",
+      "handling": "quote"
+    }
+  },
+  "faq": {
+    "pt-PT": {
+      "preview": "/rebranding-preview/pt/perguntas-frequentes/",
+      "candidate": "/pt/perguntas-frequentes/"
+    },
+    "en": {
+      "preview": "/rebranding-preview/en/faq/",
+      "candidate": "/en/faq/"
+    },
+    "fr": {
+      "preview": "/rebranding-preview/fr/questions-frequentes/",
+      "candidate": "/fr/questions-frequentes/"
+    },
+    "es": {
+      "preview": "/rebranding-preview/es/preguntas-frecuentes/",
+      "candidate": "/es/preguntas-frecuentes/"
+    }
+  }
+}

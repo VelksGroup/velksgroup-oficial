@@ -1,0 +1,115 @@
+.showroom-static { display: none; }
+
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+  /* The existing natural-scroll text also supplies the worst-case wrapped height. */
+  :is(.showroom-static, .product-static, .portfolio-static) {
+    display: block;
+    position: absolute;
+    inset: 0 0 auto;
+    block-size: 0;
+    contain: strict;
+    visibility: hidden;
+  }
+
+  :is(.product-static-photo, .portfolio-static-mark) { display: none; }
+  [data-desktop-fit='split'] > div > :is(.showroom-static, .product-static, .portfolio-static) {
+    inset-inline-start: auto;
+    width: calc((100% - clamp(12px, 2vw, 24px)) / 2);
+  }
+  /* The out-of-flow probe resolves the original svh/clamp value independently of the cap. */
+  :is(.showroom-stage, .product-stage, .portfolio-stage)::after {
+    content: '';
+    display: block;
+    position: absolute;
+    inline-size: 0;
+    block-size: var(--showroom-preferred-stage);
+    visibility: hidden;
+  }
+
+  .lab-content:has([data-desktop-fit='compact']),
+  .lab-content:has([data-desktop-fit='split']) {
+    padding-block-start: clamp(26px, 5.8svh, 62px);
+  }
+
+  :is([data-desktop-fit='compact'], [data-desktop-fit='split']) :is(.showroom-stage, .product-stage, .portfolio-stage) {
+    max-block-size: var(--desktop-stage-budget);
+  }
+
+  [data-desktop-fit] .showroom-oval {
+    width: calc(clamp(157px, 51vw, 251px) * var(--desktop-stage-scale, 1));
+  }
+  [data-desktop-fit] .showroom-stage {
+    --oval-gap: calc(clamp(139px, 34vw, 291px) * max(.5, var(--desktop-stage-scale, 1)));
+  }
+  [data-desktop-fit] .product-frame {
+    --product-gap: calc(clamp(126px, 35vw, 313px) * max(.5, var(--desktop-stage-scale, 1)));
+  }
+  [data-desktop-fit] .portfolio-squircle {
+    --portfolio-gap: calc(clamp(142px, 36vw, 366px) * max(.5, var(--desktop-stage-scale, 1)));
+  }
+
+  [data-desktop-fit='split'] > :is(.showroom-reel, .product-reel, .portfolio-reel) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: clamp(12px, 2vw, 24px);
+  }
+  [data-desktop-fit='split'] > div > :is(h2, .showroom-intro, .product-intro, .portfolio-intro) {
+    grid-column: 1 / -1;
+  }
+  .lab-content [data-desktop-fit='split'] :is(.showroom-stage, .product-stage, .portfolio-stage) {
+    grid-area: 3 / 1 / 5 / 2;
+    align-self: center;
+    width: 100%;
+    margin-inline: 0;
+  }
+  [data-desktop-fit='split'] :is(.showroom-active, .product-summary, .portfolio-active) {
+    grid-area: 3 / 2 / 4 / 3;
+    align-self: center;
+  }
+  [data-desktop-fit='split'] .portfolio-active { grid-row-end: 5; }
+  [data-desktop-fit='split'] :is(.showroom-catalogue-link, .product-catalogue) {
+    grid-area: 4 / 2 / 5 / 3;
+    align-self: start;
+    justify-self: center;
+  }
+  [data-desktop-fit='split'] :is(.showroom-copy, .product-description, .portfolio-caption) {
+    min-height: 0;
+  }
+
+  [data-desktop-fit='split'] :is(.showroom-active, .product-summary, .portfolio-active)
+  :is(.showroom-copy, .product-description, .portfolio-caption) {
+    min-height: var(--desktop-copy-reserve, 0px);
+  }
+
+  [data-desktop-fit='static']::after { display: none; }
+  [data-desktop-fit='static'] > :is(.showroom-reel, .product-reel, .portfolio-reel) {
+    position: relative;
+    top: auto;
+  }
+  [data-desktop-fit='static'] :is(.showroom-stage, .showroom-active, .product-stage, .product-summary, .portfolio-stage, .portfolio-active) {
+    display: none;
+  }
+  [data-desktop-fit='static'] :is(.showroom-static, .product-static, .portfolio-static) {
+    display: grid;
+    position: static;
+    block-size: auto;
+    contain: none;
+    visibility: visible;
+    gap: 24px;
+    margin-block: 22px;
+  }
+  [data-desktop-fit='static'] :is(.showroom-copy, .product-description, .portfolio-caption) {
+    min-height: 0;
+  }
+  [data-desktop-fit='static'] .product-static-photo {
+    display: block;
+    width: min(165px, 58%);
+    aspect-ratio: 1;
+    margin-inline: auto;
+  }
+  [data-desktop-fit='static'] .portfolio-static-mark {
+    display: grid;
+    width: min(170px, 60%);
+    margin: 0 auto 10px;
+  }
+}

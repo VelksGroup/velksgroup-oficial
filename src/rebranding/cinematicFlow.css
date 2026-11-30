@@ -1,0 +1,62 @@
+@media (prefers-reduced-motion: no-preference) {
+  [data-flow] {
+    --flow-unit: clamp(13px, 2.7vw, 34px);
+    --flow-camera: 875px;
+    --flow-turn: 10deg;
+  }
+
+  [data-flow] :is(.lab-showroom, .product-showroom, .lab-portfolio, .lab-phoenix) {
+    --flow-remaining: calc(1 - var(--flow-approach, 1));
+  }
+
+  [data-flow] .lab-hero .lab-stage {
+    scale: calc(1 - var(--flow-departure, 0) * .083);
+    translate: 0 calc(var(--flow-departure, 0) * -12px);
+    opacity: calc(1 - var(--flow-departure, 0) * .21);
+    transform-origin: center 58%;
+  }
+
+  [data-flow] .lab-hero-copy { scale: calc(1 - var(--flow-departure, 0) * .025); }
+
+  [data-flow] .showroom-stage {
+    transform: perspective(var(--flow-camera))
+      translate3d(calc(var(--flow-remaining) * var(--flow-unit) * -.62), calc(var(--flow-remaining) * 12px), calc(var(--flow-remaining) * -82px))
+      rotateY(calc(var(--flow-remaining) * var(--flow-turn)));
+    opacity: calc(1 - var(--flow-remaining) * .28);
+  }
+
+  [data-flow] .product-stage {
+    transform: perspective(var(--flow-camera))
+      translate3d(calc(var(--flow-remaining) * var(--flow-unit)), calc(var(--flow-remaining) * 10px), calc(var(--flow-remaining) * -134px))
+      rotateY(calc(var(--flow-remaining) * var(--flow-turn) * -1));
+    opacity: calc(1 - var(--flow-remaining) * .29);
+  }
+
+  [data-flow] .portfolio-stage {
+    transform: perspective(var(--flow-camera))
+      translate3d(calc(var(--flow-remaining) * var(--flow-unit) * -.7), calc(var(--flow-remaining) * 10px),
+        calc((var(--flow-remaining) + var(--flow-departure,0) * .36) * -115px))
+      rotateX(calc(var(--flow-remaining) * 4deg));
+    opacity: calc(1 - var(--flow-remaining) * .2);
+  }
+
+  [data-flow] .lab-phoenix::before {
+    opacity: calc(.95 - var(--flow-remaining) * .27 - var(--flow-departure, 0) * .24);
+  }
+
+  @media (max-width:699px) {
+    [data-flow] { --flow-turn:5deg; --flow-camera:940px; }
+  }
+}
+
+@media (max-width: 699px) {
+  .lab-content.lab-showroom { padding-block: 35px 32px; }
+  .lab-content.product-showroom { padding-block: 36px 34px; }
+  .lab-content.lab-portfolio { padding-block: 34px 34px; }
+}
+
+/* Widen the decorative stages to the section edge; sticky reels and caption gutters remain in flow. */
+.lab-content :is(.showroom-stage,.product-stage,.portfolio-stage) {
+  width:auto;
+  margin-inline:calc(-1 * clamp(20px,5vw,56px));
+}

@@ -1,0 +1,43 @@
+.velks-faq {
+  width:min(calc(100% - clamp(32px,9vw,144px)),1100px);
+  margin-inline:auto; padding-block:clamp(32px,8svh,96px) clamp(50px,8vw,112px);
+}
+.velks-faq-intro { max-width:65ch; padding-block-end:clamp(25px,5vw,55px); }
+.velks-faq-intro h1 {
+  font:750 clamp(2.4rem,6.5vw,5.25rem)/1.02 var(--lab-display-font);
+  letter-spacing:-.055em; margin:0 0 16px; text-wrap:balance;
+}
+.velks-faq-intro p { color:var(--lab-muted); line-height:1.55; margin:0 0 12px; }
+.velks-faq-intro .velks-faq-updated { font-size:.85rem; margin:0; }
+.velks-faq-layout { display:grid; grid-template-columns:minmax(190px,.75fr) minmax(0,2fr); gap:clamp(24px,6vw,96px); align-items:start; }
+.velks-faq-filters { display:grid; gap:11px; padding:14px; border:1px solid var(--lab-border); border-radius:18px; background:var(--lab-surface); }
+.velks-faq-filters label { display:flex; align-items:center; gap:7px; font-weight:700; }
+.velks-faq-filters :is(input,select) {
+  width:100%; min-width:0; min-height:44px; padding:6px 10px; color:var(--lab-foreground);
+  background:var(--lab-background); border:1px solid var(--lab-border); border-radius:8px; font:inherit;
+}
+.velks-faq-categories { display:flex; flex-wrap:wrap; gap:5px; }
+.velks-faq-category-select { display:none; }
+.velks-faq-categories button {
+  min-height:42px; text-align:start; padding:6px 10px; border:1px solid transparent; border-radius:8px;
+  background:transparent; color:var(--lab-foreground); cursor:pointer;
+}
+.velks-faq-categories button[aria-pressed='true'] { border-color:var(--lab-secondary); background:color-mix(in srgb,var(--lab-cinema-gold) 14%,var(--lab-surface)); }
+.velks-faq :is(summary,a,button,input,select):focus-visible { outline:2px solid var(--lab-highlight); outline-offset:3px; }
+.velks-faq-group { margin-block-end:clamp(27px,4vw,52px); }
+.velks-faq-group h2 { margin:0 0 9px; font:700 clamp(1.38rem,2.65vw,2.35rem)/1.13 var(--lab-display-font); letter-spacing:-.03em; }
+.velks-faq details { border-block-end:1px solid var(--lab-border); }
+.velks-faq details:first-of-type { border-block-start:1px solid var(--lab-border); }
+.velks-faq summary { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:48px; padding:9px 4px; cursor:pointer; font-weight:690; overflow-wrap:anywhere; }
+.velks-faq summary::-webkit-details-marker { display:none; }
+.velks-faq summary svg { flex:none; color:var(--lab-secondary); }
+.velks-faq details[open] summary svg { transform:rotate(180deg); }
+.velks-faq details p { margin:.15em 0 .95em; color:var(--lab-muted); line-height:1.55; max-width:69ch; overflow-wrap:anywhere; }
+.velks-faq details ul { list-style:none; margin:0 0 12px; padding:0; display:flex; flex-wrap:wrap; gap:3px 17px; }
+.velks-faq details a { display:inline-flex; align-items:center; gap:5px; min-height:36px; color:var(--lab-highlight); text-decoration:underline; text-underline-offset:3px; }
+.velks-faq details a svg { flex:none; }
+@media (max-width:740px) {
+  .velks-faq-layout { grid-template-columns:minmax(0,1fr); }
+  .velks-faq-categories { display:none; }
+  .velks-faq-category-select { display:block; }
+}

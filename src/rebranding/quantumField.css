@@ -1,0 +1,37 @@
+.lab-quantum {
+  position:fixed;
+  inset:0;
+  display:block;
+  width:100%;
+  height:100%;
+  z-index:-1;
+  pointer-events:none;
+}
+.lab-quantum[data-offscreen] { visibility:hidden; }
+
+
+.lab-quantum-still {
+  position:absolute;
+  inset:0 0 auto;
+  z-index:-1;
+  pointer-events:none;
+  background:url('/rebranding/quantum-still-dark.svg') repeat-y center top / 100% min(88svh,780px);
+}
+:root[data-velks-theme='light'] .lab-quantum-still {
+  /* Reuse the bounded fallback surface for the daylight ambience beneath the canvas. */
+  display:block;
+  z-index:-2;
+  background:
+    radial-gradient(ellipse min(81vw, 960px) 640px at 50% 390px, #fdfaf4 6%, #fbf8ef94 62%, transparent 100%),
+    radial-gradient(ellipse 82% 27% at 6% 31%, rgb(96 48 151 / .24), transparent 82%),
+    radial-gradient(ellipse 75% 25% at 94% 68%, rgb(98 43 151 / .23), transparent 81%),
+    radial-gradient(ellipse 74% 25% at 88% 39%, rgb(206 159 88 / .28), transparent 84%),
+    radial-gradient(ellipse 82% 28% at 13% 77%, rgb(220 188 133 / .30), transparent 85%),
+    linear-gradient(180deg, #f6f2e9 0%, #ede5f3 29%, #f5efe3 57%, #eae0f2 77%, #f5f3ee 100%);
+}
+:root[data-velks-theme='light'] .lab-quantum-still:not([hidden])::before {
+  content:'';
+  position:absolute;
+  inset:0;
+  background:url('/rebranding/quantum-still-light.svg') repeat-y center top / 100% min(88svh,780px);
+}

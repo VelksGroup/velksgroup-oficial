@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState, type ReactNode } from 'react';
 import { CreditCard } from 'lucide-react';
 import type { TranslationSchema } from '../translations';
 
@@ -8,7 +8,7 @@ const aiServices = [
   { name: 'Grok', url: 'https://grok.com/', icon: '/ai-icons/grok.svg' },
 ];
 
-export const TrustFooter: React.FC<{ t: TranslationSchema['footer']['trust'] }> = ({ t }) => {
+export const TrustFooter: React.FC<{ t: TranslationSchema['footer']['trust']; extraPaymentMark?: ReactNode; cardMark?: ReactNode; className?: string }> = ({ t, extraPaymentMark, cardMark, className }) => {
   const [copyStatus, setCopyStatus] = useState<'idle' | 'copied' | 'failed'>('idle');
   const feedbackTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const stripeName = 'Stripe';
@@ -34,18 +34,19 @@ export const TrustFooter: React.FC<{ t: TranslationSchema['footer']['trust'] }> 
   };
 
   return (
-    <div className="grid grid-cols-1 gap-8 border-t border-white/5 pt-8">
+    <div className={'grid grid-cols-1 gap-8 border-t border-white/5 pt-8' + (className ? ' ' + className : '')}>
       <div className="min-w-0 flex flex-col gap-4">
         <h4 className="font-display font-bold text-white uppercase tracking-wider text-xs">{t.paymentTitle}</h4>
-        <ul className="grid grid-cols-6 items-center gap-x-3 gap-y-4 text-sm text-gray-200 md:flex md:flex-nowrap md:gap-x-6">
-          <li className="col-span-2 flex items-center gap-2 justify-self-start">
-            <CreditCard size={20} className="text-gold shrink-0" aria-hidden="true" />
+        <ul data-extra-payment={extraPaymentMark ? '' : undefined} className="grid grid-cols-6 items-center gap-x-3 gap-y-4 text-sm text-gray-200 md:flex md:flex-nowrap md:gap-x-6">
+          <li data-card-mark={cardMark ? '' : undefined} className="col-span-2 flex items-center gap-2 justify-self-start">
+            {cardMark ?? <CreditCard size={20} className="text-gold shrink-0" aria-hidden="true" />}
             {t.cardLabel}
           </li>
           <li className="col-span-2 justify-self-center"><img src="/payment-icons/apple-pay.svg" alt="Apple Pay" className="h-10 w-auto" /></li>
           <li className="col-span-2 justify-self-end"><img src="/payment-icons/link.svg" alt="Link" className="h-7 w-auto" /></li>
           <li className="col-span-3 justify-self-center"><img src="/payment-icons/klarna.svg" alt="Klarna" className="h-10 w-auto" /></li>
           <li className="col-span-3 justify-self-center"><img src="/payment-icons/amazon-pay.svg" alt="Amazon Pay" className="h-8 w-auto" /></li>
+          {extraPaymentMark && <li>{extraPaymentMark}</li>}
         </ul>
         <p className="text-xs text-gray-400 font-light leading-relaxed">
           {stripeIndex >= 0 ? (

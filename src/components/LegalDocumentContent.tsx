@@ -1,6 +1,6 @@
 import { Fragment } from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import { legalContent, type LegalDocumentType, type LegalLink } from '../legalContent';
+import { legalContent, type LegalDocument, type LegalDocumentType, type LegalLink } from '../legalContent';
 import type { Language } from '../translations';
 
 function DocumentLinks({ links }: { links: LegalLink[] }) {
@@ -22,8 +22,9 @@ function DocumentLinks({ links }: { links: LegalLink[] }) {
   );
 }
 
-export function LegalDocumentContent({ language, type }: { language: Language; type: LegalDocumentType }) {
-  const document = legalContent[language][type];
+export function LegalDocumentContent({ language, type, document = legalContent[language][type] }: {
+  language: Language; type: LegalDocumentType; document?: LegalDocument;
+}) {
 
   return (
     <div className="text-xs text-gray-300 font-light leading-relaxed flex flex-col gap-4 font-sans break-words">

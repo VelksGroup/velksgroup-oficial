@@ -1,0 +1,11 @@
+import type { Locale } from './messages';
+import type { ProjectOption } from './projectBrief';
+
+type PanelCopy = { more: string; less: string; notes: string; hideNotes: string; clear: string; calendar: readonly [string, string, string, string, string]; ready: string; selected: string; singular: string; short: Partial<Record<ProjectOption,string>> };
+
+export const conversionCopy: Record<Locale, PanelCopy> = {
+  'pt-PT': { more:'Ver mais', less:'Ver menos', notes:'Adicionar notas', hideNotes:'Recolher notas', clear:'Limpar pedido', calendar:["Escolher data","Data preferencial, sujeita a confirmação.","Mês anterior","Mês seguinte","Limpar data"], ready:'Pedido pronto para rever.', selected:'selecionados', singular:'selecionado', short:{brand:'Branding',nfc:'Placas NFC Google',apparel:'Fardamento',stationery:'Cartões & Papelaria',vehicle:'Viaturas'} },
+  en: { more:'Show more', less:'Show less', notes:'Add notes', hideNotes:'Hide notes', clear:'Clear request', calendar:["Choose a date","Preferred date, subject to confirmation.","Previous month","Next month","Clear date"], ready:'Request ready to review.', selected:'selected', singular:'selected', short:{brand:'Branding',nfc:'Google NFC signs',apparel:'Uniforms',stationery:'Cards & Stationery',vehicle:'Vehicles'} },
+  fr: { more:'Voir plus', less:'Voir moins', notes:'Ajouter des notes', hideNotes:'Masquer les notes', clear:'Effacer la demande', calendar:["Choisir une date","Date souhaitée, sous réserve de confirmation.","Mois précédent","Mois suivant","Effacer la date"], ready:'Demande prête à vérifier.', selected:'sélectionnés', singular:'sélectionné', short:{brand:'Branding',nfc:'Plaques NFC Google',apparel:'Uniformes',stationery:'Cartes & papeterie',vehicle:'Véhicules'} },
+  es: { more:'Ver más', less:'Ver menos', notes:'Añadir notas', hideNotes:'Ocultar notas', clear:'Borrar solicitud', calendar:["Elegir fecha","Fecha preferida, sujeta a confirmación.","Mes anterior","Mes siguiente","Borrar fecha"], ready:'Solicitud lista para revisar.', selected:'seleccionados', singular:'seleccionado', short:{brand:'Branding',nfc:'Placas NFC Google',apparel:'Uniformes',stationery:'Tarjetas y papelería',vehicle:'Vehículos'} },
+};

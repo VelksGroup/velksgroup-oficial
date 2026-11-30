@@ -1,0 +1,34 @@
+#lab-root > main {
+  position: relative;
+  isolation: isolate;
+}
+
+.lab-atmosphere {
+  --footer-surface: #050507;
+  --footer-violet: #241934;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: clip;
+  pointer-events: none;
+}
+
+:root[data-velks-theme='light'] .lab-atmosphere {
+  --footer-surface: #f5f3ee;
+  --footer-violet: #e8deee;
+}
+
+.lab-atmosphere-light {
+  position: absolute;
+  inset: var(--atmosphere-position, -900px) 0 auto;
+  height: clamp(135px, 30svh, 335px);
+  translate: 0 calc(-100% + 2px);
+  background:
+    linear-gradient(180deg, transparent 77%, var(--footer-surface) 100%),
+    radial-gradient(ellipse 73% 65% at 61% 60%, color-mix(in srgb, var(--footer-violet) 47%, transparent), transparent 95%),
+    linear-gradient(180deg, transparent, color-mix(in srgb, var(--footer-violet) 52%, transparent) 40%, var(--footer-surface) 100%);
+}
+
+@media (max-width: 699px) {
+  .lab-atmosphere-light { height: clamp(140px, 25svh, 215px); }
+}

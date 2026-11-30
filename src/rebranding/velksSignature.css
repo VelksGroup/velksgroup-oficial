@@ -1,0 +1,66 @@
+.lab-signature {
+  --signature-start: #050507;
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  min-block-size: clamp(244px, 35vw, 565px);
+  overflow: clip;
+  background:
+    radial-gradient(ellipse 68% 58% at 78% 67%, #5d32366b, transparent 84%),
+    radial-gradient(ellipse 66% 62% at 23% 60%, #34244b, transparent 86%),
+    linear-gradient(180deg, var(--signature-start) 0%, #181125 63%, #0b0811 100%);
+}
+
+:root[data-velks-theme="light"] .lab-signature {
+  --signature-start: #e7dfe9;
+  background:
+    radial-gradient(ellipse 57% 59% at 76% 67%, #784a4260, transparent 89%),
+    radial-gradient(ellipse 58% 55% at 20% 61%, #412a61, transparent 86%),
+    linear-gradient(180deg, var(--signature-start), #a38da7 14%, #2c1f3d 40%, #0c0914 100%);
+}
+
+.lab-signature-field,
+.lab-signature-atmosphere {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  pointer-events: none;
+}
+
+.lab-signature-field {
+  mask-image: linear-gradient(180deg, transparent, #000 22% 77%, #0004);
+}
+
+.lab-signature-atmosphere {
+  background:
+    linear-gradient(180deg, transparent 58%, #0a071300 69%, #0b0811ad),
+    radial-gradient(ellipse 52% 23% at 65% 65%, #e8a96922, transparent 94%);
+}
+
+.lab-signature-wordmark {
+  position: relative;
+  inline-size: min(96%, 1650px);
+  block-size: auto;
+  margin-block-start: clamp(7px, 3vw, 41px);
+  filter: drop-shadow(0 9px 23px #120819ba);
+  pointer-events: none;
+}
+
+.lab-signature-reflection {
+  opacity: .53;
+  animation: velks-reflection-drift 15s ease-in-out infinite alternate paused;
+}
+
+.lab-signature[data-moving] .lab-signature-reflection { animation-play-state: running; }
+
+@keyframes velks-reflection-drift {
+  from { transform: translateX(-55px); opacity: .3; }
+  to { transform: translateX(675px); opacity: .69; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lab-signature-reflection { animation: none; }
+}

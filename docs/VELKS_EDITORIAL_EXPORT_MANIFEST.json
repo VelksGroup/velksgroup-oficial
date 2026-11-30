@@ -1,0 +1,528 @@
+{
+  "articles": [
+    {
+      "groupId": "website-social",
+      "locale": "pt-PT",
+      "slug": "website-ou-redes-sociais",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:website-social:pt-PT",
+      "cover": {
+        "src": "/insights/covers/website-social-1600.webp",
+        "small": "/insights/covers/website-social-640.webp",
+        "alt": "Computador e telemóvel mostram duas formas de apresentar a mesma coleção num atelier."
+      }
+    },
+    {
+      "groupId": "website-social",
+      "locale": "en",
+      "slug": "website-or-social-media",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:website-social:en",
+      "cover": {
+        "src": "/insights/covers/website-social-1600.webp",
+        "small": "/insights/covers/website-social-640.webp",
+        "alt": "A laptop and smartphone show two ways to present the same collection in a studio."
+      }
+    },
+    {
+      "groupId": "website-social",
+      "locale": "fr",
+      "slug": "site-web-ou-reseaux-sociaux",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:website-social:fr",
+      "cover": {
+        "src": "/insights/covers/website-social-1600.webp",
+        "small": "/insights/covers/website-social-640.webp",
+        "alt": "Un ordinateur et un téléphone présentent deux façons de montrer la même collection dans un atelier."
+      }
+    },
+    {
+      "groupId": "website-social",
+      "locale": "es",
+      "slug": "sitio-web-o-redes-sociales",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:website-social:es",
+      "cover": {
+        "src": "/insights/covers/website-social-1600.webp",
+        "small": "/insights/covers/website-social-640.webp",
+        "alt": "Un portátil y un teléfono muestran dos formas de presentar la misma colección en un estudio."
+      }
+    },
+    {
+      "groupId": "workwear",
+      "locale": "pt-PT",
+      "slug": "fardamento-personalizado",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:workwear:pt-PT",
+      "cover": {
+        "src": "/insights/covers/workwear-1600.webp",
+        "small": "/insights/covers/workwear-640.webp",
+        "alt": "Peças de fardamento, amostras de tecido e ferramentas de costura numa mesa de atelier."
+      }
+    },
+    {
+      "groupId": "workwear",
+      "locale": "en",
+      "slug": "custom-workwear",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:workwear:en",
+      "cover": {
+        "src": "/insights/covers/workwear-1600.webp",
+        "small": "/insights/covers/workwear-640.webp",
+        "alt": "Workwear, fabric swatches and sewing tools laid out on a studio table."
+      }
+    },
+    {
+      "groupId": "workwear",
+      "locale": "fr",
+      "slug": "tenues-de-travail-personnalisees",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:workwear:fr",
+      "cover": {
+        "src": "/insights/covers/workwear-1600.webp",
+        "small": "/insights/covers/workwear-640.webp",
+        "alt": "Des vêtements de travail, échantillons de tissu et outils de couture sur une table d’atelier."
+      }
+    },
+    {
+      "groupId": "workwear",
+      "locale": "es",
+      "slug": "ropa-de-trabajo-personalizada",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:workwear:es",
+      "cover": {
+        "src": "/insights/covers/workwear-1600.webp",
+        "small": "/insights/covers/workwear-640.webp",
+        "alt": "Ropa de trabajo, muestras de tejido y herramientas de costura sobre una mesa de taller."
+      }
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "pt-PT",
+      "slug": "zaask-google-e-website",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:acquisition:pt-PT",
+      "cover": {
+        "src": "/insights/covers/acquisition-1600.webp",
+        "small": "/insights/covers/acquisition-640.webp",
+        "alt": "Uma empresária usa o telemóvel à secretária, com a rua do bairro visível pela janela."
+      }
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "en",
+      "slug": "zaask-google-and-your-website",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:acquisition:en",
+      "cover": {
+        "src": "/insights/covers/acquisition-1600.webp",
+        "small": "/insights/covers/acquisition-640.webp",
+        "alt": "A business owner checks her phone at a desk overlooking a neighbourhood street."
+      }
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "fr",
+      "slug": "zaask-google-et-site-web",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:acquisition:fr",
+      "cover": {
+        "src": "/insights/covers/acquisition-1600.webp",
+        "small": "/insights/covers/acquisition-640.webp",
+        "alt": "Une entrepreneuse consulte son téléphone devant un bureau donnant sur une rue de quartier."
+      }
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "es",
+      "slug": "zaask-google-y-web-propia",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:acquisition:es",
+      "cover": {
+        "src": "/insights/covers/acquisition-1600.webp",
+        "small": "/insights/covers/acquisition-640.webp",
+        "alt": "Una empresaria consulta el móvil en su escritorio junto a una ventana que da a una calle del barrio."
+      }
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "pt-PT",
+      "slug": "rececionista-ia-chamadas-fora-do-horario",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:after-hours-calls:pt-PT",
+      "cover": {
+        "src": "/insights/covers/after-hours-calls-1600.webp",
+        "small": "/insights/covers/after-hours-calls-640.webp",
+        "alt": "Telemóvel com uma chamada a entrar num balcão de receção ao anoitecer."
+      }
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "en",
+      "slug": "ai-receptionist-after-hours-calls",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:after-hours-calls:en",
+      "cover": {
+        "src": "/insights/covers/after-hours-calls-1600.webp",
+        "small": "/insights/covers/after-hours-calls-640.webp",
+        "alt": "A smartphone showing an incoming call on a reception counter at dusk."
+      }
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "fr",
+      "slug": "receptionniste-ia-appels-hors-horaires",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:after-hours-calls:fr",
+      "cover": {
+        "src": "/insights/covers/after-hours-calls-1600.webp",
+        "small": "/insights/covers/after-hours-calls-640.webp",
+        "alt": "Téléphone affichant un appel entrant sur un comptoir d’accueil à la tombée de la nuit."
+      }
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "es",
+      "slug": "recepcionista-ia-llamadas-fuera-de-horario",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:after-hours-calls:es",
+      "cover": {
+        "src": "/insights/covers/after-hours-calls-1600.webp",
+        "small": "/insights/covers/after-hours-calls-640.webp",
+        "alt": "Teléfono con una llamada entrante sobre un mostrador de recepción al atardecer."
+      }
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "pt-PT",
+      "slug": "placas-nfc-avaliacoes-google",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:nfc-reviews:pt-PT",
+      "cover": {
+        "src": "/insights/covers/nfc-reviews-1600.webp",
+        "small": "/insights/covers/nfc-reviews-640.webp",
+        "alt": "Placa de aproximação em metal escovado e telemóvel sobre o balcão de um café."
+      }
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "en",
+      "slug": "nfc-signs-google-reviews",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:nfc-reviews:en",
+      "cover": {
+        "src": "/insights/covers/nfc-reviews-1600.webp",
+        "small": "/insights/covers/nfc-reviews-640.webp",
+        "alt": "A brushed-metal contactless sign and a smartphone on a café counter."
+      }
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "fr",
+      "slug": "plaques-nfc-avis-google",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:nfc-reviews:fr",
+      "cover": {
+        "src": "/insights/covers/nfc-reviews-1600.webp",
+        "small": "/insights/covers/nfc-reviews-640.webp",
+        "alt": "Plaque métallique avec symbole sans contact et téléphone sur le comptoir d’un café."
+      }
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "es",
+      "slug": "placas-nfc-resenas-google",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:nfc-reviews:es",
+      "cover": {
+        "src": "/insights/covers/nfc-reviews-1600.webp",
+        "small": "/insights/covers/nfc-reviews-640.webp",
+        "alt": "Placa metálica con símbolo sin contacto y teléfono sobre el mostrador de una cafetería."
+      }
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "pt-PT",
+      "slug": "inteligencia-artificial-pequenas-empresas",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:small-business-ai:pt-PT",
+      "cover": {
+        "src": "/insights/covers/small-business-ai-1600.webp",
+        "small": "/insights/covers/small-business-ai-640.webp",
+        "alt": "Empresária acompanha tarefas num portátil num escritório de atelier com prateleiras de materiais."
+      }
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "en",
+      "slug": "ai-small-business-repetitive-tasks",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:small-business-ai:en",
+      "cover": {
+        "src": "/insights/covers/small-business-ai-1600.webp",
+        "small": "/insights/covers/small-business-ai-640.webp",
+        "alt": "A business owner working on a laptop in a workshop office with material shelves."
+      }
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "fr",
+      "slug": "ia-petites-entreprises-taches-repetitives",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:small-business-ai:fr",
+      "cover": {
+        "src": "/insights/covers/small-business-ai-1600.webp",
+        "small": "/insights/covers/small-business-ai-640.webp",
+        "alt": "Entrepreneuse sur un ordinateur portable dans le bureau d’un atelier, près d’étagères de matériel."
+      }
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "es",
+      "slug": "ia-pequenas-empresas-tareas-repetitivas",
+      "publishedAt": "2026-11-28T22:22:00.000Z",
+      "updatedAt": "2026-11-28T22:22:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:small-business-ai:es",
+      "cover": {
+        "src": "/insights/covers/small-business-ai-1600.webp",
+        "small": "/insights/covers/small-business-ai-640.webp",
+        "alt": "Empresaria trabajando con un portátil en la oficina de un taller, junto a estanterías de materiales."
+      }
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "pt-PT",
+      "slug": "quanto-custa-website-profissional-pequena-empresa",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:website-cost:pt-PT",
+      "cover": {
+        "src": "/insights/covers/website-cost-1600.webp",
+        "small": "/insights/covers/website-cost-640.webp",
+        "alt": "Portátil com um esboço de website e caderno de planeamento sobre uma mesa de madeira."
+      }
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "en",
+      "slug": "how-much-does-a-small-business-website-cost",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:website-cost:en",
+      "cover": {
+        "src": "/insights/covers/website-cost-1600.webp",
+        "small": "/insights/covers/website-cost-640.webp",
+        "alt": "Laptop displaying a website draft beside an open planning notebook on a wooden desk."
+      }
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "fr",
+      "slug": "combien-coute-site-internet-petite-entreprise",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:website-cost:fr",
+      "cover": {
+        "src": "/insights/covers/website-cost-1600.webp",
+        "small": "/insights/covers/website-cost-640.webp",
+        "alt": "Ordinateur portable affichant une maquette de site à côté d’un carnet ouvert sur une table en bois."
+      }
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "es",
+      "slug": "cuanto-cuesta-web-profesional-pequena-empresa",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:website-cost:es",
+      "cover": {
+        "src": "/insights/covers/website-cost-1600.webp",
+        "small": "/insights/covers/website-cost-640.webp",
+        "alt": "Portátil con un borrador de una web y cuaderno de planificación abierto sobre una mesa de madera."
+      }
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "pt-PT",
+      "slug": "lonas-montras-sinaletica-visibilidade-lojas",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:shopfront-signage:pt-PT",
+      "cover": {
+        "src": "/insights/covers/shopfront-signage-1600.webp",
+        "small": "/insights/covers/shopfront-signage-640.webp",
+        "alt": "Fachada de um estabelecimento com sinalética em metal, grafismo translúcido na montra e bandeira de tecido."
+      }
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "en",
+      "slug": "banners-window-graphics-shopfront-signage",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:shopfront-signage:en",
+      "cover": {
+        "src": "/insights/covers/shopfront-signage-1600.webp",
+        "small": "/insights/covers/shopfront-signage-640.webp",
+        "alt": "Business frontage with a metal sign, translucent graphics on the shop window and a fabric flag."
+      }
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "fr",
+      "slug": "baches-vitrines-signaletique-visibilite-commerce",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:shopfront-signage:fr",
+      "cover": {
+        "src": "/insights/covers/shopfront-signage-1600.webp",
+        "small": "/insights/covers/shopfront-signage-640.webp",
+        "alt": "Devanture avec une enseigne métallique, un graphisme translucide sur la vitrine et un drapeau en tissu."
+      }
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "es",
+      "slug": "lonas-escaparates-senaletica-visibilidad-comercio",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:shopfront-signage:es",
+      "cover": {
+        "src": "/insights/covers/shopfront-signage-1600.webp",
+        "small": "/insights/covers/shopfront-signage-640.webp",
+        "alt": "Fachada comercial con un rótulo metálico, gráfica translúcida en el escaparate y una bandera de tela."
+      }
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "pt-PT",
+      "slug": "seo-aeo-geo-descoberta-google-ia",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:search-discoverability:pt-PT",
+      "cover": {
+        "src": "/insights/covers/search-discoverability-1600.webp",
+        "small": "/insights/covers/search-discoverability-640.webp",
+        "alt": "Ecrã com uma interface de pesquisa abstrata e prisma de vidro que reflete luz dourada e violeta."
+      }
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "en",
+      "slug": "seo-aeo-geo-being-found-in-search-and-ai",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:search-discoverability:en",
+      "cover": {
+        "src": "/insights/covers/search-discoverability-1600.webp",
+        "small": "/insights/covers/search-discoverability-640.webp",
+        "alt": "Screen with an abstract search interface beside a glass prism reflecting gold and violet light."
+      }
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "fr",
+      "slug": "seo-aeo-geo-visibilite-recherche-ia",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:search-discoverability:fr",
+      "cover": {
+        "src": "/insights/covers/search-discoverability-1600.webp",
+        "small": "/insights/covers/search-discoverability-640.webp",
+        "alt": "Écran affichant une recherche stylisée à côté d’un prisme de verre aux reflets dorés et violets."
+      }
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "es",
+      "slug": "seo-aeo-geo-visibilidad-buscadores-ia",
+      "publishedAt": "2026-11-29T20:20:00.000Z",
+      "updatedAt": "2026-11-29T20:20:00.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:search-discoverability:es",
+      "cover": {
+        "src": "/insights/covers/search-discoverability-1600.webp",
+        "small": "/insights/covers/search-discoverability-640.webp",
+        "alt": "Pantalla con una interfaz de búsqueda estilizada junto a un prisma de vidrio con reflejos dorados y violetas."
+      }
+    }
+  ],
+  "assets": [
+    "/insights/covers/website-social-1600.webp",
+    "/insights/covers/website-social-640.webp",
+    "/insights/covers/workwear-1600.webp",
+    "/insights/covers/workwear-640.webp",
+    "/insights/covers/acquisition-1600.webp",
+    "/insights/covers/acquisition-640.webp",
+    "/insights/covers/after-hours-calls-1600.webp",
+    "/insights/covers/after-hours-calls-640.webp",
+    "/insights/covers/nfc-reviews-1600.webp",
+    "/insights/covers/nfc-reviews-640.webp",
+    "/insights/covers/small-business-ai-1600.webp",
+    "/insights/covers/small-business-ai-640.webp",
+    "/insights/covers/website-cost-1600.webp",
+    "/insights/covers/website-cost-640.webp",
+    "/insights/covers/shopfront-signage-1600.webp",
+    "/insights/covers/shopfront-signage-640.webp",
+    "/insights/covers/search-discoverability-1600.webp",
+    "/insights/covers/search-discoverability-640.webp"
+  ]
+}

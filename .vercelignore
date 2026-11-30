@@ -1,0 +1,7 @@
+/public/rebranding/refs/
+/.npm-cache/
+/dist/
+/dist-production/
+/dist-international/
+/.env*
+/.codex-assets/

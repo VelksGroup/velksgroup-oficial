@@ -1,0 +1,30 @@
+{
+  "articles": [
+    {
+      "groupId": "piloto-editorial",
+      "locale": "pt-PT",
+      "slug": "piloto-editorial",
+      "title": "Registo de teste editorial",
+      "excerpt": "Exemplo de importação para o ambiente isolado.",
+      "body": "## O que validar\n\nConfirme a importação, a revisão e a pré-visualização do rascunho. Este exemplo requer desenvolvimento antes de ser elegível para publicação.",
+      "category": "strategy",
+      "tags": [
+        "teste"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "",
+        "alt": ""
+      },
+      "metaTitle": "Registo de teste editorial",
+      "metaDescription": "Exemplo para testar o contrato de importação.",
+      "sources": [],
+      "serviceIds": [
+        "web"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "pilot:editorial:pt-PT:2026-11-28"
+    }
+  ]
+}

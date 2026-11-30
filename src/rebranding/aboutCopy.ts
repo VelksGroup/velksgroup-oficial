@@ -1,0 +1,173 @@
+import type { Locale } from './international';
+
+type AboutCopy = {
+  hero: readonly [string,string]; intro:string;
+  story:string; timeline:readonly [string,string];
+  founders:string; people:Record<'sofia-marques'|'lucca-gagliardi',readonly [string,string,string]>;
+  shared:string; sharedBody:readonly [string,string]; disciplines:readonly [string,string];
+  beliefs:string; values:readonly (readonly [string,string])[];
+  presence:string; presenceBody:string;
+  offices:readonly [string,string]; markets:readonly [string,string]; representation:string;
+  approach:string; approachBody:string;
+  close:readonly [string,string]; closeBody:string;
+  recommendations:string; links:readonly [string,string,string,string];
+};
+
+export const aboutCopy = {
+  'pt-PT': {
+    hero:['Duas visões.', 'Um propósito.'],
+    intro:'Unimos estratégia, tecnologia e criatividade para construir o futuro das empresas.',
+    story:'A nossa história começou antes da VELKS.',
+    timeline:[
+      'Desde 2021, construímos a nossa trajetória profissional entre o marketing, as vendas, o desenvolvimento tecnológico e a inteligência artificial.',
+      'Dessa experiência nasceu a VELKS Group, com o propósito de aproximar a tecnologia das necessidades dos negócios, independentemente da sua dimensão.',
+    ],
+    founders:'Quem está por detrás da VELKS?',
+    people:{
+      'sofia-marques':['Gestão, Liderança & Vendas.',
+        'De origem portuguesa, Sofia lidera a estratégia, a gestão empresarial, o posicionamento da marca e o desenvolvimento comercial da VELKS.',
+        'A sua mentalidade assenta na compreensão das necessidades de cada empresa, na capacidade de identificar oportunidades e na construção de relações comerciais sustentáveis.'],
+      'lucca-gagliardi':['Prospecção, Automação & Tecnologia.',
+        'Com raízes brasileiras e italianas, Lucca lidera a direção tecnológica, a engenharia digital, a automação e o desenvolvimento de soluções inteligentes da VELKS.',
+        'A sua mentalidade assenta na inovação, na eficiência operacional e na capacidade de transformar ideias complexas em soluções úteis para as empresas.'],
+    },
+    shared:'Competências diferentes. Uma visão partilhada.',
+    sharedBody:['Acreditamos que a estratégia define o caminho e a tecnologia permite percorrê-lo.',
+      'É desta complementaridade que nasce a VELKS: um ecossistema que reúne marketing, design, software, inteligência artificial e produtos personalizados para empresas.'],
+    disciplines:['Estratégia, liderança e vendas','Tecnologia, engenharia e automação'],
+    beliefs:'Aquilo em que acreditamos.',
+    values:[
+      ['Inovação com propósito.','A tecnologia deve resolver problemas, simplificar processos e criar oportunidades.'],
+      ['Transparência e integridade.','Valorizamos a confiança, a confidencialidade e a clareza em cada relação comercial.'],
+      ['Respeito e inclusão.','Acreditamos na diversidade, na igualdade de tratamento e no respeito pela identidade de todas as pessoas.'],
+      ['Ambição sem fronteiras.','Construímos para o presente, com a responsabilidade de pensar no futuro.'],
+    ],
+    presence:'Nascemos com uma visão internacional.',
+    presenceBody:'Com sede principal no Luxemburgo, sede secundária em França e representantes comerciais em Portugal e Espanha, atuamos no mundo todo através de soluções digitais, com especial enfoque na União Europeia e na América do Sul.',
+    offices:['Luxemburgo · Sede principal','França · Sede secundária'],
+    markets:['Portugal','Espanha'], representation:'Representação comercial',
+    approach:'Como trabalhamos consigo.',
+    approachBody:'Começamos por ouvir e perceber a fase em que a sua empresa se encontra. Definimos consigo o que é prioritário, ajustamos a proposta ao investimento disponível e aplicamos design e tecnologia onde fazem diferença no trabalho diário e na relação com os clientes.',
+    close:['O futuro não se espera.','Constrói-se.'],
+    closeBody:'Independentemente da dimensão da sua empresa ou da fase em que se encontra, estamos preparados para compreender os seus desafios e construir soluções à medida dos seus objetivos.',
+    recommendations:'Conheça o nosso trabalho',
+    links:['Explorar serviços', 'Ver o portfólio', 'Perguntas frequentes', 'VELKS Insights'],
+  },
+  en: {
+    hero:['Two perspectives.', 'One purpose.'],
+    intro:'We bring strategy, technology and creativity together to help build the future of businesses.',
+    story:'Our story began before VELKS.',
+    timeline:[
+      'Since 2021, our work has spanned marketing, sales, technology development and artificial intelligence.',
+      'That experience led to VELKS Group, with the aim of bringing technology closer to the needs of businesses of every size.',
+    ],
+    founders:'Who is behind VELKS?',
+    people:{
+      'sofia-marques':['Management, Leadership & Sales.',
+        'Originally from Portugal, Sofia leads strategy, business management, brand positioning and commercial development at VELKS.',
+        'She starts by understanding what each business needs, looking for opportunities and building commercial relationships that can last.'],
+      'lucca-gagliardi':['Prospecting, Automation & Technology.',
+        'With Brazilian and Italian roots, Lucca leads technology, digital engineering, automation and the development of intelligent systems at VELKS.',
+        'He focuses on innovation and operational efficiency, turning complex ideas into tools that are practical for businesses.'],
+    },
+    shared:'Different skills. A shared vision.',
+    sharedBody:['We believe strategy sets the direction and technology helps us get there.',
+      'That partnership is the foundation of VELKS, bringing together marketing, design, software, AI and customised products for businesses.'],
+    disciplines:['Strategy, leadership and sales','Technology, engineering and automation'],
+    beliefs:'What we believe in.',
+    values:[
+      ['Innovation with purpose.','Technology should solve problems, simplify processes and create opportunities.'],
+      ['Transparency and integrity.','We value trust, confidentiality and clarity in every business relationship.'],
+      ['Respect and inclusion.','We believe in diversity, equal treatment and respect for every person’s identity.'],
+      ['Ambition without borders.','We build for the present while taking responsibility for what comes next.'],
+    ],
+    presence:'We began with an international outlook.',
+    presenceBody:'From our headquarters in Luxembourg and secondary office in France, with commercial representatives in Portugal and Spain, we provide digital services worldwide, with a particular focus on the European Union and South America.',
+    offices:['Luxembourg · Headquarters','France · Secondary office'],
+    markets:['Portugal','Spain'], representation:'Commercial representation',
+    approach:'How we work with you.',
+    approachBody:'We start by listening and understanding where your business is today. Together we set priorities, agree a proposal that fits your investment and apply design and technology where they can improve day-to-day work and customer relationships.',
+    close:['The future is ours', 'to build.'],
+    closeBody:'Whatever the size or stage of your business, we are ready to understand your challenges and build solutions around your goals.',
+    recommendations:'Explore our work',
+    links:['Explore services', 'View the portfolio', 'Frequently asked questions', 'VELKS Insights'],
+  },
+  fr: {
+    hero:['Deux regards.', 'Un même objectif.'],
+    intro:'Nous réunissons stratégie, technologie et créativité pour construire l’avenir des entreprises.',
+    story:'Notre histoire a commencé avant VELKS.',
+    timeline:[
+      'Depuis 2021, notre parcours professionnel s’est construit dans le marketing, la vente, le développement technologique et l’intelligence artificielle.',
+      'De cette expérience est née VELKS Group, avec l’objectif de rapprocher la technologie des besoins des organisations, quelle que soit leur taille.',
+    ],
+    founders:'Qui est derrière VELKS ?',
+    people:{
+      'sofia-marques':['Gestion, leadership et vente.',
+        'Originaire du Portugal, Sofia dirige la stratégie, la gestion de l’entreprise, le positionnement de la marque et le développement commercial de VELKS.',
+        'Elle s’attache à comprendre les besoins de chaque entreprise, à repérer les opportunités et à construire des relations commerciales durables.'],
+      'lucca-gagliardi':['Prospection, automatisation et technologie.',
+        'D’origine brésilienne et italienne, Lucca pilote la direction technologique, l’ingénierie numérique, l’automatisation et le développement de solutions intelligentes chez VELKS.',
+        'Il privilégie l’innovation et l’efficacité opérationnelle pour transformer des idées complexes en outils utiles aux entreprises.'],
+    },
+    shared:'Des compétences différentes. Une vision commune.',
+    sharedBody:['Nous pensons que la stratégie donne la direction et que la technologie permet d’avancer.',
+      'VELKS est née de cette complémentarité et réunit marketing, design, logiciels, intelligence artificielle et produits personnalisés pour les entreprises.'],
+    disciplines:['Stratégie, leadership et vente','Technologie, ingénierie et automatisation'],
+    beliefs:'Ce qui nous guide.',
+    values:[
+      ['Une innovation utile.','La technologie doit résoudre des problèmes, simplifier les processus et ouvrir des possibilités.'],
+      ['Transparence et intégrité.','Nous valorisons la confiance, la confidentialité et la clarté dans chaque relation commerciale.'],
+      ['Respect et inclusion.','Nous croyons à la diversité, à l’égalité de traitement et au respect de l’identité de chacun.'],
+      ['Une ambition sans frontières.','Nous construisons pour aujourd’hui en pensant aux responsabilités de demain.'],
+    ],
+    presence:'Une vision internationale dès le départ.',
+    presenceBody:'Avec un siège principal au Luxembourg, un bureau secondaire en France et des représentants commerciaux au Portugal et en Espagne, nous proposons des solutions numériques dans le monde entier, en privilégiant l’Union européenne et l’Amérique du Sud.',
+    offices:['Luxembourg · Siège principal','France · Bureau secondaire'],
+    markets:['Portugal','Espagne'], representation:'Représentation commerciale',
+    approach:'Comment nous travaillons avec vous.',
+    approachBody:'Nous commençons par vous écouter pour comprendre où en est votre entreprise. Nous définissons les priorités ensemble, adaptons la proposition à votre budget et intervenons là où le design et la technologie peuvent améliorer votre quotidien et la relation avec vos clients.',
+    close:['L’avenir se construit.', 'Dès aujourd’hui.'],
+    closeBody:'Quels que soient la taille et le stade de développement de votre entreprise, nous sommes prêts à comprendre vos défis et à construire des solutions à la mesure de vos objectifs.',
+    recommendations:'Découvrir notre travail',
+    links:['Explorer les services', 'Voir le portfolio', 'Questions fréquentes', 'VELKS Insights'],
+  },
+  es: {
+    hero:['Dos visiones.', 'Un propósito.'],
+    intro:'Unimos estrategia, tecnología y creatividad para construir el futuro de las empresas.',
+    story:'Nuestra historia empezó antes de VELKS.',
+    timeline:[
+      'Desde 2021, nuestra trayectoria profesional abarca el marketing, las ventas, el desarrollo tecnológico y la inteligencia artificial.',
+      'De esa experiencia nació VELKS Group, con el objetivo de acercar la tecnología a las necesidades de los negocios de cualquier tamaño.',
+    ],
+    founders:'¿Quién está detrás de VELKS?',
+    people:{
+      'sofia-marques':['Gestión, liderazgo y ventas.',
+        'De origen portugués, Sofia lidera la estrategia, la gestión empresarial, el posicionamiento de la marca y el desarrollo comercial de VELKS.',
+        'Su enfoque parte de comprender las necesidades de cada empresa, detectar oportunidades y construir relaciones comerciales duraderas.'],
+      'lucca-gagliardi':['Prospección, automatización y tecnología.',
+        'Con raíces brasileñas e italianas, Lucca dirige la tecnología, la ingeniería digital, la automatización y el desarrollo de soluciones inteligentes en VELKS.',
+        'Su enfoque se basa en la innovación y la eficiencia operativa para convertir ideas complejas en herramientas útiles para las empresas.'],
+    },
+    shared:'Habilidades distintas. Una visión compartida.',
+    sharedBody:['Creemos que la estrategia marca el rumbo y la tecnología permite avanzar.',
+      'De esa complementariedad nace VELKS, que reúne marketing, diseño, software, inteligencia artificial y productos personalizados para empresas.'],
+    disciplines:['Estrategia, liderazgo y ventas','Tecnología, ingeniería y automatización'],
+    beliefs:'En qué creemos.',
+    values:[
+      ['Innovación con propósito.','La tecnología debe resolver problemas, simplificar procesos y abrir oportunidades.'],
+      ['Transparencia e integridad.','Valoramos la confianza, la confidencialidad y la claridad en cada relación comercial.'],
+      ['Respeto e inclusión.','Creemos en la diversidad, la igualdad de trato y el respeto a la identidad de todas las personas.'],
+      ['Ambición sin fronteras.','Construimos para el presente con la responsabilidad de pensar en el futuro.'],
+    ],
+    presence:'Nacimos con una visión internacional.',
+    presenceBody:'Con sede principal en Luxemburgo, oficina secundaria en Francia y representantes comerciales en Portugal y España, trabajamos en todo el mundo mediante soluciones digitales, con especial atención a la Unión Europea y Sudamérica.',
+    offices:['Luxemburgo · Sede principal','Francia · Oficina secundaria'],
+    markets:['Portugal','España'], representation:'Representación comercial',
+    approach:'Cómo trabajamos contigo.',
+    approachBody:'Empezamos escuchando para comprender en qué momento se encuentra tu empresa. Acordamos las prioridades, ajustamos la propuesta a la inversión disponible y aplicamos diseño y tecnología donde pueden mejorar el trabajo diario y la relación con los clientes.',
+    close:['El futuro no se espera.', 'Se construye.'],
+    closeBody:'Sea cual sea el tamaño o la etapa de tu empresa, estamos preparados para entender tus retos y construir soluciones a la medida de tus objetivos.',
+    recommendations:'Conoce nuestro trabajo',
+    links:['Explorar servicios', 'Ver el portafolio', 'Preguntas frecuentes', 'VELKS Insights'],
+  },
+} satisfies Record<Locale, AboutCopy>;

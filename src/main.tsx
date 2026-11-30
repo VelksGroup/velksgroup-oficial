@@ -7,6 +7,6 @@ import { Analytics } from "@vercel/analytics/react";
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />
-    <Analytics/>
+    {__VELKS_OPERATIONAL__ && <Analytics />}
   </StrictMode>,
 );

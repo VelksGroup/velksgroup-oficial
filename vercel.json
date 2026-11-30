@@ -1,17 +1,19 @@
 {
-  "rewrites": [
-    {
-      "source": "/orion/api/(.*)",
-      "destination": "https://orion-capture-widget.vercel.app/api/$1"
-    }
-  ],
+  "git": { "deploymentEnabled": { "main": false } },
+  "buildCommand": "npm run build:preview",
+  "functions": { "api/editorial.ts": { "includeFiles": "server/editorial/shells-preview.json" } },
+  "installCommand": "npm ci --ignore-scripts --no-audit --no-fund",
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
         {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self' 'unsafe-inline' 'unsafe-eval' https://fonts.googleapis.com https://fonts.gstatic.com https://images.unsplash.com https://cdn.pixabay.com https://orion-capture-widget.vercel.app; img-src 'self' data: https:; connect-src 'self' https:;"
+          "value": "default-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com https://images.unsplash.com https://cdn.pixabay.com; img-src 'self' data: https:; object-src 'none'; form-action 'self'; script-src 'self' 'sha256-WCYjykROh5iXrrtz6RYDVcOUOl9Xn8JdHReVtlDzDGE=' 'sha256-iW5yaAUf8NsiNrjKpzt39bUKuWeU0BluVebT9OguyjE='; connect-src 'self';"
         },
         {
           "key": "Strict-Transport-Security",
@@ -35,5 +37,51 @@
         }
       ]
     }
-  ]
+  ],
+  "rewrites": [
+    { "source": "/rebranding-preview/admin/editorial/:action{/}?", "destination": "/api/editorial?_insights=panel&_action=:action" },
+    { "source": "/rebranding-preview/admin/editorial{/}?", "destination": "/api/editorial?_insights=panel" },
+    { "source": "/rebranding-preview/:locale(pt|en|fr|es)/blog/:slug{/}?", "destination": "/api/editorial?_insights=blog&_locale=:locale&_slug=:slug" },
+    { "source": "/rebranding-preview/:locale(pt|en|fr|es)/blog{/}?", "destination": "/api/editorial?_insights=blog&_locale=:locale" },
+    { "source": "/insights-media/:asset{/}?", "destination": "/api/editorial?_insights=media&_asset=:asset" },
+    {
+      "source": "/rebranding-preview",
+      "destination": "/rebranding-preview/index.html"
+    },
+    {
+      "source": "/rebranding-preview/personalizar",
+      "destination": "/rebranding-preview/personalizar/index.html"
+    },
+    {
+      "source": "/rebranding-preview/academy/privacidade",
+      "destination": "/rebranding-preview/academy/privacidade/index.html"
+    },
+    {
+      "source": "/rebranding-preview/:locale(pt|fr|es|en)",
+      "destination": "/rebranding-preview/:locale(pt|fr|es|en)/index.html"
+    },
+    {
+      "source": "/rebranding-preview/:locale(pt|fr|es|en)/:institutional(perguntas-frequentes|faq|questions-frequentes|preguntas-frecuentes|sobre|about|a-propos|nosotros){/}?",
+      "destination": "/rebranding-preview/:locale/:institutional/index.html"
+    },
+    {
+      "source": "/rebranding-preview/:locale(pt|fr|es|en)/:studio(personalizar|customize|personnaliser)",
+      "destination": "/rebranding-preview/:locale(pt|fr|es|en)/:studio(personalizar|customize|personnaliser)/index.html"
+    },
+    {
+      "source": "/rebranding-preview/:locale(pt|fr|es|en)/:section(servicos|services|servicios)/:slug([a-z0-9-]+)",
+      "destination": "/rebranding-preview/:locale/:section/:slug/index.html"
+    },
+    {
+      "source": "/rebranding-preview/:locale(pt|fr|es|en)/academy/:privacy(privacidade|privacy|confidentialite|privacidad)",
+      "destination": "/rebranding-preview/:locale(pt|fr|es|en)/academy/:privacy(privacidade|privacy|confidentialite|privacidad)/index.html"
+    }
+  ],
+  "proxy": {
+    "entrypoint": "proxy.ts",
+    "matcher": [
+      "/rebranding-preview",
+      "/rebranding-preview/"
+    ]
+  }
 }

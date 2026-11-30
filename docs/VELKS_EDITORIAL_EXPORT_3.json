@@ -1,0 +1,588 @@
+{
+  "articles": [
+    {
+      "groupId": "website-cost",
+      "locale": "pt-PT",
+      "slug": "quanto-custa-website-profissional-pequena-empresa",
+      "title": "Quanto custa criar um website profissional para uma pequena empresa?",
+      "excerpt": "Compare propostas de website pelo âmbito, funcionalidades, conteúdos e custos recorrentes. Use um briefing curto para perceber onde vale a pena investir.",
+      "body": "O custo de um website profissional depende do trabalho necessário para cumprir o objetivo da empresa. Um site que apresenta serviços e encaminha pedidos tem um âmbito diferente de uma loja com pagamentos ou de uma experiência 3D. Para comparar propostas, peça que cada uma separe o investimento inicial dos custos recorrentes e identifique quem entrega conteúdos, configurações e manutenção.\n\n## Comece pelo percurso que o visitante precisa de completar\n\nEscreva em uma frase o que espera que a pessoa faça. Uma empresa de remodelações pode querer receber fotografias e a localização da obra antes de marcar uma visita. Uma clínica pode precisar de explicar especialidades, equipas e horários antes de encaminhar para um sistema de marcação. Um hotel pode encaminhar para uma plataforma de reservas existente. Estes exemplos são hipotéticos. Cada percurso tem campos, integrações e verificações diferentes.\n\nFaça uma lista das páginas indispensáveis à primeira versão. Para cada página, indique a pergunta a que deve responder e a ação que deve permitir. Uma página adicional com estrutura diferente e conteúdo original tende a exigir mais trabalho do que uma página que reutiliza um modelo editorial. Conte igualmente as versões linguísticas e quem vai fornecer e rever as traduções.\n\n## O que pesa no orçamento inicial\n\n### Design, conteúdos e revisão\n\nO design deve mostrar a oferta e orientar a leitura num telemóvel. Peça que o orçamento diga se inclui estrutura, desenho visual, produção ou adaptação de textos, tratamento de imagens e quantas rondas de revisão estão previstas. Se já tem fotografias ou uma identidade visual, confirme se pode utilizá-las no site e se a resolução chega para o formato pretendido. Conteúdos ainda por preparar afetam o calendário mesmo quando o desenvolvimento é simples.\n\n### Funcionalidades, integrações e testes\n\nUm formulário breve, um catálogo pesquisável e uma área de cliente têm níveis diferentes de configuração e teste. Identifique para onde vai cada pedido, quem responde e o que acontece se um serviço externo estiver indisponível. Se precisa de vender online, compare uma proposta de [e-commerce](service:ecommerce). Se o visitante precisa de explorar um produto ou espaço, especifique o modelo e os dispositivos numa proposta de [website 3D](service:web3d). A descrição dos testes deve refletir a funcionalidade que vai utilizar.\n\n## Separe o lançamento da operação mensal\n\nPeça uma linha para domínio, alojamento, backups, licenças externas e manutenção. Confirme quem gere cada conta, que acesso a empresa recebe e como são aprovadas alterações depois da entrega. O alojamento mantém o site disponível. A manutenção pode incluir atualizações, apoio ou alterações de conteúdo, conforme a proposta. Se há ferramentas externas com cobrança por utilização ou dependências técnicas, peça um exemplo de como o custo muda quando o volume cresce.\n\nNo lançamento, verifique ligações, navegação por teclado, legibilidade, desempenho no telemóvel e o percurso real do pedido. Uma equipa pode, por exemplo, enviar um contacto de teste sem dados de cliente, confirmar a entrega e só depois anunciar o site. Inclua no plano quem monitoriza falhas e em que condições é possível reverter a publicação.\n\n## Como comparar duas propostas com o mesmo briefing\n\n- Compare páginas, idiomas e funcionalidades incluídos com a mesma lista de requisitos.\n- Peça os critérios para aceitar cada entrega e a divisão de responsabilidades sobre conteúdos e revisão.\n- Some custos iniciais e recorrentes no horizonte que lhe interessa. Assinale o que depende de terceiros ou de consumo.\n- Confirme acesso a contas, manutenção, apoio e condições para expansão. Registe as exclusões antes de adjudicar.\n\n## O que enviar ao pedir orçamento\n\nPrepare a atividade da empresa, o público, o objetivo principal, os materiais existentes e dois ou três exemplos de páginas úteis. Identifique integrações obrigatórias e prioridades se houver um limite de orçamento ou um prazo desejado. Consulte a página de [websites profissionais](service:web) e use o [configurador](home:contacto) para descrever o que pretende. Com esse briefing, a equipa pode propor um primeiro âmbito e explicar o que pode ficar para uma fase seguinte.",
+      "category": "web",
+      "tags": [
+        "quanto custa um website profissional",
+        "orçamento de website",
+        "website para pequena empresa",
+        "manutenção de website"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/website-cost-1600.webp",
+        "small": "/insights/covers/website-cost-640.webp",
+        "alt": "Portátil com um esboço de website e caderno de planeamento sobre uma mesa de madeira."
+      },
+      "metaTitle": "Quanto custa criar um website profissional para uma pequena empresa? | VELKS Insights",
+      "metaDescription": "Compare propostas de website pelo âmbito, funcionalidades, conteúdos e custos recorrentes. Use um briefing curto para perceber onde vale a pena investir.",
+      "sources": [
+        {
+          "title": "W3C WAI · Introduction to Web Accessibility",
+          "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "MDN · Why web performance is important",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/why_web_performance",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "ecommerce",
+        "web3d"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:website-cost:pt-PT"
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "en",
+      "slug": "how-much-does-a-small-business-website-cost",
+      "title": "How much does a professional website cost for a small business?",
+      "excerpt": "Compare website quotes by scope, functionality, content and running costs. A short brief helps you decide where to invest first.",
+      "body": "The cost of a small-business website depends on what it needs to do. A site that explains services and generates enquiries calls for a different scope from a store that takes payments or a site that lets people explore a product in 3D. Ask every supplier to separate the initial project and recurring costs, with a clear division of responsibility for content, integrations and upkeep.\n\n## Define the job the visitor needs to complete\n\nWrite down the outcome in one sentence. A renovation company might need photos and a postcode before arranging a site visit. A clinic may need to explain its specialities and opening times before passing a visitor to a booking service. A guesthouse may already have a reservation system and only need a link to the right room. These hypothetical briefs call for different fields, connections and checks.\n\nList the pages needed for the first release. Give each one a question to answer and an action to support. A page with a new layout and original copy generally needs more work than a page built on a reusable layout. List each language too, and say who will supply and review translations.\n\n## What makes up the initial quote?\n\n### Design, content and review\n\nAsk whether the quote covers information architecture, visual design, writing or editing, image preparation and review rounds. Design should make the offer easy to understand on a phone. If you already have a brand guide or product photography, check that you have usage rights and a suitable file size. Content still awaiting decisions can affect the schedule even on a straightforward build.\n\n### Features, connections and testing\n\nA brief form, a searchable catalogue and a customer account each involve different configuration and testing. Decide where enquiries go, who picks them up and what customers see if an external service is unavailable. For online sales, get a separate [e-commerce scope](service:ecommerce). If customers should be able to inspect a product or space, describe the models and supported devices when discussing a [3D website](service:web3d). The checks should follow the features your customers will use.\n\n## Budget for the site after launch\n\nAsk for an itemised view of the domain, hosting, backups, third-party licences and maintenance. Confirm who manages each account, what access the business receives and how changes are authorised after handover. Hosting keeps the site available. Maintenance can cover updates, support or changes to content, depending on the quote. If an external service bills by usage, ask how costs would change at a different level of demand.\n\nAt launch, check links, keyboard navigation, legibility, mobile performance and the enquiry journey. A team can send a test enquiry with no customer details, confirm delivery and then announce the site. Agree who monitors failures and what a rollback would entail.\n\n## Compare two quotes using the same brief\n\n- Compare the pages, languages and features against the same set of requirements.\n- Ask how each output is accepted and who prepares the content and signs off changes.\n- Add up initial and recurring costs over the period you need. Flag third-party charges and usage-dependent fees.\n- Check account ownership, support, ongoing work and extension costs. Record exclusions before commissioning.\n\n## What to send with a request for a quote\n\nDescribe the business, the audience and the main objective. Gather the materials you already have and two or three examples of pages that would help your visitors. List required integrations and which features matter most if the budget or turnaround is limited. Explore [professional websites](service:web) and use the [project configurator](home:contacto) to describe your requirements. With a clear brief, the team can explain what to deliver first and what could follow later.",
+      "category": "web",
+      "tags": [
+        "small business website cost",
+        "website design quote",
+        "website scope",
+        "website maintenance"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/website-cost-1600.webp",
+        "small": "/insights/covers/website-cost-640.webp",
+        "alt": "Laptop displaying a website draft beside an open planning notebook on a wooden desk."
+      },
+      "metaTitle": "How much does a professional website cost for a small business? | VELKS Insights",
+      "metaDescription": "Compare website quotes by scope, functionality, content and running costs. A short brief helps you decide where to invest first.",
+      "sources": [
+        {
+          "title": "W3C WAI · Introduction to Web Accessibility",
+          "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "MDN · Why web performance is important",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/why_web_performance",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "ecommerce",
+        "web3d"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:website-cost:en"
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "fr",
+      "slug": "combien-coute-site-internet-petite-entreprise",
+      "title": "Combien coûte un site internet professionnel pour une petite entreprise ?",
+      "excerpt": "Comparez le périmètre, les fonctionnalités, les contenus et les frais récurrents. Un cahier des charges court permet de fixer les priorités.",
+      "body": "Le coût d’un site professionnel dépend de ce qu’il doit permettre de faire. Un site qui présente des prestations et recueille des demandes suppose un autre périmètre qu’une boutique avec paiement ou un site qui présente un produit en trois dimensions. Pour comparer les devis, demandez que chacun sépare la création et les dépenses récurrentes. Précisez les responsabilités sur les contenus, les intégrations et la maintenance.\n\n## Définir l’action que le visiteur doit pouvoir accomplir\n\nFormulez le résultat attendu en une phrase. Une entreprise de rénovation peut demander des photos et l’adresse du chantier avant de proposer un rendez-vous. Un cabinet peut avoir besoin de présenter ses spécialités et ses horaires avant d’orienter vers un outil de prise de rendez-vous. Un hôtel peut déjà disposer d’un système de réservation et simplement vouloir orienter vers la chambre choisie. Ces exemples hypothétiques supposent des champs, des connexions et des contrôles différents.\n\nListez les pages indispensables au lancement. Précisez la question à laquelle chaque page répond et l’action qu’elle facilite. Une page à la structure nouvelle et aux textes originaux représente généralement plus de travail qu’une page construite sur un gabarit réutilisable. Recensez les langues et convenez de la personne qui fournit puis valide les traductions.\n\n## Les postes du devis initial\n\n### Conception, contenus et validation\n\nVérifiez si le devis comprend la structure, le design, la rédaction ou l’adaptation des textes, la préparation des images et les allers-retours de validation. Le design doit aider à comprendre l’offre sur un téléphone. Si vous disposez déjà de photos ou d’une charte, vérifiez les droits d’utilisation et la résolution des fichiers. Des textes ou des visuels en attente peuvent décaler le calendrier même pour un site simple.\n\n### Fonctionnalités, intégrations et tests\n\nUn formulaire court, un catalogue avec recherche et un espace client demandent des configurations et des tests différents. Décidez où arrivent les demandes, qui y répond et ce que voit le visiteur si un service externe est indisponible. Pour la vente en ligne, demandez un périmètre distinct pour la [boutique en ligne](service:ecommerce). Si vos clients doivent explorer un produit ou un espace, précisez les modèles et appareils à couvrir pour le [site 3D](service:web3d). Les vérifications doivent suivre l’usage prévu.\n\n## Prévoir le fonctionnement après le lancement\n\nDemandez un détail pour le domaine, l’hébergement, les sauvegardes, les licences externes et la maintenance. Identifiez qui gère les comptes, les accès remis à l’entreprise et la manière de valider les modifications après livraison. L’hébergement rend le site disponible. La maintenance peut couvrir des mises à jour, de l’assistance ou des modifications de contenu, selon l’offre. Si un outil facture à l’usage, demandez ce qui change lorsque le volume augmente.\n\nÀ la mise en ligne, vérifiez les liens, la navigation au clavier, la lisibilité, la performance sur mobile et le parcours de contact. L’équipe peut envoyer une demande de test sans données de client, contrôler sa réception, puis annoncer l’ouverture du site. Convenez de la personne qui surveille les incidents et des conditions d’un retour à la version précédente.\n\n## Comparer deux devis sur la même base\n\n- Comparez les pages, les langues et les fonctionnalités à partir de la même liste d’exigences.\n- Faites préciser les critères de validation et qui prépare les contenus et approuve les modifications.\n- Additionnez les frais initiaux et récurrents sur la durée retenue. Repérez les coûts tiers et ceux qui varient avec l’usage.\n- Vérifiez les accès, l’assistance, la maintenance et les modalités d’extension. Consignez les exclusions avant de commander.\n\n## Les éléments à transmettre pour un devis\n\nPrésentez l’activité, le public et le résultat recherché. Réunissez les ressources disponibles et deux ou trois exemples de pages utiles. Mentionnez les intégrations indispensables et les priorités en cas de budget ou de délai limité. Consultez l’offre [sites web professionnels](service:web) et décrivez votre projet dans le [configurateur](home:contacto). L’équipe pourra définir un périmètre de départ et les fonctions à envisager par la suite.",
+      "category": "web",
+      "tags": [
+        "prix site internet professionnel",
+        "devis création de site",
+        "site internet pour TPE",
+        "maintenance de site internet"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/website-cost-1600.webp",
+        "small": "/insights/covers/website-cost-640.webp",
+        "alt": "Ordinateur portable affichant une maquette de site à côté d’un carnet ouvert sur une table en bois."
+      },
+      "metaTitle": "Combien coûte un site internet professionnel pour une petite entreprise ? | VELKS Insights",
+      "metaDescription": "Comparez le périmètre, les fonctionnalités, les contenus et les frais récurrents. Un cahier des charges court permet de fixer les priorités.",
+      "sources": [
+        {
+          "title": "W3C WAI · Introduction to Web Accessibility",
+          "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "MDN · Why web performance is important",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/why_web_performance",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "ecommerce",
+        "web3d"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:website-cost:fr"
+    },
+    {
+      "groupId": "website-cost",
+      "locale": "es",
+      "slug": "cuanto-cuesta-web-profesional-pequena-empresa",
+      "title": "¿Cuánto cuesta crear una web profesional para una pequeña empresa?",
+      "excerpt": "Compara el alcance, las funciones, los contenidos y los costes recurrentes. Una descripción breve del proyecto ayuda a priorizar la inversión.",
+      "body": "El coste de una web profesional depende de lo que deba permitir hacer. Una página que presenta servicios y recibe solicitudes tiene un alcance distinto al de una tienda con pagos o una web que permite explorar productos en 3D. Para comparar presupuestos, pide que cada propuesta separe el proyecto inicial de los costes recurrentes y aclare quién prepara el contenido, configura las integraciones y mantiene la web.\n\n## Define qué necesita hacer el visitante\n\nResume el resultado en una frase. Una empresa de reformas puede pedir fotos y la dirección del inmueble antes de concertar una visita. Una clínica puede necesitar explicar especialidades y horarios antes de derivar a una herramienta de citas. Un hotel que ya acepta reservas puede querer enlazar directamente a una habitación. Son casos hipotéticos que requieren campos, conexiones y comprobaciones diferentes.\n\nHaz una lista de las páginas imprescindibles para el lanzamiento. Indica qué pregunta responde cada una y qué acción facilita. Una página con estructura y contenido propios suele requerir más trabajo que una adaptada de un diseño reutilizable. Incluye los idiomas y acuerda quién aporta y revisa las traducciones.\n\n## Qué se incluye en el presupuesto inicial\n\n### Diseño, contenidos y revisión\n\nPide que se especifique si la oferta incluye estructura, diseño visual, redacción o adaptación de textos, preparación de imágenes y rondas de revisión. El diseño debe ayudar a entender la oferta desde un móvil. Si ya dispones de fotografías o una guía de marca, comprueba los permisos de uso y la resolución. Un contenido pendiente puede retrasar el calendario incluso en un desarrollo sencillo.\n\n### Funciones, integraciones y pruebas\n\nUn formulario breve, un catálogo con buscador y un área privada exigen configuraciones y pruebas distintas. Determina dónde llegan las solicitudes, quién responde y qué ocurre si un proveedor externo está caído. Si necesitas vender por internet, compara un presupuesto para [comercio electrónico](service:ecommerce). Si el visitante debe explorar un producto o espacio, concreta los modelos y dispositivos para la [web 3D](service:web3d). Las pruebas deben cubrir las funciones que utilizarán tus visitantes.\n\n## Calcula los costes después del lanzamiento\n\nPide un desglose de dominio, alojamiento, copias de seguridad, licencias externas y mantenimiento. Confirma quién gestiona las cuentas, qué acceso recibe la empresa y cómo se aprueban cambios tras la entrega. El alojamiento mantiene la web disponible. El mantenimiento puede incluir actualizaciones, soporte o cambios en los contenidos según el acuerdo. Si un servicio externo cobra por uso, pide un ejemplo de cómo variaría el coste con otro volumen.\n\nAntes de lanzar, comprueba los enlaces, la navegación con teclado, la legibilidad, el rendimiento móvil y el recorrido hasta el contacto. El equipo puede enviar una consulta de prueba sin datos de clientes, confirmar que llega y anunciar la web después. Define quién vigila los fallos y cómo podría recuperarse la versión anterior.\n\n## Compara dos propuestas con los mismos requisitos\n\n- Contrasta páginas, idiomas y funciones con la misma lista de requisitos.\n- Pide los criterios de aceptación y confirma quién facilita el contenido y valida cambios.\n- Suma los costes iniciales y recurrentes del periodo que te interesa. Señala los costes externos y variables.\n- Comprueba el acceso a las cuentas, la asistencia, el mantenimiento y las condiciones de ampliación. Registra las exclusiones antes de contratar.\n\n## Qué enviar al solicitar un presupuesto\n\nDescribe la actividad, el público y el objetivo principal. Reúne los materiales existentes y dos o tres ejemplos de páginas útiles. Incluye las integraciones imprescindibles y las prioridades si hay un límite de presupuesto o plazo. Consulta la oferta de [webs profesionales](service:web) y explica tu caso en el [configurador](home:contacto). Con ese contexto, el equipo puede proponer un primer alcance y dejar otras funciones para más adelante.",
+      "category": "web",
+      "tags": [
+        "precio web para pequeña empresa",
+        "presupuesto de diseño web",
+        "web para pymes",
+        "mantenimiento web"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/website-cost-1600.webp",
+        "small": "/insights/covers/website-cost-640.webp",
+        "alt": "Portátil con un borrador de una web y cuaderno de planificación abierto sobre una mesa de madera."
+      },
+      "metaTitle": "¿Cuánto cuesta crear una web profesional para una pequeña empresa? | VELKS Insights",
+      "metaDescription": "Compara el alcance, las funciones, los contenidos y los costes recurrentes. Una descripción breve del proyecto ayuda a priorizar la inversión.",
+      "sources": [
+        {
+          "title": "W3C WAI · Introduction to Web Accessibility",
+          "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "MDN · Why web performance is important",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/why_web_performance",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "ecommerce",
+        "web3d"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:website-cost:es"
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "pt-PT",
+      "slug": "lonas-montras-sinaletica-visibilidade-lojas",
+      "title": "Lonas, montras e sinalética: como tornar um estabelecimento mais visível?",
+      "excerpt": "Escolha entre lona, vinil e sinalética a partir da distância de leitura, do suporte e da duração. Prepare um briefing que facilite a comparação de orçamentos.",
+      "body": "Escolha a peça pela tarefa que a pessoa deve completar. A sinalética da fachada identifica o estabelecimento à distância. O vinil de montra comunica informação junto ao vidro. A lona é útil para uma mensagem temporária quando existe um suporte adequado. Uma combinação pode funcionar bem se cada peça tiver uma função clara e se a produção respeitar exposição, instalação e manutenção.\n\n## Observe o percurso antes de escolher o suporte\n\nFotografe a fachada a partir dos dois sentidos da rua, da entrada e do ponto onde alguém decide parar. Veja onde árvores, carros ou reflexos podem esconder a mensagem. Uma oficina junto a uma estrada pode precisar de um nome legível em movimento. Uma clínica num edifício partilhado pode beneficiar mais de uma indicação de entrada e piso. Uma loja pedonal costuma ter tempo para comunicar alguns detalhes perto da montra. São exemplos hipotéticos para testar prioridades em cada espaço.\n\nRegiste três situações de leitura. De longe, o visitante precisa de reconhecer a marca ou a atividade. Junto à montra, pode procurar horários ou uma campanha. Dentro do espaço, pode precisar de orientação para receção, caixas ou zonas de atendimento. Posicione uma mensagem em cada ponto adequado e escolha as palavras que ajudam a executar a ação.\n\n## Onde funciona cada material\n\n### Lona para campanhas e períodos definidos\n\nA lona pode comunicar uma abertura, mudança de localização ou campanha sazonal. Confirme se existe um ponto de fixação adequado, a dimensão útil, a exposição a vento e chuva e quanto tempo deve ficar montada. Peça que o orçamento especifique material, acabamento, fixação e se inclui colocação ou retirada. Uma montagem exterior deve ser avaliada por um instalador adequado ao suporte e às condições do local.\n\n### Vinil para vidro, visibilidade e privacidade\n\nUm vinil de recorte pode apresentar nome e horário sem preencher toda a superfície. Um filme translúcido pode dar privacidade e preservar parte da luz. Um filme perfurado pode favorecer a visibilidade a partir de um lado, dependendo da iluminação, da instalação e do produto. Peça uma amostra para testar o efeito de dia e ao anoitecer. Indique o tipo de vidro, o lado de aplicação e o estado do suporte para receber uma indicação técnica adequada.\n\n### Sinalética de identificação e orientação\n\nPara uma placa de identificação, verifique a distância de leitura, a exposição e a forma de montagem antes de escolher o acabamento. Na sinalética interior, agrupe informações por decisão. Uma seta e o nome de um destino podem ser suficientes num corredor, enquanto a receção pode apresentar instruções complementares. Mantenha legibilidade com bom contraste e espaço em torno dos caracteres.\n\n## Use a identidade visual sem sobrecarregar a fachada\n\nSelecione o nome, o símbolo e as cores com base no que a pessoa precisa de reconhecer naquele ponto. Se o logótipo tem elementos finos, peça uma prova no tamanho real. Teste se o resultado continua nítido com a luz habitual da rua. Se a loja usa várias peças, use as mesmas regras de composição em todas. Um projeto de [identidade visual](service:brand) ajuda a documentar onde aplicar versões, cores e margens de segurança.\n\nAntes de aprovar a impressão, confirme a posição na fachada, a legibilidade e a manutenção. Verifique com o responsável pelo imóvel e com a autoridade local as regras aplicáveis a intervenções na fachada, quando necessário. Se o layout inclui um QR Code, teste no tamanho e na posição de utilização. Mantenha as informações essenciais também escritas.\n\n## O que incluir no pedido de orçamento\n\nEnvie fotografias de frente e de contexto, medidas, tipo de superfície, mensagem, tempo de exposição, quantidade, local e data pretendida. Junte o logótipo em formato adequado e diga se precisa de arte final, transporte ou instalação. Confirme na proposta quem fornece cada parte do trabalho. Consulte o [catálogo de produtos](home:produtos) para identificar as peças e use o pedido de orçamento para discutir o conjunto com a equipa.",
+      "category": "brand",
+      "tags": [
+        "sinalética para estabelecimentos",
+        "vinil de montra",
+        "lonas publicitárias",
+        "sinalização de loja"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/shopfront-signage-1600.webp",
+        "small": "/insights/covers/shopfront-signage-640.webp",
+        "alt": "Fachada de um estabelecimento com sinalética em metal, grafismo translúcido na montra e bandeira de tecido."
+      },
+      "metaTitle": "Lonas, montras e sinalética: como tornar um estabelecimento mais visível? | VELKS Insights",
+      "metaDescription": "Escolha entre lona, vinil e sinalética a partir da distância de leitura, do suporte e da duração. Prepare um briefing que facilite a comparação de orçamentos.",
+      "sources": [
+        {
+          "title": "3M · Window and Glass Graphics",
+          "url": "https://www.3m.com/3M/en_US/graphics-signage-us/applications/windows-and-glass/",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "3M · Application: Signage",
+          "url": "https://multimedia.3m.com/mws/media/2419610O/3m-instruction-bulletin-application-signage-ra-pdf.pdf",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "banner",
+        "windowVinyl",
+        "indoorSignage"
+      ],
+      "cta": "signage",
+      "idempotencyKey": "seed:shopfront-signage:pt-PT"
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "en",
+      "slug": "banners-window-graphics-shopfront-signage",
+      "title": "Banners, window graphics and signage: how can a shopfront stand out?",
+      "excerpt": "Choose materials for your premises by reading distance, surface and display period. Put together a brief you can use to compare signage quotes.",
+      "body": "Choose each sign for the task it needs to do. A fascia sign identifies a business from a distance. Window graphics help people read information as they approach. A banner suits a temporary message when there is a suitable way to attach it. A mix can work well when each piece has a purpose and the materials suit exposure, installation and maintenance.\n\n## Walk past the premises before choosing a material\n\nPhotograph the site from both directions, at the entrance and from the point where people decide to stop. Look for parked vehicles, trees or reflections that might obstruct the message. A garage on a busy road may need a name that is readable in motion. A clinic in a shared building might get more value from an entrance sign and a floor number. A shop on a pedestrian street often has time to communicate a little more by the window. Use these hypothetical examples to test the priorities for your own frontage.\n\nThink about three reading distances. From afar, a visitor needs to recognise a name or trade. At the window, they might want opening hours or details of a campaign. Inside, the next step could be finding reception or a checkout. Assign each message to the place where it helps the decision.\n\n## What each material is good for\n\n### Banners for campaigns with set dates\n\nA banner can announce an opening, a move or a seasonal campaign. Check the fixing points, usable area, weather exposure and how long the banner needs to stay up. Request a quote that specifies the material, finish and fixings and states whether it covers installation and removal. A qualified installer should assess the support and site conditions for outdoor work.\n\n### Window film for information, light and privacy\n\nCut vinyl can show a name and opening times while leaving most of the glass clear. Translucent film can offer privacy while letting some light through. Perforated film can favour visibility from one side depending on the product, installation and lighting. Test a sample during the day and after dusk. Share the type of glazing, the planned application side and the surface condition with the supplier.\n\n### Identification and wayfinding\n\nFor an identification sign, consider the reading distance, exposure and mounting method before selecting a finish. Indoors, group the information by decision. A destination and an arrow may be enough in a corridor, while a reception desk can carry additional instructions. Preserve contrast and space around the characters so people have time to read.\n\n## Keep the frontage recognisable across formats\n\nChoose the name, mark and colours that visitors need to recognise in each location. If the logo has fine details, request a proof at full size and view it in the usual street light. Use a shared set of rules if you are adding several signs. A [visual identity project](service:brand) can document the versions, colours and clear space to use.\n\nBefore approving print, confirm placement, legibility and maintenance. Consult the premises manager and local authority if your project calls for changes to the façade. If a QR code is part of the artwork, test it at the intended size and position. Keep the essential details readable without a scan.\n\n## What to include in a signage brief\n\nSend photos, measurements, surface details, planned wording, display period, quantities, location and target date. Include the logo in a suitable format and state whether you need final artwork, transport or installation. Ask the supplier to confirm who is responsible for each part. Use the [business products catalogue](home:produtos) to identify the relevant pieces and request a quote for the combination.",
+      "category": "brand",
+      "tags": [
+        "shopfront signage",
+        "shop window graphics",
+        "outdoor banners",
+        "business signage"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/shopfront-signage-1600.webp",
+        "small": "/insights/covers/shopfront-signage-640.webp",
+        "alt": "Business frontage with a metal sign, translucent graphics on the shop window and a fabric flag."
+      },
+      "metaTitle": "Banners, window graphics and signage: how can a shopfront stand out? | VELKS Insights",
+      "metaDescription": "Choose materials for your premises by reading distance, surface and display period. Put together a brief you can use to compare signage quotes.",
+      "sources": [
+        {
+          "title": "3M · Window and Glass Graphics",
+          "url": "https://www.3m.com/3M/en_US/graphics-signage-us/applications/windows-and-glass/",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "3M · Application: Signage",
+          "url": "https://multimedia.3m.com/mws/media/2419610O/3m-instruction-bulletin-application-signage-ra-pdf.pdf",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "banner",
+        "windowVinyl",
+        "indoorSignage"
+      ],
+      "cta": "signage",
+      "idempotencyKey": "seed:shopfront-signage:en"
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "fr",
+      "slug": "baches-vitrines-signaletique-visibilite-commerce",
+      "title": "Bâches, vitrines et signalétique : comment rendre un commerce plus visible ?",
+      "excerpt": "Choisissez le support selon la distance de lecture, la surface et la durée d’exposition. Préparez un dossier pour comparer les devis de signalétique.",
+      "body": "Choisissez chaque support selon l’action qu’il doit faciliter. Une enseigne identifie le commerce de loin. Un film sur la vitrine présente des informations à proximité. Une bâche convient à un message temporaire si le support permet une fixation adaptée. Plusieurs formats peuvent se compléter si leur rôle est clair et si le choix tient compte de l’exposition, de la pose et de l’entretien.\n\n## Observer le parcours des passants avant de choisir\n\nPhotographiez la devanture depuis les deux sens de la rue, devant l’entrée et à l’endroit où une personne décide de s’arrêter. Repérez les arbres, les véhicules ou les reflets susceptibles de masquer le message. Un garage le long d’une route peut avoir besoin d’un nom lisible en mouvement. Un cabinet dans un bâtiment partagé peut privilégier une indication d’accès et le numéro d’étage. Un commerce dans une rue piétonne peut présenter plus de détails au niveau de la vitrine. Ces exemples aident à préciser les priorités du lieu.\n\nPensez à trois distances de lecture. De loin, un passant veut reconnaître le nom ou l’activité. Devant la vitrine, il peut chercher les horaires ou les détails d’une offre. À l’intérieur, il peut avoir besoin de trouver l’accueil ou les caisses. Placez l’information là où elle facilite la prochaine décision.\n\n## Les usages adaptés à chaque support\n\n### Une bâche pour une période définie\n\nUne bâche peut annoncer une ouverture, un déménagement ou une campagne saisonnière. Vérifiez la zone disponible, les points d’ancrage, l’exposition au vent et à la pluie et la durée de pose. Demandez un devis qui précise le matériau, les finitions, la fixation et la prise en charge éventuelle de la pose et de la dépose. Pour une pose extérieure, un professionnel qualifié doit évaluer le support et les conditions du site.\n\n### Un film de vitrine pour informer ou préserver l’intimité\n\nUn vinyle découpé peut afficher le nom et les horaires en laissant le verre dégagé. Un film translucide préserve l’intimité tout en laissant passer une partie de la lumière. Un film perforé peut favoriser la visibilité depuis un côté en fonction du produit, de la pose et de l’éclairage. Testez un échantillon de jour et à la tombée de la nuit. Indiquez le type de verre, le côté prévu et l’état du support au fournisseur.\n\n### Une signalétique pour identifier et orienter\n\nPour une enseigne, examinez la distance de lecture, l’exposition et le mode de fixation avant de sélectionner une finition. À l’intérieur, regroupez les informations par décision. Une flèche et une destination peuvent suffire dans un couloir. À l’accueil, des renseignements complémentaires peuvent être utiles. Prévoyez un contraste suffisant et de l’espace autour des caractères.\n\n## Garder une identité reconnaissable\n\nChoisissez le nom, le symbole et les couleurs à partir de ce que le passant doit reconnaître à chaque emplacement. Si le logo comporte des traits fins, demandez une épreuve à taille réelle et regardez-la dans la lumière habituelle du lieu. Utilisez les mêmes règles de composition sur les différents supports. Un projet d’[identité visuelle](service:brand) peut formaliser les versions du logo, les couleurs et les marges de sécurité.\n\nAvant de valider l’impression, vérifiez l’implantation, la lisibilité et l’entretien. Renseignez-vous auprès du responsable du local et de l’autorité concernée si le projet implique une intervention sur la façade. Si le visuel comporte un QR code, testez-le à la taille et à la position prévues. Laissez les informations essentielles accessibles sans scan.\n\n## Préparer une demande de devis\n\nEnvoyez les photos, les mesures, le type de surface, le texte, la durée d’exposition, les quantités, le lieu et la date souhaitée. Ajoutez le logo dans un format adapté et indiquez les besoins en fichier d’impression, transport ou installation. Faites préciser qui fournit chaque prestation. Consultez le [catalogue de produits](home:produtos) pour identifier les supports à réunir dans le devis.",
+      "category": "brand",
+      "tags": [
+        "signalétique de commerce",
+        "vitrophanie",
+        "bâche publicitaire",
+        "enseigne de magasin"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/shopfront-signage-1600.webp",
+        "small": "/insights/covers/shopfront-signage-640.webp",
+        "alt": "Devanture avec une enseigne métallique, un graphisme translucide sur la vitrine et un drapeau en tissu."
+      },
+      "metaTitle": "Bâches, vitrines et signalétique : comment rendre un commerce plus visible ? | VELKS Insights",
+      "metaDescription": "Choisissez le support selon la distance de lecture, la surface et la durée d’exposition. Préparez un dossier pour comparer les devis de signalétique.",
+      "sources": [
+        {
+          "title": "3M · Window and Glass Graphics",
+          "url": "https://www.3m.com/3M/en_US/graphics-signage-us/applications/windows-and-glass/",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "3M · Application: Signage",
+          "url": "https://multimedia.3m.com/mws/media/2419610O/3m-instruction-bulletin-application-signage-ra-pdf.pdf",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "banner",
+        "windowVinyl",
+        "indoorSignage"
+      ],
+      "cta": "signage",
+      "idempotencyKey": "seed:shopfront-signage:fr"
+    },
+    {
+      "groupId": "shopfront-signage",
+      "locale": "es",
+      "slug": "lonas-escaparates-senaletica-visibilidad-comercio",
+      "title": "Lonas, escaparates y señalética: ¿cómo hacer más visible un comercio?",
+      "excerpt": "Elige soportes según la distancia de lectura, la superficie y la duración de la exposición. Prepara la información necesaria para comparar presupuestos.",
+      "body": "Elige cada pieza según la acción que deba facilitar. Un rótulo identifica el negocio a distancia. El vinilo de escaparate permite leer información cerca del cristal. La lona sirve para un mensaje temporal cuando hay una forma segura de fijarla. Puedes combinar piezas si cada una cumple una función y la producción tiene en cuenta la exposición, la colocación y el mantenimiento.\n\n## Observa el recorrido antes de elegir un material\n\nFotografía la fachada desde ambos sentidos de la calle, desde la entrada y desde el punto donde una persona decide parar. Fíjate en vehículos, árboles o reflejos que puedan tapar el mensaje. Un taller junto a una carretera puede necesitar un nombre legible desde un vehículo. En una clínica de un edificio compartido, el acceso y el número de planta pueden importar más. En una tienda de calle peatonal, el escaparate permite comunicar algunos detalles. Estos ejemplos hipotéticos sirven para valorar prioridades.\n\nConsidera tres distancias de lectura. Desde lejos se debe reconocer el nombre o la actividad. Junto al escaparate, una persona puede buscar el horario o los detalles de una campaña. Dentro del local, puede necesitar encontrar la recepción o la caja. Coloca cada mensaje donde ayude a tomar la siguiente decisión.\n\n## Qué puede aportar cada soporte\n\n### Lonas para campañas con fechas\n\nUna lona puede anunciar una apertura, un traslado o una campaña de temporada. Comprueba los anclajes, el espacio útil, la exposición al viento y la lluvia y cuánto tiempo estará colocada. Pide que el presupuesto detalle el material, el acabado, la fijación y si incluye montaje o retirada. Un instalador cualificado debe valorar el soporte y las condiciones para montajes en el exterior.\n\n### Vinilos para información, luz y privacidad\n\nEl vinilo de corte puede mostrar el nombre y el horario sin cubrir todo el cristal. Una lámina translúcida puede aportar privacidad y dejar pasar parte de la luz. Una película microperforada puede favorecer la visión desde un lado según el producto, la instalación y la luz. Prueba una muestra de día y al anochecer. Explica el tipo de cristal, el lado de colocación y el estado de la superficie.\n\n### Rótulos para identificar y orientar\n\nPara una placa identificativa, comprueba la distancia de lectura, la exposición y la fijación antes de elegir el acabado. En el interior, agrupa la información según la decisión que deba tomar el visitante. Una flecha y un nombre pueden ser suficientes en un pasillo. En recepción se pueden mostrar instrucciones adicionales. Deja espacio alrededor del texto y utiliza buen contraste para facilitar la lectura.\n\n## Mantén la identidad en todos los formatos\n\nElige el nombre, el símbolo y los colores que la persona necesita reconocer en cada lugar. Si el logotipo tiene detalles finos, solicita una prueba al tamaño final y obsérvala con la luz habitual de la calle. Aplica los mismos criterios de composición si vas a producir varias piezas. Un trabajo de [identidad visual](service:brand) puede especificar versiones, colores y márgenes de seguridad.\n\nAntes de aprobar la impresión, confirma la posición, la legibilidad y el mantenimiento. Consulta al responsable del local y a la autoridad competente si la intervención afecta a la fachada. Si incluyes un código QR, comprueba que se puede leer desde la posición prevista. Deja la información esencial también por escrito.\n\n## Qué incluir en la solicitud de presupuesto\n\nEnvía fotos generales y de detalle, medidas, superficie, mensaje, duración, cantidades, ubicación y fecha deseada. Añade el logotipo en un formato adecuado e indica si necesitas arte final, transporte o montaje. Pide que se confirme quién aporta cada parte. Utiliza el [catálogo de productos para empresas](home:produtos) para identificar las piezas y solicitar un presupuesto conjunto.",
+      "category": "brand",
+      "tags": [
+        "rótulos para comercios",
+        "vinilo para escaparates",
+        "lonas publicitarias",
+        "señalética comercial"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/shopfront-signage-1600.webp",
+        "small": "/insights/covers/shopfront-signage-640.webp",
+        "alt": "Fachada comercial con un rótulo metálico, gráfica translúcida en el escaparate y una bandera de tela."
+      },
+      "metaTitle": "Lonas, escaparates y señalética: ¿cómo hacer más visible un comercio? | VELKS Insights",
+      "metaDescription": "Elige soportes según la distancia de lectura, la superficie y la duración de la exposición. Prepara la información necesaria para comparar presupuestos.",
+      "sources": [
+        {
+          "title": "3M · Window and Glass Graphics",
+          "url": "https://www.3m.com/3M/en_US/graphics-signage-us/applications/windows-and-glass/",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "3M · Application: Signage",
+          "url": "https://multimedia.3m.com/mws/media/2419610O/3m-instruction-bulletin-application-signage-ra-pdf.pdf",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "banner",
+        "windowVinyl",
+        "indoorSignage"
+      ],
+      "cta": "signage",
+      "idempotencyKey": "seed:shopfront-signage:es"
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "pt-PT",
+      "slug": "seo-aeo-geo-descoberta-google-ia",
+      "title": "SEO, AEO e GEO: como ajudar a sua empresa a ser encontrada na pesquisa e na IA?",
+      "excerpt": "Entenda onde SEO, AEO e GEO se cruzam e aplique um plano para tornar serviços, contactos e informações da empresa mais fáceis de encontrar e verificar.",
+      "body": "Comece com informação pública clara, fácil de rastrear e útil para quem procura o seu serviço. Uma empresa pode trabalhar a descoberta tradicional, responder diretamente a dúvidas e tornar o seu conteúdo mais fácil de verificar pelos sistemas de pesquisa com IA. SEO, AEO e GEO são formas de organizar esse trabalho. O resultado depende de como cada plataforma rastreia, indexa e apresenta fontes, entre outros fatores.\n\n## O que muda na prática\n\n**SEO** é o trabalho de melhorar a estrutura e o conteúdo para motores de pesquisa. Inclui páginas úteis, links rastreáveis, títulos específicos, navegação acessível e uma versão canónica clara por idioma. Num site de serviços, uma página deve explicar o que a empresa faz, onde atua e como uma pessoa pode pedir ajuda.\n\n**AEO** descreve a preparação de respostas úteis e diretas. Escreva a pergunta como um cliente a faria e responda no primeiro parágrafo. Desenvolva depois as condições que alteram a resposta. A pergunta “Instalam sinalética fora da minha cidade?” pede primeiro informação sobre cobertura e, a seguir, os fatores que afetam a proposta.\n\n**GEO** é um termo usado para o trabalho de tornar a informação mais interpretável e verificável em experiências de pesquisa generativa. Ajuda ter fontes identificáveis, explicações com contexto, datas quando são relevantes e informação consistente sobre a empresa. A documentação do Google indica que a base técnica e editorial de SEO continua válida para as suas funcionalidades de IA e que a apresentação de páginas depende dos seus sistemas.\n\n## Um exemplo para uma pequena empresa\n\nImagine uma oficina com três tipos de serviço e horários diferentes ao sábado. Uma página de serviço deve explicar o trabalho, identificar a localização e ligar ao contacto certo. O [Perfil de Empresa no Google](service:profile) pode mostrar os horários reais e os meios de contacto usados pela oficina. Uma página de perguntas frequentes pode esclarecer se é possível deixar o veículo fora do horário e que informação deve ser enviada ao pedir um orçamento.\n\nQuanto mais concreta for a resposta, mais fácil é verificar. Use um link para a página de contacto correta e mantenha coerentes o nome da empresa, a área de serviço e os horários. Se algo variar por localização, explicite isso na página correspondente. Em [redes sociais](service:social), comunique alterações e direcione o leitor para a informação que consegue manter atualizada.\n\n## Torne a fonte acessível\n\n### Valide o que existe no HTML inicial\n\nAbra uma página e confirme título, texto principal, contactos e links. Verifique se as versões linguísticas têm os seus próprios URLs e se a pesquisa encontra a versão pretendida. Use o sitemap para listar páginas que podem ser indexadas. Em dados estruturados, descreva apenas informação que a pessoa também consegue encontrar na página. Evite acrescentar avaliações ou qualificações que não consegue verificar.\n\n### Separe descoberta de políticas de treino\n\nAlguns fornecedores distinguem o rastreamento para pesquisa do uso de conteúdo para treino. A documentação do OpenAI descreve configurações independentes para OAI-SearchBot e GPTBot. O Google documenta separadamente a pesquisa e o token Google-Extended. Leia a política de cada fornecedor antes de alterar robots.txt. Um ficheiro de orientação editorial pode ajudar a registar URLs e entidade, mas a apresentação em respostas depende da plataforma e da consulta.\n\n## Por onde começar esta semana\n\n- Escolha três dúvidas comerciais que a equipa recebe com frequência e associe cada uma a uma página existente.\n- Atualize identidade, horários e contactos no website e nos perfis que a empresa controla.\n- Verifique no dispositivo móvel o percurso entre a resposta, o serviço e o contacto.\n- Use a Search Console para verificar indexação, páginas com impressões e mudanças por consulta. Compare períodos equivalentes e confirme os pedidos recebidos pelos canais que pode medir.\n\nUm [website profissional](service:web) dá à empresa um lugar próprio para explicar a oferta e manter as referências atualizadas. Comece pelas páginas que os clientes mais precisam e ligue-as à [FAQ institucional](page:faq) ou a materiais de [VELKS Insights](page:blog) quando trouxerem contexto útil.",
+      "category": "strategy",
+      "tags": [
+        "SEO AEO GEO",
+        "pesquisa com inteligência artificial",
+        "visibilidade no Google",
+        "informação empresarial verificável"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/search-discoverability-1600.webp",
+        "small": "/insights/covers/search-discoverability-640.webp",
+        "alt": "Ecrã com uma interface de pesquisa abstrata e prisma de vidro que reflete luz dourada e violeta."
+      },
+      "metaTitle": "SEO, AEO e GEO: como ajudar a sua empresa a ser encontrada na pesquisa e na IA? | VELKS Insights",
+      "metaDescription": "Entenda onde SEO, AEO e GEO se cruzam e aplique um plano para tornar serviços, contactos e informações da empresa mais fáceis de encontrar e verificar.",
+      "sources": [
+        {
+          "title": "Google Search Central · SEO Starter Guide",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Central · AI features and your website",
+          "url": "https://developers.google.com/search/docs/appearance/ai-features",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Central · Google-Extended",
+          "url": "https://developers.google.com/crawling/docs/google-extended",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Console · Get started",
+          "url": "https://support.google.com/webmasters/answer/9008080",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "OpenAI · Overview of bots",
+          "url": "https://developers.openai.com/api/docs/bots",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "profile",
+        "social"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:search-discoverability:pt-PT"
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "en",
+      "slug": "seo-aeo-geo-being-found-in-search-and-ai",
+      "title": "SEO, AEO and GEO: how can a business be found in search and AI?",
+      "excerpt": "See how SEO, AEO and GEO fit together. Make your services, contact details and business information easier to find and verify.",
+      "body": "Start with useful public information that a person or crawler can reach. A business can improve traditional discovery, answer questions directly and make its content easier to verify in AI search experiences. SEO, AEO and GEO are ways to organise that work. Whether a platform shows a page or cites it depends in part on how that platform crawls, indexes and selects sources.\n\n## What the terms mean in practice\n\n**SEO** is the work of improving a site for search engines. It includes useful pages, crawlable links, specific titles, accessible navigation and a clear canonical page for each language. A service page should explain what the business does, where it works and how someone can ask for help.\n\n**AEO** describes making answers easy to find and understand. Write the question the way a customer would ask it and give a direct answer in the opening paragraph. Then explain what changes it. A question like “Can you install a sign outside my town?” calls for an answer about coverage followed by what affects the quote.\n\n**GEO** describes efforts to make information easier to interpret and verify in generative search. Identifiable sources, relevant dates, explanatory context and consistent business details help readers check statements. Google's documentation says its existing SEO foundations apply to AI features in Search, with inclusion determined by its systems.\n\n## An example for a small business\n\nImagine a garage with three services and shorter Saturday hours. Each service page can explain the work and link to the right contact. The [Google Business Profile](service:profile) can show the garage's actual opening times and contact options. A FAQ can explain whether vehicles can be dropped off out of hours and what details to include when asking for a quote.\n\nConcrete information is easier to verify. Link to the right contact and check that the company name, hours and service area are consistent. If opening times differ by location, explain that on the relevant page. Use [social channels](service:social) to announce changes and point people to information you can keep up to date.\n\n## Make the source accessible\n\n### Check the initial HTML\n\nLook for the title, main copy, contacts and links. Check that language versions have separate URLs and that search can surface the intended version. Use a sitemap for indexable pages. If you use structured data, describe information a reader can also find on the page. Keep ratings and qualifications out unless you can verify them.\n\n### Review crawler policies for discovery and training\n\nSome providers distinguish search discovery from model training. OpenAI documents independent controls for OAI-SearchBot and GPTBot. Google documents search crawling separately from its Google-Extended product token. Read the provider's rules before changing robots.txt. A reference file can help document entity details and links, while a platform decides which sources appear for a particular query.\n\n## Where to start this week\n\n- Take three questions your team gets regularly and match each one to an existing page.\n- Update the name, opening hours and contact details on the site and on profiles you control.\n- Test the journey from question to service and contact on a phone.\n- Use Search Console to check indexing and impressions by page and query. Compare equivalent periods and keep track of enquiries from channels you can measure.\n\nA [professional website](service:web) gives the business a place to explain its offer and maintain its references. Start with the pages customers need most and connect them to the [company FAQ](page:faq) or [VELKS Insights](page:blog) where more context helps.",
+      "category": "strategy",
+      "tags": [
+        "SEO AEO GEO",
+        "AI search discoverability",
+        "Google visibility",
+        "verifiable business information"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/search-discoverability-1600.webp",
+        "small": "/insights/covers/search-discoverability-640.webp",
+        "alt": "Screen with an abstract search interface beside a glass prism reflecting gold and violet light."
+      },
+      "metaTitle": "SEO, AEO and GEO: how can a business be found in search and AI? | VELKS Insights",
+      "metaDescription": "See how SEO, AEO and GEO fit together. Make your services, contact details and business information easier to find and verify.",
+      "sources": [
+        {
+          "title": "Google Search Central · SEO Starter Guide",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Central · AI features and your website",
+          "url": "https://developers.google.com/search/docs/appearance/ai-features",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Central · Google-Extended",
+          "url": "https://developers.google.com/crawling/docs/google-extended",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Console · Get started",
+          "url": "https://support.google.com/webmasters/answer/9008080",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "OpenAI · Overview of bots",
+          "url": "https://developers.openai.com/api/docs/bots",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "profile",
+        "social"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:search-discoverability:en"
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "fr",
+      "slug": "seo-aeo-geo-visibilite-recherche-ia",
+      "title": "SEO, AEO et GEO : comment rendre son entreprise visible dans la recherche et l’IA ?",
+      "excerpt": "Comprenez comment le SEO, l’AEO et le GEO se complètent. Rendez vos services et les informations de votre entreprise plus faciles à trouver et à vérifier.",
+      "body": "Commencez par mettre à disposition des informations utiles, accessibles au public et faciles à explorer. Une entreprise peut travailler son référencement, répondre directement aux questions et faciliter la vérification de ses contenus dans les outils de recherche avec IA. Le SEO, l’AEO et le GEO permettent de structurer ces efforts. L’affichage d’une page ou sa citation dépend notamment de la façon dont chaque service explore, indexe et sélectionne les sources.\n\n## Ce que recouvrent ces termes\n\nLe **SEO** désigne le travail sur la structure et le contenu d’un site pour les moteurs de recherche. Il inclut des pages utiles, des liens accessibles aux robots, des titres précis, une navigation accessible et une adresse de référence claire pour chaque langue. Une page de prestation explique le travail réalisé, la zone desservie et comment prendre contact.\n\nL’**AEO** consiste à rendre les réponses faciles à trouver et à comprendre. Formulez la question comme le ferait un client, puis donnez une réponse directe dans le premier paragraphe. Développez ensuite les conditions qui peuvent la modifier. À « Posez-vous des enseignes en dehors de ma ville ? », commencez par préciser la zone d’intervention, puis expliquez ce qui entre dans le devis.\n\nLe **GEO** désigne les démarches visant à rendre les informations plus faciles à interpréter et à vérifier dans la recherche générative. Des sources identifiables, des dates pertinentes, un contexte précis et des coordonnées cohérentes rendent les affirmations vérifiables. Google précise que ses bonnes pratiques SEO s’appliquent aussi à ses fonctions d’IA dans la recherche et que l’inclusion dépend de ses systèmes.\n\n## Un exemple pour une petite entreprise\n\nImaginez un garage qui propose trois services et ferme plus tôt le samedi. Chaque page de service explique les interventions et indique le bon contact. La [fiche d’établissement Google](service:profile) peut afficher les horaires à jour et les moyens de joindre le garage. Une FAQ peut préciser s’il est possible de déposer un véhicule hors horaires et les détails nécessaires pour demander un devis.\n\nDes informations concrètes sont plus faciles à contrôler. Reliez la page au contact adapté. Vérifiez la cohérence du nom, des horaires et de la zone d’intervention. Si les horaires diffèrent selon le lieu, indiquez-le sur la page concernée. Sur les [réseaux sociaux](service:social), signalez les changements et renvoyez vers les informations que vous tenez à jour.\n\n## Rendre la source accessible\n\n### Vérifier le HTML initial\n\nRepérez le titre, le texte principal, les contacts et les liens. Vérifiez que chaque version linguistique a sa propre URL et que la recherche peut trouver la version souhaitée. Le sitemap recense les pages qui peuvent être indexées. Dans les données structurées, décrivez les informations que le lecteur peut retrouver sur la page. La publication de notes ou qualifications exige des éléments vérifiables.\n\n### Vérifier les règles d’exploration et d’entraînement\n\nCertains fournisseurs distinguent l’exploration pour la recherche de l’usage de contenus pour l’entraînement. OpenAI documente des réglages distincts pour OAI-SearchBot et GPTBot. Chez Google, l’exploration pour la recherche et le jeton Google-Extended font l’objet d’une documentation séparée. Consultez les règles du fournisseur avant de modifier robots.txt. Un fichier de référence peut répertorier les informations et les liens d’une entreprise. La plateforme choisit les sources selon la requête.\n\n## Par quoi commencer cette semaine ?\n\n- Relevez trois questions fréquentes et associez chacune à une page existante.\n- Actualisez le nom, les horaires et les contacts sur le site et les profils que vous contrôlez.\n- Vérifiez sur téléphone le parcours entre la réponse, la prestation et le contact.\n- Consultez les pages indexées et les impressions par page et requête dans Search Console. Comparez des périodes équivalentes et vérifiez les demandes reçues sur les canaux que vous mesurez.\n\nUn [site professionnel](service:web) permet d’expliquer votre offre et de tenir les références à jour. Commencez par les pages prioritaires pour vos clients. Reliez-les à la [FAQ institutionnelle](page:faq) ou aux articles de [VELKS Insights](page:blog) lorsque cela apporte des précisions utiles.",
+      "category": "strategy",
+      "tags": [
+        "SEO AEO GEO",
+        "visibilité recherche IA",
+        "référencement naturel Google",
+        "informations d’entreprise vérifiables"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/search-discoverability-1600.webp",
+        "small": "/insights/covers/search-discoverability-640.webp",
+        "alt": "Écran affichant une recherche stylisée à côté d’un prisme de verre aux reflets dorés et violets."
+      },
+      "metaTitle": "SEO, AEO et GEO : comment rendre son entreprise visible dans la recherche et l’IA ? | VELKS Insights",
+      "metaDescription": "Comprenez comment le SEO, l’AEO et le GEO se complètent. Rendez vos services et les informations de votre entreprise plus faciles à trouver et à vérifier.",
+      "sources": [
+        {
+          "title": "Google Search Central · SEO Starter Guide",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Central · AI features and your website",
+          "url": "https://developers.google.com/search/docs/appearance/ai-features",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Central · Google-Extended",
+          "url": "https://developers.google.com/crawling/docs/google-extended",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Console · Get started",
+          "url": "https://support.google.com/webmasters/answer/9008080",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "OpenAI · Overview of bots",
+          "url": "https://developers.openai.com/api/docs/bots",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "profile",
+        "social"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:search-discoverability:fr"
+    },
+    {
+      "groupId": "search-discoverability",
+      "locale": "es",
+      "slug": "seo-aeo-geo-visibilidad-buscadores-ia",
+      "title": "SEO, AEO y GEO: ¿cómo facilitar que encuentren tu empresa en buscadores y en la IA?",
+      "excerpt": "Descubre cómo se complementan el SEO, el AEO y el GEO. Haz que tus servicios, contactos e información empresarial sean fáciles de encontrar y verificar.",
+      "body": "Empieza con información útil, pública y fácil de rastrear. Una empresa puede trabajar su visibilidad en buscadores, responder a dudas frecuentes y facilitar la verificación de su contenido en las experiencias de búsqueda con IA. El SEO, el AEO y el GEO organizan ese trabajo. La presentación y la cita de una página dependen, entre otros factores, de cómo cada plataforma rastrea, indexa y selecciona fuentes.\n\n## Qué significa cada término en la práctica\n\nEl **SEO** consiste en mejorar la estructura y el contenido para los buscadores. Incluye páginas útiles, enlaces rastreables, títulos concretos, navegación accesible y una página canónica clara para cada idioma. Una página de servicios debe explicar qué hace la empresa, dónde trabaja y cómo pedir ayuda.\n\nEl **AEO** se refiere a preparar respuestas fáciles de encontrar y entender. Escribe la pregunta como la haría un cliente y responde en el primer párrafo. Explica después qué condiciones pueden cambiar esa respuesta. Ante «¿Instaláis rótulos fuera de mi ciudad?», aclara primero la zona de cobertura y luego qué factores afectan al presupuesto.\n\nEl **GEO** agrupa prácticas para que la información sea más fácil de interpretar y verificar en la búsqueda generativa. Las fuentes identificables, las fechas pertinentes, el contexto y los datos de empresa coherentes ayudan a comprobar las afirmaciones. Google señala que sus fundamentos de SEO se aplican a las funciones de IA en la búsqueda y que sus sistemas deciden qué páginas aparecen.\n\n## Un ejemplo para una pequeña empresa\n\nImagina un taller con tres servicios y un horario reducido los sábados. Cada página puede explicar el trabajo y enlazar con el contacto apropiado. El [Perfil de Empresa de Google](service:profile) puede mostrar el horario actualizado y las opciones de contacto. Una página de preguntas frecuentes puede aclarar si es posible dejar el vehículo fuera de horario y qué datos enviar al solicitar un presupuesto.\n\nCuanto más concretos sean los datos, más fácil será comprobarlos. Enlaza al contacto adecuado y mantén coherentes el nombre del negocio, la zona de servicio y el horario. Si el horario depende del establecimiento, indícalo en la página correspondiente. Comunica cambios en [redes sociales](service:social) y dirige a los lectores a la información que puedas mantener actualizada.\n\n## Haz accesible la fuente\n\n### Comprueba el HTML inicial\n\nLocaliza el título, el texto principal, los contactos y los enlaces. Comprueba que cada idioma tiene su propia URL y que el buscador puede encontrar la versión adecuada. El sitemap debe enumerar las páginas aptas para la indexación. Si utilizas datos estructurados, describe información que el lector pueda encontrar en la página. Incluye solo valoraciones y cualificaciones que puedas comprobar.\n\n### Revisa los criterios de rastreo y entrenamiento\n\nAlgunos proveedores distinguen el rastreo para búsqueda del uso de contenidos para entrenar modelos. OpenAI documenta controles independientes para OAI-SearchBot y GPTBot. Google documenta por separado el rastreo para buscar y el identificador Google-Extended. Consulta las reglas de cada proveedor antes de cambiar robots.txt. Un archivo de referencia puede recoger datos de la empresa y enlaces. La plataforma decide qué fuentes muestra para cada consulta.\n\n## Por dónde empezar esta semana\n\n- Elige tres dudas que el equipo reciba a menudo y vincula cada una con una página existente.\n- Actualiza el nombre, el horario y los contactos en la web y en los perfiles que controlas.\n- Prueba en el móvil el recorrido que va de la respuesta al servicio y al contacto.\n- Utiliza Search Console para revisar la indexación y las impresiones por página y consulta. Compara periodos equivalentes y registra los contactos que puedas medir.\n\nUna [web profesional](service:web) permite explicar la oferta y mantener las referencias al día. Empieza por las páginas que más necesitan tus clientes y conéctalas con las [preguntas frecuentes](page:faq) o con [VELKS Insights](page:blog) cuando aporten información adicional.",
+      "category": "strategy",
+      "tags": [
+        "SEO AEO GEO",
+        "búsqueda con inteligencia artificial",
+        "visibilidad en Google",
+        "información de empresa verificable"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/search-discoverability-1600.webp",
+        "small": "/insights/covers/search-discoverability-640.webp",
+        "alt": "Pantalla con una interfaz de búsqueda estilizada junto a un prisma de vidrio con reflejos dorados y violetas."
+      },
+      "metaTitle": "SEO, AEO y GEO: ¿cómo facilitar que encuentren tu empresa en buscadores y en la IA? | VELKS Insights",
+      "metaDescription": "Descubre cómo se complementan el SEO, el AEO y el GEO. Haz que tus servicios, contactos e información empresarial sean fáciles de encontrar y verificar.",
+      "sources": [
+        {
+          "title": "Google Search Central · SEO Starter Guide",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Central · AI features and your website",
+          "url": "https://developers.google.com/search/docs/appearance/ai-features",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Central · Google-Extended",
+          "url": "https://developers.google.com/crawling/docs/google-extended",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "Google Search Console · Get started",
+          "url": "https://support.google.com/webmasters/answer/9008080",
+          "accessedAt": "2026-11-29"
+        },
+        {
+          "title": "OpenAI · Overview of bots",
+          "url": "https://developers.openai.com/api/docs/bots",
+          "accessedAt": "2026-11-29"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "profile",
+        "social"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:search-discoverability:es"
+    }
+  ]
+}

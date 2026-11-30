@@ -1,0 +1,456 @@
+{
+  "articles": [
+    {
+      "groupId": "website-social",
+      "locale": "pt-PT",
+      "slug": "website-ou-redes-sociais",
+      "title": "Website ou redes sociais: de que precisa realmente a sua empresa?",
+      "excerpt": "Use as redes para iniciar conversas e o website para concentrar a informação e facilitar o próximo passo. A ordem certa depende de como os seus clientes decidem.",
+      "body": "## Comece pelo passo que o cliente tem de dar\n\nUm website é normalmente a prioridade quando o cliente precisa de compreender o serviço, confirmar se a empresa trabalha na sua zona e pedir uma proposta. As redes sociais ganham importância quando a decisão depende de ver trabalhos recentes, acompanhar a marca ou fazer uma primeira pergunta. Se ambos os momentos existem, vale a pena dar uma função clara a cada canal.\n\nObserve as últimas conversas comerciais. As pessoas pediram exemplos, preços indicativos, horários ou uma explicação sobre o processo? Organize essas respostas onde sejam fáceis de partilhar. As perguntas que reaparecem em mensagens privadas são um bom ponto de partida para as páginas do site e para os conteúdos que publica.\n\n## O que deve viver num website próprio\n\nTenha uma página por serviço principal, com linguagem que o cliente reconheça. Explique o que resolve, quem costuma contratar e que informação ajuda a preparar um orçamento. Mostre exemplos que tenha autorização para divulgar. Se trabalha presencialmente, indique a zona e como combinar uma visita. Em cada página, proponha uma ação: marcar uma conversa, pedir um orçamento ou ver um trabalho semelhante.\n\nRegiste o domínio em nome da empresa, defina quem administra as contas e garanta acesso às cópias e aos materiais essenciais. Um domínio próprio dá-lhe um endereço que pode partilhar no orçamento, na assinatura do email ou num cartão. O site requer manutenção, sobretudo quando mudam os serviços e os contactos. Reserve tempo para o rever e confirme o percurso em telemóvel.\n\n## Onde as redes sociais fazem diferença\n\nUm perfil ativo permite mostrar detalhes que mudam de semana para semana: uma montra nova, a preparação de um trabalho ou a resposta a uma dúvida comum. Escolha os canais onde os seus clientes já conversam. Uma oficina que atende por telefone pode tirar mais partido de bons exemplos e contactos claros do que de publicar todos os dias.\n\nCombine uma rotina com quem acompanha as mensagens. Guarde as respostas úteis num lugar escolhido pela empresa, respeitando a privacidade dos clientes. As regras, os formatos e a distribuição do conteúdo são definidos por cada plataforma. Esta é uma razão prática para oferecer um endereço alternativo sempre que a conversa avança para um pedido comercial.\n\n## Um percurso que liga os dois canais\n\nImagine uma empresa de remodelações. Uma publicação mostra como preparou uma cozinha para a obra, com imagens que pode usar. O link leva a uma página de remodelações com as fases do projeto, a área atendida e os elementos para pedir uma visita. A pessoa chega pelo conteúdo e decide com informação que a empresa consegue atualizar de forma centralizada.\n\nA ligação também funciona na direção inversa. A página pode encaminhar para trabalhos recentes nas redes, enquanto a bio aponta para os serviços e contactos. Use a mesma designação comercial nos dois sítios e escolha o destino do link conforme a pergunta que a publicação levanta. Uma referência a um serviço deve levar à página desse serviço quando existir.\n\n## Faça um teste de cinco minutos no telemóvel\n\nPeça a alguém que não participou no projeto para abrir a publicação, encontrar o serviço e chegar ao contacto. Veja se consegue identificar o que a empresa faz, se atende a sua região e como pedir ajuda. Confirme também que os botões aparecem com texto claro, que o formulário indica o que é necessário e que o link continua a funcionar quando é partilhado numa mensagem. Registe onde surgiu a primeira hesitação e corrija esse ponto antes de promover o percurso.\n\n## Decida o que lançar primeiro\n\nSe perde tempo a explicar repetidamente o que faz, prepare primeiro uma página clara com oferta, prova e contacto. Se o site já explica bem o trabalho e poucas pessoas o descobrem, teste uma rotina curta de publicações e observe que perguntas e contactos chegam. Conte pedidos com informação suficiente, propostas enviadas e razões de recusa. As visualizações são um sinal de atenção. Cruze-as com o que ajudou a fechar a conversa.\n\nPara definir um ponto de partida, explore [Websites](service:web) e [Gestão de Redes Sociais](service:social). Anote o serviço prioritário, duas perguntas frequentes e o próximo passo que quer facilitar. Este pequeno guião ajuda a escolher um investimento proporcional à capacidade de resposta da equipa.",
+      "category": "web",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/website-social-1600.webp",
+        "small": "/insights/covers/website-social-640.webp",
+        "alt": "Computador e telemóvel mostram duas formas de apresentar a mesma coleção num atelier."
+      },
+      "metaTitle": "Website ou redes sociais: de que precisa realmente a sua empresa? | VELKS Insights",
+      "metaDescription": "Use as redes para iniciar conversas e o website para concentrar a informação e facilitar o próximo passo. A ordem certa depende de como os seus clientes decidem.",
+      "sources": [
+        {
+          "title": "Google Search Central: Guia de SEO",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "social"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:website-social:pt-PT"
+    },
+    {
+      "groupId": "website-social",
+      "locale": "en",
+      "slug": "website-or-social-media",
+      "title": "Website or social media: what does your business really need?",
+      "excerpt": "Use social channels to start conversations and your website to answer questions and make the next step clear. Which comes first depends on how your customers decide.",
+      "body": "## Start with the customer’s next step\n\nA website usually comes first when people need to understand your service, check whether you work in their area and request a quote. Social media matters more when they want to see recent work, follow your brand or ask a quick question. Many businesses need both. Give each a specific job based on the customer’s decision, and you can plan a smaller launch that still covers the essentials.\n\nLook back at your last few enquiries. Did people ask for examples, an idea of the cost, opening hours or an explanation of how you work? Put those answers somewhere easy to share. The questions that keep coming up in direct messages can inform both the pages you build and the posts you write.\n\n## What belongs on your own website\n\nGive each main service a page with a name customers recognise. Explain what it helps with, who typically buys it and what information you need to prepare a quote. Show examples you have permission to share. If you work in person, name the areas you cover and explain how to arrange a visit. Give each page one clear next step, such as booking a conversation, asking for a quote or viewing a similar project.\n\nRegister the domain to the business, decide who manages accounts and keep access to backups and core materials. You can use the same address in a quotation, your email signature and on a business card. A website takes upkeep when your offer or contact details change. Schedule a regular review and check the whole enquiry journey on a phone.\n\n## Where social channels help\n\nAn active profile can show what changes from week to week, such as a new display, work in progress or the answer to a common question. Pick channels where your customers already talk. A repair shop that handles enquiries by phone might get more from useful examples and a clear contact route than from posting every day.\n\nAgree who will check messages and when. Keep useful answers somewhere your team can access and respect customer privacy when handling conversations. Each platform sets its own formats, rules and distribution. Give customers another address to use when a conversation turns into a request for a quote.\n\n## Connect the two channels\n\nImagine a renovation firm sharing how it prepared a kitchen for work, using photos it has permission to publish. The post links to a service page outlining project stages, the area covered and what a homeowner needs to request a visit. People discover the business through the post and make a decision using information the company can keep up to date.\n\nThe connections work in both directions. The service page can point to recent work on social media, while the profile bio leads back to services and contact details. Use a consistent business name. Choose each destination based on the question your post raises. A post about one service can link straight to its page when that page exists.\n\n## Run a five-minute test on a phone\n\nAsk someone outside the project to open a post, find the right service and reach your contact details. See whether they can say what the business does, where it works and how to ask for help. Check that button labels explain what happens next, the form identifies required information and the link works when shared in a message. Note the first place where the person hesitates and fix it before investing in more promotion.\n\n## Decide what to launch first\n\nIf you repeatedly explain what you offer, start with a clear page that covers the offer, examples and contact information. If your website already explains the work well and few people find it, try a short publishing routine and review the enquiries it generates. Record requests with enough detail to quote, proposals sent and why people decline. Views tell you that someone paid attention. Compare them with the steps that helped the conversation progress.\n\nTo choose a starting point, explore [Websites](service:web) and [Social Media Management](service:social). Write down the service you most want to sell, two recurring questions and the next step you’d like customers to take. The answers will help you decide where to invest and what your team can keep up with.",
+      "category": "web",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/website-social-1600.webp",
+        "small": "/insights/covers/website-social-640.webp",
+        "alt": "A laptop and smartphone show two ways to present the same collection in a studio."
+      },
+      "metaTitle": "Website or social media: what does your business really need? | VELKS Insights",
+      "metaDescription": "Use social channels to start conversations and your website to answer questions and make the next step clear. Which comes first depends on how your customers decide.",
+      "sources": [
+        {
+          "title": "Google Search Central: SEO Starter Guide",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "social"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:website-social:en"
+    },
+    {
+      "groupId": "website-social",
+      "locale": "fr",
+      "slug": "site-web-ou-reseaux-sociaux",
+      "title": "Site web ou réseaux sociaux : de quoi votre entreprise a-t-elle besoin ?",
+      "excerpt": "Les réseaux lancent la conversation. Le site réunit les informations utiles et facilite le passage à l’action. L’ordre dépend du parcours de vos clients.",
+      "body": "## Partez de la prochaine étape du client\n\nUn site est souvent prioritaire si le client doit comprendre la prestation, vérifier votre zone d’intervention et demander un devis. Les réseaux sociaux sont précieux lorsqu’il souhaite découvrir vos réalisations récentes ou poser une première question. Si ces deux besoins existent, attribuez à chaque canal un rôle précis. Votre lancement peut rester simple tout en répondant aux questions essentielles.\n\nReprenez vos dernières conversations commerciales. Les personnes demandaient-elles des exemples, une idée du budget, vos horaires ou le déroulement d’une intervention ? Réunissez ces réponses à un endroit facile à partager. Les questions qui reviennent dans les messages privés peuvent servir à préparer les pages du site et vos publications.\n\n## Ce que votre site doit expliquer\n\nConsacrez une page à chaque prestation principale, avec des mots familiers à vos clients. Expliquez à qui elle s’adresse, ce qu’elle aide à résoudre et les informations nécessaires au devis. Montrez uniquement des réalisations que vous êtes autorisé à présenter. Pour un service sur place, indiquez votre secteur et les modalités de visite. Proposez une action par page : prendre rendez-vous, demander un devis ou découvrir un projet comparable.\n\nEnregistrez le domaine au nom de l’entreprise et désignez les personnes qui administrent les accès. Conservez les sauvegardes et les éléments nécessaires pour reprendre la gestion. Une adresse propre s’utilise dans un devis, une signature de courriel et sur une carte. Pensez à revoir les pages lorsque vos coordonnées ou l’offre évoluent. Faites le parcours complet depuis un téléphone.\n\n## Ce que les réseaux apportent\n\nUn profil actif montre ce qui évolue chaque semaine : une vitrine, la préparation d’un chantier ou la réponse à une question fréquente. Choisissez les réseaux que vos clients utilisent déjà. Un atelier qui traite ses demandes par téléphone peut tirer davantage de quelques exemples bien choisis et d’un contact clair que d’une publication quotidienne.\n\nDécidez qui répond aux messages et à quels moments. Conservez les réponses utiles dans un espace accessible à l’équipe et respectez la confidentialité des échanges. Chaque plateforme définit ses formats, ses règles et la diffusion. Prévoyez un autre moyen de contact lorsqu’une conversation devient une demande de devis.\n\n## Reliez vos canaux autour d’un exemple\n\nUne entreprise de rénovation publie des photos autorisées montrant la préparation d’une cuisine avant les travaux. Le lien mène à une page présentant les étapes de rénovation, le secteur couvert et les éléments nécessaires pour demander une visite. Le client découvre l’entreprise sur un réseau puis décide à partir d’informations que l’entreprise peut mettre à jour.\n\nLa circulation fonctionne dans les deux sens. Le site peut renvoyer vers des réalisations récentes et le profil vers les prestations et les coordonnées. Gardez le même nom d’entreprise sur les deux canaux. Choisissez le lien selon la question soulevée par la publication. Un contenu sur une prestation gagne à pointer vers la page qui lui est consacrée si elle existe.\n\n## Faites un essai de cinq minutes sur téléphone\n\nDemandez à une personne extérieure au projet d’ouvrir une publication, de trouver la prestation et de rejoindre le contact. Vérifiez si elle comprend votre activité, votre zone et comment demander de l’aide. Assurez-vous que les libellés des boutons annoncent l’étape suivante, que le formulaire précise les champs nécessaires et que le lien reste utilisable lorsqu’il est partagé par message. Repérez la première hésitation et corrigez ce point avant de promouvoir davantage le parcours.\n\n## Choisissez ce que vous lancez en premier\n\nSi vous expliquez sans cesse votre offre, commencez par une page claire avec des exemples et un moyen de vous joindre. Si votre site explique déjà bien votre travail et reste peu découvert, testez un rythme de publication simple. Notez les demandes assez précises pour produire un devis, les propositions envoyées et les motifs de refus. Les vues indiquent que le contenu a attiré l’attention. Comparez-les aux étapes qui ont fait avancer la discussion.\n\nPour définir votre point de départ, découvrez nos [sites web](service:web) et la [gestion des réseaux sociaux](service:social). Notez une prestation prioritaire, deux questions récurrentes et la prochaine étape à faciliter. Ces trois réponses servent à ajuster l’investissement à la capacité de suivi de votre équipe.",
+      "category": "web",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/website-social-1600.webp",
+        "small": "/insights/covers/website-social-640.webp",
+        "alt": "Un ordinateur et un téléphone présentent deux façons de montrer la même collection dans un atelier."
+      },
+      "metaTitle": "Site web ou réseaux sociaux : de quoi votre entreprise a-t-elle besoin ? | VELKS Insights",
+      "metaDescription": "Les réseaux lancent la conversation. Le site réunit les informations utiles et facilite le passage à l’action. L’ordre dépend du parcours de vos clients.",
+      "sources": [
+        {
+          "title": "Google Search Central : Guide SEO",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "social"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:website-social:fr"
+    },
+    {
+      "groupId": "website-social",
+      "locale": "es",
+      "slug": "sitio-web-o-redes-sociales",
+      "title": "Sitio web o redes sociales: ¿qué necesita realmente tu empresa?",
+      "excerpt": "Usa las redes para abrir conversaciones y tu web para resolver dudas y facilitar el siguiente paso. La prioridad depende de cómo decidan tus clientes.",
+      "body": "## Empieza por el siguiente paso del cliente\n\nUna web suele ser prioritaria cuando el cliente necesita entender qué haces, comprobar si trabajas en su zona y pedir presupuesto. Las redes sociales cobran importancia cuando busca trabajos recientes, quiere seguir a la marca o tiene una primera pregunta. Si aparecen ambas necesidades, asigna una función a cada canal. Puedes lanzar un proyecto pequeño que cubra lo esencial sin dispersar a tu equipo.\n\nRevisa las últimas conversaciones comerciales. ¿Te pidieron ejemplos, una orientación de precio, horarios o una explicación del proceso? Reúne esas respuestas en un lugar fácil de compartir. Las preguntas que aparecen una y otra vez en los mensajes privados sirven para decidir qué páginas necesitas y qué temas merece la pena publicar.\n\n## Qué debe explicar una web propia\n\nDedica una página a cada servicio principal con un nombre que el cliente reconozca. Explica qué resuelve, para quién es y qué información necesitas para preparar un presupuesto. Incluye ejemplos que tengas permiso para mostrar. Si el trabajo es presencial, indica las zonas que cubres y cómo concertar una visita. Ofrece un siguiente paso claro por página: pedir presupuesto, hablar con el equipo o ver un proyecto similar.\n\nRegistra el dominio a nombre de la empresa y decide quién administra las cuentas. Conserva acceso a las copias y materiales que necesitarías para cambiar de proveedor. La misma dirección puede aparecer en un presupuesto, en la firma del correo o en una tarjeta. Revisa la web cuando cambien la oferta y los datos de contacto y recorre todo el proceso desde un móvil.\n\n## Cuándo interesa dedicar tiempo a las redes\n\nUn perfil activo muestra aquello que cambia cada semana: un escaparate, la preparación de un trabajo o la respuesta a una duda común. Elige los canales donde tus clientes ya conversan. Un taller que atiende por teléfono puede sacar más partido de buenos ejemplos y un contacto claro que de publicar todos los días.\n\nAcordad quién consulta los mensajes y cuándo. Guarda las respuestas útiles donde el equipo pueda acceder y cuida la privacidad de los clientes. Cada plataforma decide sus formatos, normas y distribución. Facilita otra dirección de contacto cuando la conversación se convierta en una solicitud comercial.\n\n## Cómo conectar ambos canales\n\nImagina una empresa de reformas que comparte fotos autorizadas de cómo preparó una cocina antes de iniciar la obra. La publicación enlaza con una página que explica las etapas del proyecto, la zona donde trabaja y los datos necesarios para pedir una visita. El público descubre la empresa en la red social y decide a partir de información que el equipo puede mantener al día.\n\nEl recorrido también funciona en sentido contrario. Una página puede señalar trabajos recientes en redes mientras la biografía del perfil dirige a los servicios y al contacto. Usa la misma denominación de empresa en ambos sitios. Elige el destino de cada enlace según la duda que suscita la publicación. Si presentas un servicio que ya tiene página, enlaza directamente con ella.\n\n## Haz una prueba de cinco minutos desde el móvil\n\nPide a alguien que no haya participado en el proyecto que abra una publicación, encuentre el servicio y llegue a los datos de contacto. Comprueba si entiende qué hace la empresa, dónde trabaja y cómo solicitar ayuda. Revisa que los botones indiquen qué ocurre al pulsarlos, que el formulario marque los campos necesarios y que el enlace funcione al compartirlo por mensaje. Anota la primera duda y resuélvela antes de dedicar más recursos a promocionar ese recorrido.\n\n## Decide qué lanzar primero\n\nSi pierdes tiempo explicando de nuevo lo que haces, empieza con una página clara con oferta, ejemplos y contacto. Si la web ya explica bien tu trabajo pero recibe poca atención, prueba una rutina breve de publicaciones y revisa qué preguntas genera. Cuenta solicitudes con información suficiente, propuestas enviadas y motivos de rechazo. Las visualizaciones indican interés inicial. Compáralas con las señales de avance comercial.\n\nPara encontrar el punto de partida, consulta [Sitios web](service:web) y [Gestión de redes sociales](service:social). Anota el servicio prioritario, dos preguntas frecuentes y el siguiente paso que quieres facilitar. Así puedes elegir una inversión acorde con la capacidad de seguimiento de tu equipo.",
+      "category": "web",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/website-social-1600.webp",
+        "small": "/insights/covers/website-social-640.webp",
+        "alt": "Un portátil y un teléfono muestran dos formas de presentar la misma colección en un estudio."
+      },
+      "metaTitle": "Sitio web o redes sociales: ¿qué necesita realmente tu empresa? | VELKS Insights",
+      "metaDescription": "Usa las redes para abrir conversaciones y tu web para resolver dudas y facilitar el siguiente paso. La prioridad depende de cómo decidan tus clientes.",
+      "sources": [
+        {
+          "title": "Google Search Central: Guía de SEO",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "web",
+        "social"
+      ],
+      "productIds": [],
+      "cta": "web",
+      "idempotencyKey": "seed:website-social:es"
+    },
+    {
+      "groupId": "workwear",
+      "locale": "pt-PT",
+      "slug": "fardamento-personalizado",
+      "title": "Fardamento personalizado: como reforçar a identidade da sua equipa sem desperdiçar orçamento",
+      "excerpt": "Escolha primeiro as peças que a equipa vai usar. Depois decida quantidades, materiais e como aplicar a marca para que cada reposição faça sentido.",
+      "body": "## Defina o que a equipa vai vestir e porquê\n\nO fardamento tem de servir o trabalho de todos os dias. Antes de pedir preços, identifique quem o vai usar, durante quanto tempo e em que condições. Atendimento ao balcão, trabalho em armazém e visitas a clientes podem exigir peças diferentes. Uma empresa pequena pode partir de uma peça comum e acrescentar um casaco ou avental apenas nas funções que precisam dele.\n\nFaça a lista por função, turno e estação. Indique se a peça é de utilização diária ou pontual, se há trabalho no exterior e com que frequência será lavada. Pense ainda em bolsos, movimento dos braços e possibilidade de vestir outras camadas. As escolhas tornam-se mais claras quando descreve a rotina em vez de pedir o mesmo conjunto para toda a equipa.\n\n## Compare materiais com uma amostra\n\nLeia a composição e as instruções do fornecedor. Avalie o toque, a espessura, a mobilidade e como a peça seca ou reage à lavagem habitual. Duas peças com composição semelhante podem ter tecido e corte diferentes. Se possível, experimente um exemplar durante um turno e lave-o antes de aprovar o conjunto. Uma amostra pode revelar punhos apertados, encolhimento ou contraste insuficiente que uma fotografia não mostra.\n\nDistinga roupa de trabalho de equipamento de proteção individual. Quando a função requer proteção, defina-a a partir da avaliação de riscos e confirme com o fornecedor o que a personalização pode alterar. Uma aplicação decorativa pode interferir com superfícies funcionais. As orientações europeias sobre composição têxtil e equipamento de proteção, indicadas nas fontes, ajudam a formular as perguntas certas.\n\n## Meça tamanhos antes de fechar a quantidade\n\nUse a tabela do modelo efetivamente escolhido. Um tamanho de uma marca ou coleção pode vestir de forma diferente noutro modelo. Disponibilize amostras ou recolha medidas da peça e da pessoa apenas quando necessário, com acesso restrito. Registe a quantidade por tamanho, função e cor. Se os turnos ou as lavagens exigirem rotação, calcule as unidades a partir desse uso.\n\nPlaneie uma pequena reserva conforme a dimensão da equipa e confirme se o tecido e as cores podem ser repostos. Em equipas que crescem, uma referência comum facilita a reposição. Peça que a proposta distinga custo por peça, aplicação e eventual preparação da arte, para poder comparar opções com a mesma quantidade e acabamento.\n\n## Prepare o logótipo para o tecido\n\nEnvie uma versão vetorial, as cores de referência e uma alternativa a uma cor, quando existir. Informe onde pretende a marca, por exemplo no peito, na manga ou nas costas. Compare a leitura à distância com o conforto e a facilidade de lavagem. Detalhes finos e letras pequenas podem exigir adaptação antes de bordar. Uma arte aprovada em ecrã merece confirmação numa amostra física.\n\nA melhor técnica depende da peça, da arte, do uso e da tiragem. Peça que o fornecedor identifique a técnica, a posição e as dimensões na proposta. Se a empresa ainda está a preparar as versões da marca, consulte [Branding e Identidade Visual](service:brand) para organizar os ficheiros e regras de aplicação.\n\n## Use uma ficha curta para aprovar a amostra\n\nRegiste a referência da peça, a cor do tecido, o tamanho testado, a posição e a largura do logótipo. Peça a duas pessoas com funções diferentes que avaliem o ajuste, a liberdade de movimento e se conseguem usar os bolsos e equipamentos habituais. Compare o aspeto antes e depois do primeiro ciclo de lavagem previsto. Guarde a amostra aprovada e uma fotografia com as medidas. Na reposição, essa ficha ajuda a confirmar se o novo fornecedor ou a nova referência respeita o resultado pretendido.\n\n## Envie um pedido comparável\n\nInclua as funções, peça e cor pretendidas, estimativa por tamanho, local de aplicação, ficheiro do logótipo e data em que gostaria de ter o fardamento. Diga se quer uma amostra e em que condições a equipa lava a roupa. Aponte também a necessidade de reposição. Se ainda estiver a escolher a peça, consulte [Produtos e Equipamento para Empresas](home:produtos).\n\nComece pelas peças de maior uso. Compare conforto, possibilidade de reposição e tudo o que está incluído na proposta antes de alargar a encomenda. Assim, a identidade da equipa pode evoluir com o negócio sem concentrar o orçamento em peças que ficam por utilizar.",
+      "category": "brand",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/workwear-1600.webp",
+        "small": "/insights/covers/workwear-640.webp",
+        "alt": "Peças de fardamento, amostras de tecido e ferramentas de costura numa mesa de atelier."
+      },
+      "metaTitle": "Fardamento personalizado: como reforçar a identidade da sua equipa sem desperdiçar orçamento | VELKS Insights",
+      "metaDescription": "Escolha primeiro as peças que a equipa vai usar. Depois decida quantidades, materiais e como aplicar a marca para que cada reposição faça sentido.",
+      "sources": [
+        {
+          "title": "Your Europe: Etiquetagem têxtil",
+          "url": "https://europa.eu/youreurope/business/product-rules-compliance/textiles-and-footwear/textile-label/index_en.htm",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Comissão Europeia: Equipamentos de proteção individual",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/personal-protective-equipment-ppe_en",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "apparelEnquiry",
+        "tshirt"
+      ],
+      "cta": "apparel",
+      "idempotencyKey": "seed:workwear:pt-PT"
+    },
+    {
+      "groupId": "workwear",
+      "locale": "en",
+      "slug": "custom-workwear",
+      "title": "Custom workwear: strengthen your team’s identity without wasting budget",
+      "excerpt": "Start with the garments people will wear. Then decide on quantities, fabrics and how to apply your logo so future orders remain practical.",
+      "body": "## Decide what your team will wear and why\n\nWorkwear needs to fit the job. Before asking for prices, identify who will wear it, for how long and in what conditions. Counter staff, warehouse staff and people visiting customers may need different garments. A small business can start with one shared garment and add a jacket or apron only for roles that need it.\n\nWrite the list by role, shift and season. Note whether people will wear each item daily, whether they work outdoors and how often the garment will be washed. Consider pockets, arm movement and room for layers. It’s easier to compare options when you describe the working day than when one set has to fit everyone.\n\n## Compare fabrics on a sample\n\nRead the fibre composition and supplier’s care instructions. Check how the garment feels, how freely people can move and how the fabric reacts to a typical wash. Two items with a similar composition can differ in weave and fit. If possible, try one for a full shift and wash it before approving the order. A sample can reveal tight cuffs, shrinkage or poor contrast that a product photograph misses.\n\nDistinguish ordinary workwear from personal protective equipment. If the role requires protection, base the specification on a risk assessment and check with the supplier how customisation affects the garment. Decoration may interfere with a functional surface. The European guidance on textile composition and protective equipment in the sources can help you prepare the right questions.\n\n## Check sizes before confirming quantities\n\nUse the size chart for the exact garment. The same size can fit differently across brands or styles. Provide samples or collect measurements only as needed, with restricted access. Record quantities by size, role and colour. If shifts and washing mean people need changes, base the number of items on how they will be used.\n\nPlan a small reserve appropriate to the team and check whether the fabric and colours can be reordered. A common garment reference makes a growing team easier to kit out. Ask for the garment, branding and artwork preparation to be priced separately so you can compare quotes at the same quantity and finish.\n\n## Prepare your logo for fabric\n\nSend a vector version, reference colours and a single-colour version if available. State where you want the mark, such as the chest, sleeve or back. Balance how well it reads at a distance with comfort and washing needs. Fine strokes and small lettering may need adapting for embroidery. Check the design on a physical sample once you have approved it on screen.\n\nThe right application method depends on the garment, artwork, use and number of pieces. Ask the supplier to specify the technique, position and dimensions in the quote. If you still need to organise the brand files, explore [Branding and Visual Identity](service:brand) to prepare the artwork and guidelines.\n\n## Record what an approved sample looks like\n\nWrite down the garment code, fabric colour, size tested, logo position and width. Ask two people in different roles to check the fit, freedom of movement and access to the pockets and equipment they use. Compare the sample before and after the first intended wash cycle. Keep the approved piece and a photograph with measurements. When reordering, use those records to check that a substitute garment or a new supplier can match the details that matter to your team.\n\n## Make requests that can be compared\n\nInclude roles, preferred garment and colour, estimated breakdown by size, logo position, artwork file and the date you’d like the workwear. State whether you want a sample and how the team will wash the clothes. Explain whether you expect to need repeat orders. If you are still choosing a garment, see [Products and Equipment for Businesses](home:produtos).\n\nStart with the most-used items. Compare comfort, reorder options and what is included before ordering further pieces. The team can build a consistent identity as the business grows, while keeping more of its budget for garments people actually wear.",
+      "category": "brand",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/workwear-1600.webp",
+        "small": "/insights/covers/workwear-640.webp",
+        "alt": "Workwear, fabric swatches and sewing tools laid out on a studio table."
+      },
+      "metaTitle": "Custom workwear: strengthen your team’s identity without wasting budget | VELKS Insights",
+      "metaDescription": "Start with the garments people will wear. Then decide on quantities, fabrics and how to apply your logo so future orders remain practical.",
+      "sources": [
+        {
+          "title": "Your Europe: Textile labels",
+          "url": "https://europa.eu/youreurope/business/product-rules-compliance/textiles-and-footwear/textile-label/index_en.htm",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "European Commission: Personal protective equipment",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/personal-protective-equipment-ppe_en",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "apparelEnquiry",
+        "tshirt"
+      ],
+      "cta": "apparel",
+      "idempotencyKey": "seed:workwear:en"
+    },
+    {
+      "groupId": "workwear",
+      "locale": "fr",
+      "slug": "tenues-de-travail-personnalisees",
+      "title": "Tenues personnalisées : renforcer l’identité de votre équipe sans gaspiller votre budget",
+      "excerpt": "Partez des vêtements que votre équipe portera. Choisissez ensuite les matières, les quantités et le marquage pour faciliter les réassorts.",
+      "body": "## Définissez les tenues selon le travail effectué\n\nLes vêtements doivent convenir à la journée de travail. Avant de demander un devis, recensez les personnes concernées, la durée de port et les conditions d’utilisation. L’accueil, l’entrepôt et les rendez-vous chez les clients peuvent demander des vêtements différents. Une petite entreprise peut retenir une pièce commune, complétée d’une veste ou d’un tablier selon les fonctions.\n\nPréparez la liste par poste, horaire et saison. Précisez si la pièce est portée tous les jours ou occasionnellement, si elle sert à l’extérieur et à quelle fréquence elle sera lavée. Pensez aux poches, à l’aisance des mouvements et aux couches supplémentaires. Décrire une journée type vous aide à comparer des vêtements adaptés à chaque usage.\n\n## Comparez les matières sur un échantillon\n\nLisez la composition et les conseils d’entretien du fournisseur. Évaluez le toucher, l’épaisseur, la liberté de mouvement et le comportement au lavage. Une composition proche ne garantit ni le même tissage ni la même coupe. Si possible, essayez un exemplaire le temps d’un service puis lavez-le. Un échantillon peut révéler des poignets trop serrés, un retrait ou un contraste insuffisant que la photo ne montre pas.\n\nDistinguez le vêtement de travail de l’équipement de protection individuelle. Si le poste exige une protection, définissez-la à partir de l’évaluation des risques et vérifiez l’effet d’un marquage avec le fournisseur. Un décor peut interférer avec une surface fonctionnelle. Les références européennes sur l’étiquetage et la protection, citées dans les sources, aident à préparer ces échanges.\n\n## Vérifiez les tailles avant de chiffrer les quantités\n\nUtilisez le tableau du modèle choisi. Une même taille varie selon les marques et les coupes. Mettez des échantillons à disposition ou recueillez les mesures nécessaires, avec un accès limité. Notez les quantités par taille, poste et couleur. Pour les équipes en rotation, estimez les besoins en tenant compte du port et des lavages.\n\nPrévoyez une petite réserve selon la taille de l’équipe. Renseignez-vous sur la possibilité de recommander la même référence et les mêmes couleurs. Demandez au fournisseur de distinguer le prix des pièces, du marquage et de la préparation du visuel. Vous pourrez comparer des propositions établies pour une quantité et une finition identiques.\n\n## Préparez le logo pour le tissu\n\nFournissez un fichier vectoriel, des références de couleur et, si elle existe, une version monochrome. Indiquez l’emplacement souhaité : poitrine, manche ou dos. Évaluez la lisibilité à distance, le confort et l’entretien. Une broderie peut nécessiter d’adapter un trait fin ou de petites lettres. Faites valider le rendu sur un échantillon, après le contrôle à l’écran.\n\nLa technique dépend du vêtement, du visuel, de son usage et des volumes. Demandez que la proposition précise le procédé, la position et les dimensions. Vous préparez encore vos fichiers ? Consultez [Identité visuelle et branding](service:brand) pour organiser les éléments et leurs règles d’application.\n\n## Conservez une fiche de l’échantillon validé\n\nNotez la référence, la couleur du tissu, la taille essayée, l’emplacement et la largeur du logo. Demandez à deux personnes occupant des postes différents d’évaluer la coupe, l’aisance et l’accès aux poches et aux équipements habituels. Comparez l’échantillon avant et après le premier lavage prévu. Gardez la pièce validée et une photo avec les mesures. Lors d’un réassort, cette fiche permettra de vérifier qu’un nouveau fournisseur ou un vêtement de remplacement respecte les détails importants pour l’équipe.\n\n## Faites une demande facile à comparer\n\nIndiquez les fonctions, le type de vêtement, la couleur, les quantités par taille, l’emplacement du logo et la date souhaitée. Joignez le fichier, précisez si vous souhaitez un échantillon et expliquez comment les tenues seront lavées. Mentionnez les réassorts éventuels. Pour chercher les pièces adaptées, consultez les [produits et équipements pour entreprises](home:produtos).\n\nCommencez par les vêtements les plus utilisés. Comparez le confort, les possibilités de réapprovisionnement et les éléments compris dans le devis avant d’étendre la commande. Votre équipe gardera des tenues cohérentes, avec davantage de budget pour les pièces qui lui servent au quotidien.",
+      "category": "brand",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/workwear-1600.webp",
+        "small": "/insights/covers/workwear-640.webp",
+        "alt": "Des vêtements de travail, échantillons de tissu et outils de couture sur une table d’atelier."
+      },
+      "metaTitle": "Tenues personnalisées : renforcer l’identité de votre équipe sans gaspiller votre budget | VELKS Insights",
+      "metaDescription": "Partez des vêtements que votre équipe portera. Choisissez ensuite les matières, les quantités et le marquage pour faciliter les réassorts.",
+      "sources": [
+        {
+          "title": "Your Europe : Étiquetage des textiles",
+          "url": "https://europa.eu/youreurope/business/product-rules-compliance/textiles-and-footwear/textile-label/index_en.htm",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Commission européenne : Équipements de protection individuelle",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/personal-protective-equipment-ppe_en",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "apparelEnquiry",
+        "tshirt"
+      ],
+      "cta": "apparel",
+      "idempotencyKey": "seed:workwear:fr"
+    },
+    {
+      "groupId": "workwear",
+      "locale": "es",
+      "slug": "ropa-de-trabajo-personalizada",
+      "title": "Ropa de trabajo personalizada: refuerza la identidad de tu equipo sin malgastar el presupuesto",
+      "excerpt": "Empieza por las prendas que utilizará el equipo. Decide después los materiales, las cantidades y la aplicación de la marca para facilitar las reposiciones.",
+      "body": "## Decide qué necesita ponerse el equipo\n\nLa ropa de trabajo debe adaptarse a la jornada. Antes de solicitar precios, identifica quién la llevará, durante cuánto tiempo y en qué condiciones. Atención al público, almacén y visitas a clientes pueden requerir prendas distintas. Una empresa pequeña puede partir de una prenda común y añadir una chaqueta o un delantal en los puestos que lo necesiten.\n\nHaz la lista por función, turno y temporada. Indica si la prenda se usará a diario o de vez en cuando, si alguien trabaja al aire libre y cada cuánto se lava. Ten en cuenta los bolsillos, la movilidad y el espacio para otras capas. Describir una jornada concreta permite comparar prendas para cada tarea.\n\n## Compara materiales sobre una muestra\n\nLee la composición y las instrucciones de cuidado. Valora el tacto, el movimiento y cómo responde la prenda tras un lavado habitual. Dos tejidos de composición similar pueden tener distinto grosor, construcción y corte. Si es posible, usa una muestra durante un turno y lávala antes de aprobar el pedido. Puedes detectar puños estrechos, pérdida de tamaño o falta de contraste que la foto no muestra.\n\nDistingue la ropa de trabajo de los equipos de protección individual. Si un puesto requiere protección, define las necesidades a partir de una evaluación de riesgos y confirma con el proveedor qué efecto tendría personalizar la prenda. Un adorno puede interferir con una superficie funcional. Las referencias europeas sobre etiquetado textil y protección incluidas en las fuentes ayudan a preparar estas preguntas.\n\n## Comprueba las tallas antes de cerrar las cantidades\n\nConsulta la tabla del modelo elegido. Una talla puede quedar distinta según la marca y el corte. Pon prendas de prueba a disposición del equipo o recoge las medidas necesarias con acceso restringido. Anota las cantidades por talla, puesto y color. Calcula los recambios según los turnos y la frecuencia de lavado.\n\nReserva algunas unidades según el tamaño del equipo y pregunta si se pueden volver a pedir los mismos colores y tejidos. Usar una referencia común simplifica incorporar personas. Pide que el presupuesto separe las prendas, la aplicación de la marca y la preparación del diseño. Así podrás comparar propuestas con la misma tirada y acabado.\n\n## Prepara el logotipo para el tejido\n\nEnvía una versión vectorial, las referencias de color y una versión a una tinta si existe. Indica dónde quieres la marca: pecho, manga o espalda. Valora la lectura a distancia, la comodidad y el lavado. Para bordar puede ser necesario adaptar trazos finos o letras pequeñas. Comprueba el resultado en una muestra física una vez revisado en pantalla.\n\nLa técnica depende de la prenda, el diseño, el uso y la cantidad. Pide que la propuesta indique técnica, posición y dimensiones de aplicación. Si todavía necesitas ordenar los archivos de marca, consulta [Branding e identidad visual](service:brand) para preparar los materiales y las pautas.\n\n## Deja constancia de la muestra aprobada\n\nRegistra la referencia de la prenda, el color del tejido, la talla probada, la posición y el ancho del logotipo. Pide a dos personas con tareas distintas que evalúen el ajuste, la movilidad y el acceso a los bolsillos y a su equipo habitual. Compara el aspecto antes y después del primer lavado previsto. Conserva la muestra y una fotografía con las medidas. En la reposición podrás comprobar si una referencia diferente o un proveedor nuevo respeta los detalles que el equipo considera importantes.\n\n## Pide propuestas que puedas comparar\n\nIncluye los puestos, la prenda y el color deseados, las cantidades por talla, la posición del logotipo, su archivo y la fecha en que te gustaría recibir las prendas. Explica si quieres una muestra, cómo se lavará la ropa y si esperas hacer reposiciones. Si aún estás eligiendo prendas, consulta [Productos y Equipamiento para Empresas](home:produtos).\n\nEmpieza por las piezas que más se usan. Compara la comodidad, la facilidad de reposición y lo que incluye cada propuesta antes de ampliar el pedido. Así puedes consolidar la identidad del equipo y destinar más presupuesto a las prendas de uso diario.",
+      "category": "brand",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/workwear-1600.webp",
+        "small": "/insights/covers/workwear-640.webp",
+        "alt": "Ropa de trabajo, muestras de tejido y herramientas de costura sobre una mesa de taller."
+      },
+      "metaTitle": "Ropa de trabajo personalizada: refuerza la identidad de tu equipo sin malgastar el presupuesto | VELKS Insights",
+      "metaDescription": "Empieza por las prendas que utilizará el equipo. Decide después los materiales, las cantidades y la aplicación de la marca para facilitar las reposiciones.",
+      "sources": [
+        {
+          "title": "Your Europe: Etiquetado textil",
+          "url": "https://europa.eu/youreurope/business/product-rules-compliance/textiles-and-footwear/textile-label/index_en.htm",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Comisión Europea: Equipos de protección individual",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/personal-protective-equipment-ppe_en",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "apparelEnquiry",
+        "tshirt"
+      ],
+      "cta": "apparel",
+      "idempotencyKey": "seed:workwear:es"
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "pt-PT",
+      "slug": "zaask-google-e-website",
+      "title": "Zaask, Google e website próprio: como diversificar a aquisição de clientes",
+      "excerpt": "Combine pedidos numa plataforma, descoberta local e um endereço que a empresa controla. Compare a qualidade dos contactos e o tempo necessário para os acompanhar.",
+      "body": "## Dê uma função a cada canal\n\nZaask, Google e um website próprio podem servir etapas diferentes da mesma decisão. Na Zaask, uma pessoa descreve um trabalho e pode receber propostas. Na Pesquisa Google e no Maps, pode procurar uma empresa, consultar informações e decidir se faz sentido ligar ou visitar. No website, a empresa pode explicar como trabalha, mostrar exemplos autorizados e oferecer uma forma clara de pedir orçamento.\n\nDiversificar evita que a aquisição dependa de uma única conta ou fonte de pedidos. Também exige tempo: alguém tem de manter a informação certa, responder e saber quando um contacto merece acompanhamento. Comece por desenhar o percurso do cliente e pelos pontos em que pode responder bem com os recursos atuais.\n\n## Use a Zaask para testar tipos de pedido\n\nA documentação da Zaask explica como as oportunidades chegam a profissionais e como se pode responder com uma proposta. Antes de avançar, confirme as condições vigentes, os custos aplicáveis e a possibilidade de aceitar o trabalho na localização e prazo pedidos. Um pedido recebido representa uma oportunidade. A contratação depende da conversa, da proposta e da decisão do cliente.\n\nSelecione trabalhos próximos do que a equipa já executa bem. Faça uma primeira leitura do objetivo, do prazo e da zona. Peça as informações essenciais, em vez de enviar o mesmo texto a toda a gente. Registe o tempo necessário para preparar uma resposta. Isso ajuda a perceber quais pedidos justificam preparação, visita ou acompanhamento.\n\n## Faça o perfil Google responder às perguntas locais\n\nAlinhe os horários, a zona de serviço, os contactos e os serviços publicados com a operação da empresa. Inclua fotografias que possa mostrar. Quem chega pelo Maps pode precisar apenas da morada e da hora a que pode visitar. Quem está a comparar prestadores pode precisar de perceber se o tipo de serviço e a zona fazem sentido para o projeto.\n\nReveja a ficha quando mudam os horários, os contactos ou a área atendida. Veja como a informação aparece em telemóvel e se o website apontado corresponde à ação esperada. As informações ajudam o cliente a decidir. A visibilidade varia e a atualização da ficha é um trabalho de manutenção, com o âmbito descrito em [Google Business Profile](service:profile).\n\n## Faça do website uma referência para todas as origens\n\nCrie páginas claras para os serviços que a empresa quer vender. Inclua o que faz, o que precisa de confirmar antes de dar preço e um meio de contacto que funcione. Pense numa página que possa enviar mesmo quando a conversa começou por telefone, numa plataforma ou numa recomendação. Um cliente consegue voltar às mesmas informações sem procurar na conversa inicial.\n\nDefina quem mantém o domínio, quais são os dados mínimos para responder e quem recebe cada pedido. Se trabalha fora de uma morada fixa, descreva a zona verdadeira de atendimento. Para organizar esse percurso, veja [Websites](service:web). A clareza de um percurso é mais útil do que criar páginas em série para locais onde a empresa não atua.\n\n## Reserve tempo para o seguimento\n\nDefina quando o pedido recebe uma primeira resposta e quem assume o seguimento quando a pessoa responsável está ausente. Uma resposta pode confirmar a receção, pedir medidas ou sugerir uma visita. Use a mesma lista de perguntas essenciais nos canais que partilham o serviço. Depois de algumas semanas, compare o tempo total dedicado às respostas e visitas com o número de propostas que a equipa conseguiu preparar. Esta comparação ajuda a perceber se acrescentar um canal cabe na rotina atual.\n\n## Compare a qualidade dos pedidos\n\nDurante algumas semanas, registe o canal, o tipo de pedido, o tempo de resposta, se houve proposta e o resultado. Pode usar uma folha partilhada com acesso limitado e evitar dados pessoais desnecessários. Pergunte em que canal o cliente encontrou a empresa e, quando souber, o que o convenceu a avançar. As respostas podem ser diferentes.\n\nUm exemplo simples: muitos pedidos podem chegar por uma plataforma, mas exigir trabalho fora da zona. Outro canal pode gerar menos conversas e mais pedidos que encaixam no serviço. Com esses dados, decida onde investir tempo na próxima semana. Mantenha contactos consistentes e escolha um próximo passo claro para cada origem.",
+      "category": "strategy",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/acquisition-1600.webp",
+        "small": "/insights/covers/acquisition-640.webp",
+        "alt": "Uma empresária usa o telemóvel à secretária, com a rua do bairro visível pela janela."
+      },
+      "metaTitle": "Zaask, Google e website próprio: como diversificar a aquisição de clientes | VELKS Insights",
+      "metaDescription": "Combine pedidos numa plataforma, descoberta local e um endereço que a empresa controla. Compare a qualidade dos contactos e o tempo necessário para os acompanhar.",
+      "sources": [
+        {
+          "title": "Zaask: Funcionamento para profissionais",
+          "url": "https://www.zaask.pt/prestadores-de-servico",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google: Informações nos perfis de empresa",
+          "url": "https://support.google.com/business/answer/2721884?hl=en",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google Search Central: Guia de SEO",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "profile",
+        "web"
+      ],
+      "productIds": [],
+      "cta": "profile",
+      "idempotencyKey": "seed:acquisition:pt-PT"
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "en",
+      "slug": "zaask-google-and-your-website",
+      "title": "Zaask, Google and your own website: how to diversify customer acquisition",
+      "excerpt": "Combine platform enquiries, local discovery and an address your business controls. Compare the quality of each enquiry and the time it takes to follow up.",
+      "body": "## Give each channel a purpose\n\nZaask, Google and your own website can help at different stages of a decision. On Zaask, someone describes a job and can receive quotes. In Google Search and Maps, they can look for a local business, check details and decide whether to call or visit. On your website, they can learn how you work, see examples you have permission to show and find a clear route to ask for a quote.\n\nUsing more than one channel reduces dependence on a single account or stream of enquiries. It also takes time to keep information accurate, respond and decide which requests to follow up. Map how customers find you and where your team can give them a useful answer with its current capacity.\n\n## Use Zaask to test which requests fit your team\n\nZaask’s documentation explains how professionals receive opportunities and respond with a proposal. Before committing, check the current terms, applicable costs and whether your team can cover the location and timescale. A request is an opportunity. A booking still depends on the conversation, your proposal and the customer’s decision.\n\nFocus on work the team already handles well. Review the objective, location and desired dates before deciding whether to respond. Ask for what you need to make a useful proposal instead of sending the same message to everyone. Track how long it takes to prepare a reply. You can use that information to decide which requests merit a visit or further preparation.\n\n## Help people find the right local information on Google\n\nKeep opening hours, service areas, contact details and listed services in line with how your company operates. Add photos you are allowed to share. Someone using Maps may only need an address and know when they can visit. A person comparing services may need more detail to check whether the company covers their job and location.\n\nReview your profile when your hours, contact details or service area change. Check on a phone that the listed website leads to the step a customer expects. Current information helps customers make a decision. Visibility varies, and updating the profile is an ongoing task within the scope agreed for [Google Business Profile](service:profile).\n\n## Make your website a reference for every channel\n\nBuild clear pages for the services you want to sell. Explain what you do, what you confirm before quoting and how customers can contact you. Think of a useful page you can share even when someone first heard about you by phone, through a platform or from a referral. They can return to the same details without searching an earlier conversation.\n\nDecide who manages the domain, the minimum information you need to respond and who handles each enquiry. If you do not work from a fixed address, describe the area you actually cover. Explore [Websites](service:web) if you need help organising that journey. One clear service page is more useful than a series of pages for places you do not serve.\n\n## Make time to follow up\n\nAgree when an enquiry should get a first reply and who covers it when the person responsible is away. A reply might acknowledge the request, ask for measurements or arrange a visit. Use the same essentials across channels that lead to the same service. After a few weeks, compare time spent replying and visiting with the number of quotes the team could actually prepare. The comparison helps you decide whether adding another channel fits your existing workload.\n\n## Compare the opportunities that each channel brings\n\nFor a few weeks, record the channel, type of request, time to respond, whether you quoted and the outcome. A shared sheet with restricted access can be enough. Keep personal details to what you need. Ask where customers found the business and, if they know, what made them take the next step. These can be different answers.\n\nFor example, a platform may send many requests, but for jobs outside the area you cover. A second channel may start fewer conversations and bring more suitable work. Use what you learn to decide where to spend time next week. Keep contact information consistent and make the next step obvious on every channel.",
+      "category": "strategy",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/acquisition-1600.webp",
+        "small": "/insights/covers/acquisition-640.webp",
+        "alt": "A business owner checks her phone at a desk overlooking a neighbourhood street."
+      },
+      "metaTitle": "Zaask, Google and your own website: how to diversify customer acquisition | VELKS Insights",
+      "metaDescription": "Combine platform enquiries, local discovery and an address your business controls. Compare the quality of each enquiry and the time it takes to follow up.",
+      "sources": [
+        {
+          "title": "Zaask: How it works for professionals",
+          "url": "https://www.zaask.pt/prestadores-de-servico",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google: Information in business profiles",
+          "url": "https://support.google.com/business/answer/2721884?hl=en",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google Search Central: SEO Starter Guide",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "profile",
+        "web"
+      ],
+      "productIds": [],
+      "cta": "profile",
+      "idempotencyKey": "seed:acquisition:en"
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "fr",
+      "slug": "zaask-google-et-site-web",
+      "title": "Zaask, Google et site web : comment diversifier l’acquisition de clients",
+      "excerpt": "Associez les demandes sur une plateforme, la recherche locale et un site que vous maîtrisez. Comparez la qualité des contacts et le temps de suivi.",
+      "body": "## Donnez un rôle à chaque canal\n\nZaask, Google et votre site interviennent à différents moments d’une décision. Sur Zaask, un client décrit un besoin et peut recevoir des propositions. Dans la Recherche Google et sur Maps, il cherche une entreprise, vérifie des informations et décide d’appeler ou de se déplacer. Sur votre site, il peut comprendre comment vous travaillez, voir des exemples autorisés et demander un devis.\n\nDiversifier évite de dépendre d’un seul compte ou d’une seule source de demandes. Cela exige aussi du temps pour garder les informations à jour, répondre et choisir les demandes à suivre. Décrivez d’abord le parcours des clients et les étapes où votre équipe peut apporter une réponse utile avec ses moyens actuels.\n\n## Utilisez Zaask pour repérer les demandes adaptées\n\nLa documentation Zaask explique comment les professionnels reçoivent des demandes et répondent avec une proposition. Avant de vous engager, vérifiez les conditions en vigueur, les coûts éventuels, la zone et les délais. Une demande est une possibilité de travail. La décision dépend de l’échange, du devis et du choix du client.\n\nPrivilégiez les travaux que votre équipe sait déjà prendre en charge. Lisez l’objectif, le lieu et l’échéance avant de répondre. Demandez les éléments nécessaires à une proposition précise. Plutôt qu’une réponse identique à tous, adaptez le suivi à ce que vous pouvez proposer. Notez aussi le temps passé à préparer vos réponses.\n\n## Faites répondre votre fiche Google aux questions locales\n\nVérifiez que les horaires, les coordonnées, la zone d’intervention et les services correspondent à l’organisation de l’entreprise. Ajoutez des photos que vous êtes autorisé à diffuser. Une personne qui utilise Maps peut chercher une adresse et l’heure à laquelle venir. Un client qui compare plusieurs professionnels peut vouloir vérifier votre spécialité ou votre secteur.\n\nRevoyez la fiche lorsque changent les horaires, le contact ou la zone d’intervention. Vérifiez sur téléphone que le lien mène à la page dont le client a besoin. Des informations à jour facilitent la décision. La visibilité varie, et la tenue du profil fait partie du suivi défini pour [Google Business Profile](service:profile).\n\n## Faites de votre site un point de référence\n\nPréparez des pages claires pour les prestations que vous souhaitez vendre. Expliquez ce que vous faites, ce que vous vérifiez avant de chiffrer un devis et comment vous joindre. Choisissez une page que vous pourrez partager même si le client vient de vous découvrir sur une plateforme, par téléphone ou par recommandation. Il retrouve l’information sans revenir à la première conversation.\n\nDéterminez qui gère le domaine, quelles données sont nécessaires pour répondre et qui reçoit les demandes. Si vous intervenez sans accueillir de clients à une adresse fixe, indiquez votre véritable zone d’activité. Pour organiser ce parcours, découvrez [Sites web](service:web). Une bonne page de prestation est plus utile qu’une série de pages pour des villes où vous n’intervenez pas.\n\n## Réservez du temps pour le suivi\n\nDécidez à quel moment répondre et qui prend le relais en cas d’absence. Une première réponse peut accuser réception, demander des mesures ou proposer une visite. Gardez les mêmes questions essentielles pour les canaux qui amènent vers la même prestation. Après quelques semaines, comparez le temps consacré aux réponses et aux visites au nombre de devis que l’équipe a pu préparer. Vous pourrez estimer si un canal supplémentaire s’intègre à votre charge de travail actuelle.\n\n## Comparez la qualité des demandes\n\nPendant quelques semaines, notez le canal, le besoin, le temps de réponse, l’envoi éventuel d’un devis et le résultat. Un tableau partagé avec un accès limité peut suffire. Limitez les données personnelles à ce qui est nécessaire. Demandez où le client vous a découvert et ce qui l’a décidé à avancer. Les deux réponses peuvent être différentes.\n\nPar exemple, une plateforme peut générer beaucoup de demandes hors de votre secteur. Un autre canal peut produire moins d’échanges et davantage de dossiers adaptés. Utilisez ces constats pour décider où investir du temps la semaine suivante. Gardez les coordonnées cohérentes et proposez une prochaine étape claire sur chaque canal.",
+      "category": "strategy",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/acquisition-1600.webp",
+        "small": "/insights/covers/acquisition-640.webp",
+        "alt": "Une entrepreneuse consulte son téléphone devant un bureau donnant sur une rue de quartier."
+      },
+      "metaTitle": "Zaask, Google et site web : comment diversifier l’acquisition de clients | VELKS Insights",
+      "metaDescription": "Associez les demandes sur une plateforme, la recherche locale et un site que vous maîtrisez. Comparez la qualité des contacts et le temps de suivi.",
+      "sources": [
+        {
+          "title": "Zaask : Fonctionnement pour les professionnels",
+          "url": "https://www.zaask.pt/prestadores-de-servico",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google : Informations des fiches d’établissement",
+          "url": "https://support.google.com/business/answer/2721884?hl=en",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google Search Central : Guide SEO",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "profile",
+        "web"
+      ],
+      "productIds": [],
+      "cta": "profile",
+      "idempotencyKey": "seed:acquisition:fr"
+    },
+    {
+      "groupId": "acquisition",
+      "locale": "es",
+      "slug": "zaask-google-y-web-propia",
+      "title": "Zaask, Google y web propia: cómo diversificar la captación de clientes",
+      "excerpt": "Combina solicitudes en una plataforma, búsqueda local y una dirección bajo control de la empresa. Compara la calidad de los contactos y el tiempo de seguimiento.",
+      "body": "## Da una función a cada canal\n\nZaask, Google y una web propia pueden ayudar en distintos momentos de la decisión. En Zaask, alguien describe un trabajo y puede recibir presupuestos. En la Búsqueda de Google y Maps, puede buscar una empresa, consultar datos y decidir si llama o la visita. En tu web puede entender cómo trabajas, ver ejemplos autorizados y encontrar una forma clara de pedir presupuesto.\n\nDiversificar reduce la dependencia de una sola cuenta o fuente de solicitudes. También requiere tiempo para mantener los datos correctos, responder y decidir qué contactos merecen seguimiento. Empieza por dibujar el recorrido del cliente y señalar los puntos en que el equipo puede aportar una respuesta útil con los recursos que tiene.\n\n## Usa Zaask para identificar solicitudes adecuadas\n\nLa documentación de Zaask explica cómo llegan las oportunidades a los profesionales y cómo responder con una propuesta. Antes de comprometerte, revisa las condiciones vigentes, los costes aplicables y si puedes atender la zona y el plazo. Una solicitud es una oportunidad. Conseguir el trabajo depende de la conversación, la propuesta y la decisión del cliente.\n\nElige trabajos parecidos a los que el equipo ya resuelve bien. Revisa el objetivo, la ubicación y el plazo antes de preparar una respuesta. Pide lo necesario para concretar el presupuesto y evita enviar el mismo mensaje a todo el mundo. Apunta cuánto tiempo necesitas para responder y valora si cada solicitud justifica una visita o más preparación.\n\n## Resuelve preguntas locales con tu Perfil de Empresa\n\nAjusta los horarios, la zona de servicio, el contacto y los servicios publicados a la actividad de la empresa. Añade fotografías que puedas difundir. Quien abre Maps puede buscar una dirección y cuándo ir. Quien compara proveedores puede necesitar confirmar si atiendes su zona y si el trabajo encaja con tu especialidad.\n\nRevisa el perfil cuando cambien los horarios, el contacto o la zona. Prueba desde el móvil que el enlace a tu web lleva al paso que el cliente espera. Los datos actualizados ayudan a decidir. La visibilidad varía y mantener el perfil al día forma parte del alcance acordado para [Google Business Profile](service:profile).\n\n## Convierte la web en una referencia para todos los canales\n\nCrea páginas claras para los servicios que quieres vender. Explica qué haces, qué debes confirmar antes de presupuestar y cómo contactar. Elige una página que puedas compartir aunque la conversación haya empezado por teléfono, en una plataforma o a través de una recomendación. Así el cliente encuentra la misma información sin buscar en el primer intercambio.\n\nDecide quién gestiona el dominio, qué datos mínimos necesitas para responder y quién se ocupa de cada solicitud. Si trabajas sin una sede abierta al público, describe la zona que efectivamente atiendes. Consulta [Sitios web](service:web) para organizar ese recorrido. Una buena página de servicio resulta más útil que muchas páginas para lugares donde la empresa no trabaja.\n\n## Reserva tiempo para el seguimiento\n\nAcordad cuándo responder por primera vez y quién se ocupa de las solicitudes si falta la persona responsable. La respuesta puede confirmar que habéis recibido el mensaje, pedir medidas o plantear una visita. Usa las mismas preguntas básicas en los canales que llevan a un mismo servicio. Tras unas semanas, compara el tiempo invertido en respuestas y visitas con los presupuestos que el equipo pudo preparar. Así podrás valorar si otro canal encaja en vuestra carga de trabajo.\n\n## Compara la calidad de las oportunidades\n\nDurante unas semanas, anota el canal, el tipo de trabajo, el tiempo de respuesta, si enviaste presupuesto y el resultado. Basta una hoja compartida con acceso limitado. Guarda solo los datos personales necesarios. Pregunta dónde descubrió el cliente la empresa y qué le animó a avanzar. La respuesta puede señalar dos canales distintos.\n\nPor ejemplo, una plataforma puede traer muchos trabajos fuera de tu zona. Otro canal puede iniciar menos conversaciones y atraer proyectos más adecuados. Usa lo aprendido para decidir dónde dedicar tiempo la semana siguiente. Mantén el contacto coherente y ofrece un siguiente paso fácil de entender en cada canal.",
+      "category": "strategy",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/acquisition-1600.webp",
+        "small": "/insights/covers/acquisition-640.webp",
+        "alt": "Una empresaria consulta el móvil en su escritorio junto a una ventana que da a una calle del barrio."
+      },
+      "metaTitle": "Zaask, Google y web propia: cómo diversificar la captación de clientes | VELKS Insights",
+      "metaDescription": "Combina solicitudes en una plataforma, búsqueda local y una dirección bajo control de la empresa. Compara la calidad de los contactos y el tiempo de seguimiento.",
+      "sources": [
+        {
+          "title": "Zaask: Funcionamiento para profesionales",
+          "url": "https://www.zaask.pt/prestadores-de-servico",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google: Información en los perfiles de empresa",
+          "url": "https://support.google.com/business/answer/2721884?hl=en",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google Search Central: Guía de SEO",
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "profile",
+        "web"
+      ],
+      "productIds": [],
+      "cta": "profile",
+      "idempotencyKey": "seed:acquisition:es"
+    }
+  ]
+}

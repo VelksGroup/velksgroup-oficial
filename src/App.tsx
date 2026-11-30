@@ -8,13 +8,13 @@ import {
 import { ThreeHero } from './components/ThreeHero';
 import { ErrorBoundary } from './ErrorBoundary';
 import { OrionWidgetLoader } from './components/OrionWidgetLoader';
-import { TrustFooter } from './components/TrustFooter';
+import { SiteFooter } from './components/SiteFooter';
 import { ProblemSection } from './components/ProblemSection';
 import { SolutionSection } from './components/SolutionSection';
 import { AuthoritySection } from './components/AuthoritySection';
 import { ModuleTransition } from './components/ModuleTransition';
-import { LegalDocumentContent } from './components/LegalDocumentContent';
-import { legalContent, type LegalDocumentType } from './legalContent';
+import { LegalDialogBody } from './components/LegalDialogBody';
+import type { LegalDocumentType } from './legalContent';
 import { EngineeringSection } from './components/EngineeringSection';
 import { TestimonialsSection } from './components/TestimonialsSection';
 import PricingSection from './components/PricingSection';
@@ -22,7 +22,6 @@ import { AIVisionSection } from './components/AIVisionSection';
 import { CTACanvasParticles } from './components/CTACanvasParticles';
 import { 
   Building2, 
-  MapPin, 
   Smartphone, 
   Clock, 
   AlertTriangle, 
@@ -36,20 +35,31 @@ import {
   ChevronLeft,
   ChevronRight,
   Globe, 
-  Mail, 
-  Phone, 
   Check, 
   Send,
   ExternalLink, ArrowUpRight,
-  Shield,
-  FileText,
-  Lock,
-  X
+  Shield
 } from 'lucide-react';
+
+const previewCopy: Record<Language, { note: string; payment: string; contact: string }> = {
+  pt: { note: 'Demonstração · Pagamentos desativados', payment: 'Demonstração. Nenhum pagamento iniciado.', contact: 'Demonstração. Nenhum contacto iniciado.' },
+  en: { note: 'Demo · Payments disabled', payment: 'Demo. No payment started.', contact: 'Demo. No contact started.' },
+  es: { note: 'Demostración · Pagos desactivados', payment: 'Demostración. No se ha iniciado ningún pago.', contact: 'Demostración. No se ha iniciado ningún contacto.' },
+  fr: { note: 'Démo · Paiements désactivés', payment: 'Démo. Aucun paiement lancé.', contact: 'Démo. Aucun contact lancé.' },
+  it: { note: 'Demo · Pagamenti disattivati', payment: 'Demo. Nessun pagamento avviato.', contact: 'Demo. Nessun contatto avviato.' },
+  de: { note: 'Demo · Zahlungen deaktiviert', payment: 'Demo. Keine Zahlung gestartet.', contact: 'Demo. Keine Kontaktaufnahme gestartet.' },
+};
 
 export default function App() {
   const [currentLang, setCurrentLang] = useState<Language>('pt');
   const [t, setT] = useState<TranslationSchema>(translations.pt);
+  const [previewAction, setPreviewAction] = useState<{ kind: 'payment' | 'contact' } | null>(null);
+
+  useEffect(() => {
+    if (!previewAction) return;
+    const timeout = window.setTimeout(() => setPreviewAction(null), 4500);
+    return () => window.clearTimeout(timeout);
+  }, [previewAction]);
   
   // States for interactive FAQ
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
@@ -213,6 +223,10 @@ export default function App() {
 
   // WhatsApp click triggers tracking & opens link with customized messages
   const handleWhatsAppClick = React.useCallback((customMsg: string) => {
+    if (!__VELKS_OPERATIONAL__) {
+      setPreviewAction({ kind: 'contact' });
+      return;
+    }
     const encodedMsg = encodeURIComponent(customMsg);
     const phoneNumber = "33761569686"; // Formatted for WhatsApp API
     const url = `https://wa.me/${phoneNumber}?text=${encodedMsg}`;
@@ -350,6 +364,9 @@ export default function App() {
             <p className="text-base md:text-lg text-gray-400 font-light leading-relaxed">
               {t.pricing.subtitle}
             </p>
+            {!__VELKS_OPERATIONAL__ && (
+              <p className="text-sm font-semibold text-gold">{previewCopy[currentLang].note}</p>
+            )}
           </div>
 
           {/* Pricing Grid */}
@@ -377,7 +394,9 @@ export default function App() {
                 </ul>
               </div>
               <button aria-label="Button" 
-                onClick={() => window.open('https://buy.stripe.com/00w14n1gq365d6U2al2cg01', '_blank', 'noopener,noreferrer')}
+                onClick={__VELKS_OPERATIONAL__
+                  ? () => window.open('https://buy.stripe.com/00w14n1gq365d6U2al2cg01', '_blank', 'noopener,noreferrer')
+                  : () => setPreviewAction({ kind: 'payment' })}
                 className="pricing-cta pricing-cta-dark w-full py-3.5 rounded-xl bg-white/5 hover:bg-gold hover:text-black border border-gold/20 hover:border-gold font-display font-bold text-xs uppercase tracking-widest text-gold transition-all cursor-pointer flex items-center justify-center gap-2 hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(212,175,55,0.18)] motion-reduce:hover:translate-y-0"
               >
                 <span className="relative z-10">{t.pricing.plans.gmaps.cta}</span>
@@ -410,7 +429,9 @@ export default function App() {
                 </ul>
               </div>
               <button aria-label="Button" 
-                onClick={() => window.open('https://buy.stripe.com/4gMdR93oy4a9aYM9CN2cg05', '_blank', 'noopener,noreferrer')}
+                onClick={__VELKS_OPERATIONAL__
+                  ? () => window.open('https://buy.stripe.com/4gMdR93oy4a9aYM9CN2cg05', '_blank', 'noopener,noreferrer')
+                  : () => setPreviewAction({ kind: 'payment' })}
                 className="pricing-cta pricing-cta-gold w-full py-3.5 rounded-xl bg-gradient-to-r from-gold to-gold-dark text-black font-display font-bold text-xs uppercase tracking-widest transition-all cursor-pointer flex items-center justify-center gap-2 hover:opacity-90 hover:-translate-y-0.5 shadow-[0_4px_15px_rgba(212,175,55,0.3)] hover:shadow-[0_8px_24px_rgba(212,175,55,0.32)] motion-reduce:hover:translate-y-0"
               >
                 <span className="relative z-10">{t.pricing.plans.website.cta}</span>
@@ -440,7 +461,9 @@ export default function App() {
                 </ul>
               </div>
               <button aria-label="Button" 
-                onClick={() => window.open('https://buy.stripe.com/9B68wP4sC4a9aYM5mx2cg07', '_blank', 'noopener,noreferrer')}
+                onClick={__VELKS_OPERATIONAL__
+                  ? () => window.open('https://buy.stripe.com/9B68wP4sC4a9aYM5mx2cg07', '_blank', 'noopener,noreferrer')
+                  : () => setPreviewAction({ kind: 'payment' })}
                 className="pricing-cta pricing-cta-dark w-full py-3.5 rounded-xl bg-white/5 hover:bg-gold hover:text-black border border-gold/20 hover:border-gold font-display font-bold text-xs uppercase tracking-widest text-gold transition-all cursor-pointer flex items-center justify-center gap-2 hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(212,175,55,0.18)] motion-reduce:hover:translate-y-0"
               >
                 <span className="relative z-10">{t.pricing.plans.automacao.cta}</span>
@@ -470,7 +493,9 @@ export default function App() {
                 </ul>
               </div>
               <button aria-label="Button" 
-                onClick={() => window.open('https://buy.stripe.com/aFa28r7EO9ut6Iw02d2cg06', '_blank', 'noopener,noreferrer')}
+                onClick={__VELKS_OPERATIONAL__
+                  ? () => window.open('https://buy.stripe.com/aFa28r7EO9ut6Iw02d2cg06', '_blank', 'noopener,noreferrer')
+                  : () => setPreviewAction({ kind: 'payment' })}
                 className="pricing-cta pricing-cta-dark w-full py-3.5 rounded-xl bg-white/5 hover:bg-gold hover:text-black border border-gold/20 hover:border-gold font-display font-bold text-xs uppercase tracking-widest text-gold transition-all cursor-pointer flex items-center justify-center gap-2 hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(212,175,55,0.18)] motion-reduce:hover:translate-y-0"
               >
                 <span className="relative z-10">{t.pricing.plans.ecommerce.cta}</span>
@@ -503,7 +528,9 @@ export default function App() {
                 </div>
               </div>
               <button aria-label="Button" 
-                onClick={() => window.open('https://buy.stripe.com/eVqaEX8ISfSRgj6cOZ2cg08', '_blank', 'noopener,noreferrer')}
+                onClick={__VELKS_OPERATIONAL__
+                  ? () => window.open('https://buy.stripe.com/eVqaEX8ISfSRgj6cOZ2cg08', '_blank', 'noopener,noreferrer')
+                  : () => setPreviewAction({ kind: 'payment' })}
                 className="pricing-cta pricing-cta-gold w-full py-3.5 rounded-xl bg-gold text-black hover:opacity-90 font-display font-bold text-xs uppercase tracking-widest transition-all cursor-pointer flex items-center justify-center gap-2 shadow-lg hover:-translate-y-0.5 hover:shadow-[0_8px_24px_rgba(212,175,55,0.32)] motion-reduce:hover:translate-y-0"
               >
                 <span className="relative z-10">{t.pricing.plans.custom.cta}</span>
@@ -663,199 +690,8 @@ export default function App() {
       </section>
 
       {/* RODAPÉ MINIMALISTA (COMPLIANT FOOTER) */}
-      <footer className="bg-obsidian-dark text-gray-400 py-16 px-4 md:px-8 border-t border-white/5 relative z-10">
-        <div className="max-w-7xl mx-auto flex flex-col gap-12">
-          
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
-            
-            {/* Logo brand */}
-            <div className="md:col-span-5 flex flex-col gap-4">
-              <div className="flex items-center gap-2">
-                <div className="relative w-8 h-8 flex items-center justify-center bg-transparent">
-                  <img src="/logo-oficial.png" alt="VELKS Logo" className="w-full h-full object-contain z-10" />
-                </div>
-                <div className="flex flex-col">
-                  <span className="font-display font-bold tracking-widest text-white text-sm leading-none">VELKS</span>
-                  <span className="text-[8px] font-mono tracking-[4px] text-gold uppercase leading-none mt-0.5">GROUP</span>
-                </div>
-              </div>
-              <p className="text-xs text-gray-400 font-light leading-relaxed max-w-sm">
-                {t.footer.logoDesc}
-              </p>
-              <div className="flex items-center gap-2 text-xs mt-2">
-                <svg viewBox="0 0 24 24" width="14" height="14" xmlns="http://www.w3.org/2000/svg" className="shrink-0">
-                  <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
-                  <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
-                  <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
-                  <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
-                </svg>
-                <span className="text-gold text-[13px] tracking-widest leading-none mt-[-2px]">★★★★★</span>
-                <span className="text-gray-400 font-medium">Excelência Europeia</span>
-              </div>
-            </div>
-
-            {/* Address Columns */}
-            <div className="md:col-span-4 flex flex-col gap-3 text-xs font-light">
-              <h4 className="font-display font-bold text-white uppercase tracking-wider text-xs">{currentLang === 'pt' ? 'ESCRITÓRIOS CENTRAIS' : currentLang === 'es' ? 'OFICINAS CENTRALES' : currentLang === 'it' ? 'UFFICI CENTRALI' : currentLang === 'fr' ? 'BUREAUX CENTRAUX' : currentLang === 'de' ? 'ZENTRALBÜROS' : 'HQ LOCATIONS'}</h4>
-              <p className="flex items-start gap-2">
-                <MapPin size={14} className="text-gold shrink-0 mt-0.5" />
-                <span>{t.footer.hqMain}</span>
-              </p>
-              <p className="flex items-start gap-2">
-                <MapPin size={14} className="text-gray-500 shrink-0 mt-0.5" />
-                <span>{t.footer.hqSec}</span>
-              </p>
-            </div>
-
-            {/* Contacts Column */}
-            <div className="md:col-span-3 flex flex-col gap-3 text-xs font-light">
-              <h4 className="font-display font-bold text-white uppercase tracking-wider text-xs">{t.footer.directContacts}</h4>
-              <p className="flex items-center gap-2">
-                <Mail size={14} className="text-gold shrink-0" />
-                <a href="mailto:velksgroup@gmail.com" className="hover:text-gold transition-colors">velksgroup@gmail.com</a>
-              </p>
-              <p className="flex items-center gap-2">
-                <Phone size={14} className="text-gold shrink-0" />
-                <a href="tel:+33761569686" className="hover:text-gold transition-colors">+33 761 56 96 86</a>
-              </p>
-              <div className="flex gap-3 mt-2 text-[10px] font-mono text-gold font-semibold uppercase">
-                <span>PORTUGAL • LUXEMBURGO</span>
-              </div>
-
-              {/* Velks Operational Network */}
-              <div className="mt-10 flex flex-col gap-4 text-xs font-light">
-                <h4 className="font-display font-bold text-white uppercase tracking-wider text-[11px]">
-                  {t.footer.velksNetworkTitle}
-                </h4>
-              
-                <div className="flex flex-col gap-3">
-              
-                  <a
-                    href="https://velksgroup.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex flex-col relative"
-                  >
-                    <span className="text-gray-200 group-hover:text-white transition-colors font-medium">
-                      {t.footer.velksNetworkInstitutional}
-                    </span>
-              
-                    <span className="text-[#3b82f6] font-semibold flex items-center gap-1.5 tracking-wider mt-0.5 text-[11px]">
-                      VELKSGROUP.COM
-                      <ArrowUpRight
-                        size={14}
-                        strokeWidth={2}
-                        className="opacity-80 group-hover:opacity-100 transition-all duration-300 -ml-0.5"
-                      />
-                    </span>
-                  </a>
-              
-                  <a
-                    href="https://velksgroup.cloud"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex flex-col relative"
-                  >
-                    <span className="text-gray-200 group-hover:text-white transition-colors font-medium">
-                      {t.footer.velksNetworkAIInfrastructure}
-                    </span>
-              
-                    <span className="text-[#3b82f6] font-semibold flex items-center gap-1.5 tracking-wider mt-0.5 text-[11px]">
-                      VELKSGROUP.CLOUD
-                      <ArrowUpRight
-                        size={14}
-                        strokeWidth={2}
-                        className="opacity-80 group-hover:opacity-100 transition-all duration-300 -ml-0.5"
-                      />
-                    </span>
-                  </a>
-              
-                  <a
-                    href="https://velks.space"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex flex-col relative"
-                  >
-                    <span className="text-gray-200 group-hover:text-white transition-colors font-medium">
-                      {t.footer.velksNetworkCommercialAutomation}
-                    </span>
-              
-                    <span className="text-[#3b82f6] font-semibold flex items-center gap-1.5 tracking-wider mt-0.5 text-[11px]">
-                      VELKS.SPACE
-                      <ArrowUpRight
-                        size={14}
-                        strokeWidth={2}
-                        className="opacity-80 group-hover:opacity-100 transition-all duration-300 -ml-0.5"
-                      />
-                    </span>
-                  </a>
-              
-                  <a
-                    href="https://vgroup.space"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex flex-col relative"
-                  >
-                    <span className="text-gray-200 group-hover:text-white transition-colors font-medium">
-                      {t.footer.velksNetworkDigitalExperiences}
-                    </span>
-              
-                    <span className="text-[#3b82f6] font-semibold flex items-center gap-1.5 tracking-wider mt-0.5 text-[11px]">
-                      VGROUP.SPACE
-                      <ArrowUpRight
-                        size={14}
-                        strokeWidth={2}
-                        className="opacity-80 group-hover:opacity-100 transition-all duration-300 -ml-0.5"
-                      />
-                    </span>
-                  </a>
-              
-                </div>
-              </div>
-
-              <div className="mt-6 flex flex-col gap-2 text-xs font-light">
-                <h4 className="font-display font-bold text-white tracking-wider text-[11px]">LinkedIn</h4>
-                <a href="https://www.linkedin.com/company/velks-group/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-3 text-gray-200 hover:text-white transition-colors">
-                  <img src="/linkedin.png" alt="" aria-hidden="true" width={24} height={24} className="h-6 w-6 shrink-0" />
-                  <span>{t.footer.followLinkedIn}</span>
-                  <ArrowUpRight size={14} aria-hidden="true" className="text-[#3b82f6] shrink-0" />
-                </a>
-              </div>
-
-            </div>
-
-          </div>
-
-          <TrustFooter key={currentLang} t={t.footer.trust} />
-
-          {/* Compact copyright and legal documents */}
-          <div className="border-t border-white/5 pt-8 mt-8 flex flex-col items-center sm:items-start gap-4 text-xs font-light text-gray-500">
-            <p className="text-center sm:text-left">{t.footer.rights}</p>
-            <div className="flex flex-wrap justify-center sm:justify-start gap-x-4 gap-y-3 text-gray-400 font-mono text-[10px] uppercase tracking-wider">
-              {([
-                ['privacy', t.footer.policyPrivacy],
-                ['cookies', t.footer.policyCookies],
-                ['terms', t.footer.terms],
-                ['compliance', t.footer.compliance],
-                ['legal', t.footer.legal],
-                ['corporate', t.footer.corporate],
-              ] as const).map(([type, label]) => (
-                <button key={type} onClick={() => setModalType(type)} className="inline-flex items-center gap-1 hover:text-gold transition-colors cursor-pointer">
-                  {label}<ArrowUpRight size={11} aria-hidden="true" className="shrink-0" />
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {/* RGPD declaration stamp */}
-          <div className="flex justify-center md:justify-end lg:justify-center gap-2 items-center text-[9px] font-mono text-gray-600 tracking-widest uppercase">
-            <Lock size={10} />
-            <span>{t.footer.gdpr}</span>
-            <img src="/eu-flag.svg" alt="" aria-hidden="true" className="h-3 w-auto shrink-0" />
-          </div>
-
-        </div>
-      </footer>
+      <SiteFooter language={currentLang} copy={t.footer} onOpenLegal={setModalType}
+        onDemoContact={() => setPreviewAction({ kind: 'contact' })} />
 
       {/* COOKIES POPUP CONSENT (EU COMPLIANT BANNER) */}
       <AnimatePresence>
@@ -911,38 +747,22 @@ export default function App() {
               className="glass-premium max-w-2xl w-full max-h-[85vh] overflow-y-auto rounded-3xl border border-gold/30 p-6 md:p-8 flex flex-col gap-6 relative"
             >
               
-              {/* Modal header */}
-              <div className="flex items-center justify-between border-b border-white/10 pb-4">
-                <div className="flex items-center gap-2 min-w-0">
-                  <FileText className="text-gold shrink-0" size={18} />
-                  <span id="legal-modal-title" className="font-display font-bold text-white uppercase text-sm tracking-widest [overflow-wrap:anywhere]">
-                    {legalContent[currentLang][modalType].title}
-                  </span>
-                </div>
-                <button aria-label={legalContent[currentLang][modalType].closeLabel}
-                  onClick={() => setModalType(null)} 
-                  className="w-8 h-8 shrink-0 rounded-full bg-white/5 flex items-center justify-center hover:bg-white/10 text-gray-400 hover:text-white transition-colors cursor-pointer"
-                >
-                  <X size={16} />
-                </button>
-              </div>
-
-              <LegalDocumentContent language={currentLang} type={modalType} />
-
-              {/* Close button inside modal */}
-              <button
-                onClick={() => setModalType(null)}
-                className="w-full mt-2 py-3 bg-gold hover:opacity-90 transition-opacity text-black font-display font-bold text-xs uppercase tracking-widest rounded-xl cursor-pointer"
-              >
-                {legalContent[currentLang][modalType].closeLabel}
-              </button>
-
+              <LegalDialogBody language={currentLang} type={modalType} onClose={() => setModalType(null)} />
             </motion.div>
           </div>
         )}
       </AnimatePresence>
 
-          <OrionWidgetLoader cookieConsent={cookieConsent} />
+      {__VELKS_OPERATIONAL__ && <OrionWidgetLoader cookieConsent={cookieConsent} />}
+      {!__VELKS_OPERATIONAL__ && (
+        <div role="status" className="pointer-events-none fixed inset-x-4 top-24 z-50 mx-auto w-fit">
+          {previewAction && (
+            <p className="rounded-xl border border-gold/30 bg-obsidian px-4 py-3 text-sm text-white shadow-lg">
+              {previewCopy[currentLang][previewAction.kind]}
+            </p>
+          )}
+        </div>
+      )}
     </div>
   );
 }

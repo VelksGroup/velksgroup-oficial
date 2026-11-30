@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VELKS Insights draft import",
+  "type": "object",
+  "required": [
+    "articles"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "articles": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "groupId",
+          "locale",
+          "slug",
+          "title",
+          "excerpt",
+          "body",
+          "category",
+          "tags",
+          "author",
+          "cover",
+          "metaTitle",
+          "metaDescription",
+          "sources",
+          "serviceIds",
+          "productIds",
+          "cta",
+          "idempotencyKey"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "groupId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "locale": {
+            "enum": [
+              "pt-PT",
+              "en",
+              "fr",
+              "es"
+            ]
+          },
+          "slug": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "excerpt": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 380
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 50000
+          },
+          "category": {
+            "enum": [
+              "web",
+              "marketing",
+              "ai",
+              "software",
+              "brand",
+              "strategy"
+            ]
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 55
+            },
+            "maxItems": 8
+          },
+          "author": {
+            "const": "velks-editorial"
+          },
+          "cover": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "src",
+              "alt"
+            ],
+            "properties": {
+              "src": {
+                "type": "string",
+                "pattern": "^(?:/insights(?:/covers/[a-z0-9-]+\\.webp|-media/[a-f0-9]{64}\\.(?:webp|jpg|png))|)$"
+              },
+              "small": {
+                "type": "string",
+                "minLength": 1
+              },
+              "alt": {
+                "type": "string",
+                "maxLength": 240
+              }
+            }
+          },
+          "metaTitle": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "metaDescription": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 320
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "url",
+                "accessedAt"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                "url": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 700,
+                  "pattern": "^https://"
+                },
+                "accessedAt": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^\\d{4}-\\d\\d-\\d\\d$"
+                }
+              }
+            },
+            "maxItems": 16
+          },
+          "serviceIds": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "web",
+                "ecommerce",
+                "web3d",
+                "brand",
+                "profile",
+                "paid",
+                "social",
+                "receptionist",
+                "stock",
+                "management",
+                "visualizer",
+                "custom",
+                "menus",
+                "orion"
+              ]
+            },
+            "maxItems": 8
+          },
+          "productIds": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "tshirt",
+                "sweatshirt",
+                "jacket",
+                "apparelEnquiry",
+                "workTrousers",
+                "headwear",
+                "reviewPlate",
+                "nfcCard",
+                "banner",
+                "windowVinyl",
+                "indoorSignage"
+              ]
+            },
+            "maxItems": 8
+          },
+          "cta": {
+            "enum": [
+              "web",
+              "apparel",
+              "profile",
+              "receptionist",
+              "nfc",
+              "signage",
+              "management"
+            ]
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180,
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9:._-]*$"
+          }
+        }
+      }
+    },
+    "revisions": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9-]+:(pt-PT|en|fr|es)$"
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 1
+      }
+    }
+  }
+}

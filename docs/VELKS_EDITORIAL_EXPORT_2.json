@@ -1,0 +1,556 @@
+{
+  "articles": [
+    {
+      "groupId": "after-hours-calls",
+      "locale": "pt-PT",
+      "slug": "rececionista-ia-chamadas-fora-do-horario",
+      "title": "Quanto custa perder uma chamada? Um guia de atendimento fora do horário",
+      "excerpt": "Calcule o que fica por responder e descubra onde uma rececionista IA pode registar pedidos, encaminhá-los e ajudar a equipa a dar seguimento.",
+      "body": "Uma chamada perdida pode ser um pedido de orçamento, uma alteração de marcação ou uma pergunta que o cliente responderia em poucos segundos. O custo depende do motivo da chamada e de quanto demora a devolver o contacto. Uma rececionista IA pode atender nos períodos acordados, recolher os dados necessários e encaminhar cada pedido, desde que a empresa defina quem lhe dá seguimento.\n\n## Calcule o custo com os seus próprios dados\n\nDurante duas semanas, conte as chamadas não atendidas e registe a hora, se o número voltou a ligar e se a equipa devolveu a chamada. Separe os pedidos comerciais das perguntas administrativas e dos contactos repetidos. Compare dias equivalentes. Um sábado com uma promoção especial pode dizer pouco sobre uma terça-feira normal.\n\nNum cenário hipotético, uma oficina identifica 12 chamadas únicas por devolver. Em 5, o cliente queria saber se havia vaga para revisão. Se a oficina costuma converter dois em cada cinco pedidos deste tipo e a margem média por revisão é 60 €, o valor indicativo dos dois trabalhos é 120 €. Use a sua margem e a taxa observada, registe a incerteza e evite tratar esse cálculo como faturação certa. Acrescente o tempo que a equipa gasta a recuperar o contexto de cada pedido.\n\n## O que uma rececionista IA pode fazer?\n\nA chamada segue para um atendimento configurado para o negócio. O sistema pode informar o horário a partir de uma fonte validada, pedir o nome e o contacto, identificar o motivo e preparar um resumo. A empresa define as regras. Um pedido de orçamento segue para a equipa comercial, uma alteração de marcação fica para a receção e uma questão fora da configuração passa para uma pessoa, quando o encaminhamento estiver disponível.\n\n### Pergunte só o que ajuda a resolver o pedido\n\nNuma empresa de manutenção, zona, tipo de imóvel e disponibilidade para contacto podem ser suficientes. Numa clínica, um pedido de retorno pode ser registado sem pedir sintomas. Se a frase do cliente for ambígua, peça uma confirmação curta. Se continuar ambígua, guarde o mínimo necessário e encaminhe a chamada para revisão humana.\n\nO Regulamento Europeu da Inteligência Artificial prevê transparência para a interação direta com sistemas de IA, nas condições do artigo 50.º. Uma abertura simples identifica o atendimento automatizado e indica a opção humana disponível. Antes de tratar dados pessoais, confirme a finalidade, o acesso e o tempo de conservação. Se ponderar gravar ou transcrever, valide as obrigações aplicáveis à sua operação.\n\n## Onde vale a pena começar?\n\nNa restauração, o período de serviço ocupa a equipa precisamente quando chegam perguntas sobre reservas, menus e horários. Pode começar por disponibilizar informação aprovada e registar o pedido de retorno. Numa oficina, o caso inicial pode ser a recolha de pedidos de revisão, com identificação do veículo apenas quando necessária. Numa empresa de obras, pode bastar conhecer o concelho, o tipo de intervenção e a melhor hora para telefonar.\n\nPeça a quem atende habitualmente para escrever as respostas mais frequentes e listar as exceções. Combine quem responde aos pedidos, em que prazo e por que canal. Uma promessa de retorno feita à noite só é útil se houver uma pessoa que consulte a fila na manhã seguinte. Inclua um destino de recurso para falhas de encaminhamento e confirme o comportamento quando a equipa estiver indisponível.\n\n## Ligue o telefone ao resto da operação\n\nUm [website](service:web) com horários, serviços e contactos claros reduz perguntas que a equipa pode responder de imediato por outros meios. Se usa [gestão de tráfego pago](service:paid), procure saber quantos pedidos de campanha são contactáveis e acompanhados. Avalie um [app de gestão](service:management) se os pedidos ficarem espalhados entre apontamentos e folhas de cálculo. Qualquer integração com ferramentas existentes deve ser confirmada para o seu caso.\n\n### Teste com situações que incomodam a equipa\n\nSimule um pedido normal, uma morada mal percebida, um serviço que não presta e uma transferência sem ninguém disponível. Inclua ruído, sotaques e chamadas curtas. Verifique se o pedido chega à pessoa certa, se o resumo tem dados suficientes e se a mensagem de retorno é exequível. Quando o sistema não souber responder, observe se consegue reconhecer o limite sem inventar disponibilidade ou valores.\n\nComece por um horário e uma categoria de pedido. Compare tempo de retorno, contactos úteis recuperados e pedidos que precisaram de correção. Peça feedback à equipa que assume a manhã seguinte. Só alargue o atendimento quando essa equipa conseguir gerir a fila com confiança.\n\n## Qual é o próximo passo?\n\nEscolha uma semana típica e anote em que momento o telefone fica sem resposta. Leve dois exemplos, uma pergunta simples e um pedido que precisa de seguimento, para avaliar a [Rececionista IA da VELKS](service:receptionist). A demonstração pode ajudar a verificar que informações recolher, quando encaminhar e quem fica responsável pelo contacto seguinte.",
+      "category": "ai",
+      "tags": [
+        "rececionista IA",
+        "atendimento telefónico com IA",
+        "chamadas fora do horário",
+        "qualificação de pedidos"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/after-hours-calls-1600.webp",
+        "small": "/insights/covers/after-hours-calls-640.webp",
+        "alt": "Telemóvel com uma chamada a entrar num balcão de receção ao anoitecer."
+      },
+      "metaTitle": "Rececionista IA e chamadas fora do horário | VELKS Insights",
+      "metaDescription": "Calcule o que fica por responder e descubra onde uma rececionista IA pode registar pedidos, encaminhá-los e ajudar a equipa a dar seguimento.",
+      "sources": [
+        {
+          "title": "Comissão Europeia — transparência em sistemas de IA",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Comissão Europeia — princípios do RGPD",
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "receptionist",
+        "paid",
+        "web",
+        "management"
+      ],
+      "productIds": [],
+      "cta": "receptionist",
+      "idempotencyKey": "seed:after-hours-calls:pt-PT"
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "en",
+      "slug": "ai-receptionist-after-hours-calls",
+      "title": "What does a missed call cost? A guide to after-hours answering",
+      "excerpt": "Work out which enquiries go unanswered and where an AI receptionist could capture details, route calls and help your team follow up.",
+      "body": "A missed call may be a quote request, a change to an appointment or a quick question about opening hours. Its cost depends on the reason for the call and how soon your team can respond. An AI receptionist can handle an agreed range of calls outside business hours, capture enough detail for follow-up and route enquiries to the right person.\n\n## Estimate the cost using your own records\n\nStart with two typical weeks. Count unanswered calls and note when they came in, whether the caller tried again and whether someone returned the call. Distinguish sales enquiries from administrative calls. Count repeated attempts from one person as a single contact, wherever you can establish that connection. A busy launch weekend can skew the picture, so record unusual events separately.\n\nImagine a garage with 12 distinct calls still to return. In five cases, the callers wanted a routine service. If the garage generally books two out of five comparable enquiries and earns a contribution of €60 per service, those two jobs are worth about €120 in potential contribution. Use your own observed rate and margin. Some people will already have booked elsewhere, and an enquiry may not lead to work. Include the time staff spend reconstructing the details before calling back.\n\n## What does an AI receptionist do?\n\nA configured call flow can answer from a verified list of opening hours, collect a name and callback number, and identify why the person is calling. It can pass a summary to your team or transfer a call where routing is available. Agree which requests go to sales, which go to reception and which need a person straight away. Specify what happens if the transfer goes unanswered.\n\n### Collect enough to take the next step\n\nA maintenance firm may need the postcode, type of property and a convenient callback time. A clinic can log a request for a call back without collecting medical details. If the system is uncertain what the caller said, a short confirmation can help. Ambiguous or sensitive calls should go to a person who can interpret the request.\n\nThe EU AI Act includes transparency requirements for direct interactions with AI systems under Article 50. A clear first sentence can tell callers that the answering service is automated and explain how to reach staff. Confirm what personal data is needed, who can access it and how long it is retained. Check the applicable rules before adding call recording or transcription.\n\n## Decide where to start\n\nDuring a restaurant's evening service, staff may be unable to break away to answer questions about opening hours and reservations. A first pilot could cover general information and callback requests. At a garage, the starting point might be collecting routine service enquiries. A building firm could ask where the property is, which kind of work is needed and when the caller can talk.\n\nAsk the employees who normally take calls to list common questions and exceptions. Assign an owner to each kind of enquiry, choose a response target and agree where incoming messages will be checked. An overnight callback promise carries little value if nobody sees the request the next morning. Run through the handover with the person who will make those calls.\n\n## Connect answering to the rest of the business\n\nA [professional website](service:web) can give customers current hours, service information and contact options before they call. When using [paid advertising](service:paid), review whether leads turn into conversations your team can handle. If requests are split across spreadsheets and scraps of paper, a [management app](service:management) can help you assess a shared workflow. Check compatibility with your existing tools before assuming any integration.\n\n### Use your awkward calls as test cases\n\nTry a straightforward enquiry, a street name the system hears wrong, a service you do not offer and a transfer when nobody is available. Include background noise, different accents and a caller who speaks in short fragments. Check the accuracy of the summary, whether the right colleague received it and whether the stated callback window is achievable. An uncertain answer should lead to clarification or handover.\n\nRun the pilot for one call type and one time window. Record response time, usable enquiries and the number of records staff need to correct. Ask your team which prompts cause confusion. Expand after they can keep up with the queue and agree that the call records support their work.\n\n## Take two examples into a demonstration\n\nPick a typical shift when the phone often goes unanswered. Bring a simple question and a request that needs follow-up to a discussion about the [VELKS AI Receptionist](service:receptionist). Work through the greeting, the minimum details to collect and which team member receives each request. That gives you a concrete way to judge whether after-hours answering fits your business.",
+      "category": "ai",
+      "tags": [
+        "AI receptionist",
+        "after-hours call answering",
+        "AI phone answering",
+        "enquiry qualification"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/after-hours-calls-1600.webp",
+        "small": "/insights/covers/after-hours-calls-640.webp",
+        "alt": "A smartphone showing an incoming call on a reception counter at dusk."
+      },
+      "metaTitle": "AI receptionist for after-hours calls | VELKS Insights",
+      "metaDescription": "Work out which enquiries go unanswered and where an AI receptionist could capture details, route calls and help your team follow up.",
+      "sources": [
+        {
+          "title": "European Commission — AI transparency",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "European Commission — GDPR principles",
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "receptionist",
+        "paid",
+        "web",
+        "management"
+      ],
+      "productIds": [],
+      "cta": "receptionist",
+      "idempotencyKey": "seed:after-hours-calls:en"
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "fr",
+      "slug": "receptionniste-ia-appels-hors-horaires",
+      "title": "Combien coûte un appel manqué ? Organiser l’accueil téléphonique hors horaires",
+      "excerpt": "Évaluez les demandes restées sans réponse et découvrez comment un réceptionniste IA peut recueillir, orienter et transmettre les appels à votre équipe.",
+      "body": "Un appel manqué peut correspondre à une demande de devis, à un changement de rendez-vous ou à une question rapide sur vos horaires. Son coût dépend du motif de l’appel et du délai de rappel. Un réceptionniste IA peut répondre sur des créneaux convenus, recueillir les informations utiles et orienter la demande vers le bon interlocuteur.\n\n## Estimez le coût à partir de vos appels\n\nChoisissez deux semaines représentatives. Relevez l’heure des appels sans réponse, les tentatives répétées et les rappels effectués. Distinguez les demandes commerciales, les questions administratives et les appels de clients déjà suivis. Si votre établissement participe à un salon ou organise une promotion exceptionnelle, notez-le à part pour faciliter la comparaison.\n\nPrenons l’exemple d’un garage. Il lui reste 12 personnes à rappeler, dont cinq souhaitent un entretien courant. Si deux demandes comparables sur cinq débouchent habituellement sur un rendez-vous, avec une marge de 60 € par intervention, ces deux interventions représentent un potentiel de 120 €. Ce calcul donne un ordre de grandeur. Certains clients auront trouvé un autre garage ou reporté leur projet. Ajoutez le temps que votre équipe consacre à reconstituer chaque demande avant de rappeler.\n\n## Que fait un réceptionniste IA ?\n\nL’accueil répond à partir des informations validées par l’entreprise. Il peut indiquer les horaires, demander un nom et un numéro de rappel, identifier le sujet puis transmettre un résumé. Si le transfert est prévu, l’appel peut être redirigé vers un interlocuteur disponible. Précisez la marche à suivre lorsqu’une demande sort du cadre ou que personne ne répond au transfert.\n\n### Recueillez les informations utiles à la suite\n\nUne société de maintenance peut demander la commune, le type de bâtiment et un créneau de rappel. Une clinique peut enregistrer une demande de rappel sans recueillir de symptômes. Si la personne prononce un nom de rue difficile à comprendre, une courte reformulation permet de vérifier l’information. En cas de doute persistant, transmettez la demande à une personne.\n\nLe règlement européen sur l’intelligence artificielle prévoit une obligation de transparence pour certaines interactions directes avec un système d’IA, dans les conditions de l’article 50. Dès l’accueil, indiquez que le service est automatisé et précisez comment joindre l’équipe. Définissez quelles données personnelles sont nécessaires, qui peut les consulter et combien de temps elles seront conservées. Vérifiez les obligations applicables avant d’enregistrer ou de transcrire les appels.\n\n## Choisissez un créneau et un motif d’appel\n\nDans un restaurant, l’équipe en plein service peut manquer des questions sur les horaires ou les réservations. Un premier essai peut répondre aux questions courantes et transmettre les demandes de rappel. Un atelier automobile peut commencer par les demandes d’entretien. Une entreprise de bâtiment peut relever la commune, la nature des travaux et l’heure à laquelle contacter le prospect.\n\nDemandez aux personnes qui assurent l’accueil de lister les questions habituelles et les exceptions. Décidez qui reprend les demandes, à quel moment et dans quel outil. Un engagement pris à 21 heures n’a de valeur que si quelqu’un voit le message le lendemain. Prévoyez un chemin de secours les jours fériés et en cas d’indisponibilité de l’équipe.\n\n## Reliez l’accueil aux autres points de contact\n\nUn [site internet](service:web) peut présenter les services, les horaires et les coordonnées avant même que le client décroche son téléphone. Si vous utilisez la [publicité payante](service:paid), examinez le parcours depuis la campagne jusqu’au premier échange. Lorsque les demandes se perdent entre plusieurs fichiers, une [application de gestion](service:management) peut centraliser le suivi. Vérifiez les possibilités d’intégration avec vos outils avant de les inclure dans le projet.\n\n### Testez aussi les cas difficiles\n\nSimulez un appel banal, une adresse mal comprise, un service qui ne figure pas au catalogue et un transfert sans réponse. Essayez plusieurs accents et un environnement bruyant. Vérifiez que le motif transmis est exact, que le bon collègue reçoit le message et que le délai annoncé reste possible. Une demande floue doit conduire à une vérification ou à une intervention humaine.\n\nSur le premier créneau testé, suivez le délai de rappel, le nombre de demandes exploitables et celles que l’équipe doit corriger. Faites le point avec la personne qui ouvre la file chaque matin. Si le suivi est fiable et que le volume reste gérable, élargissez progressivement le périmètre.\n\n## Préparez votre démonstration\n\nChoisissez un moment où votre standard est souvent indisponible. Apportez un exemple de question simple et une demande commerciale à reprendre. Avec le [Réceptionniste IA de VELKS](service:receptionist), vous pourrez examiner le message d’accueil, les informations à recueillir et le relais vers votre équipe pour ces deux situations.",
+      "category": "ai",
+      "tags": [
+        "réceptionniste IA",
+        "accueil téléphonique automatisé",
+        "appels hors horaires",
+        "qualification des demandes"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/after-hours-calls-1600.webp",
+        "small": "/insights/covers/after-hours-calls-640.webp",
+        "alt": "Téléphone affichant un appel entrant sur un comptoir d’accueil à la tombée de la nuit."
+      },
+      "metaTitle": "Réceptionniste IA et appels hors horaires | VELKS Insights",
+      "metaDescription": "Évaluez les demandes restées sans réponse et découvrez comment un réceptionniste IA peut recueillir, orienter et transmettre les appels à votre équipe.",
+      "sources": [
+        {
+          "title": "Commission européenne — transparence de l’IA",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Commission européenne — principes du RGPD",
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "receptionist",
+        "paid",
+        "web",
+        "management"
+      ],
+      "productIds": [],
+      "cta": "receptionist",
+      "idempotencyKey": "seed:after-hours-calls:fr"
+    },
+    {
+      "groupId": "after-hours-calls",
+      "locale": "es",
+      "slug": "recepcionista-ia-llamadas-fuera-de-horario",
+      "title": "¿Cuánto cuesta perder una llamada? Atención telefónica fuera de horario",
+      "excerpt": "Calcula qué solicitudes quedan pendientes y descubre cómo un recepcionista con IA puede registrar, derivar y facilitar el seguimiento de llamadas.",
+      "body": "Una llamada perdida puede ser una solicitud de presupuesto, un cambio de cita o una pregunta breve sobre el horario. Su coste depende del motivo y del tiempo que tarde la empresa en devolverla. Un recepcionista con IA puede atender en franjas acordadas, recoger los datos necesarios y derivar la solicitud a la persona responsable.\n\n## Calcula el coste con tus propios registros\n\nRevisa dos semanas representativas. Apunta la hora de las llamadas sin respuesta, cuántas eran intentos repetidos y cuáles devolvió el equipo. Separa las consultas comerciales de los trámites administrativos. Si hubo una promoción especial, una avería o un festivo, anótalo para no comparar la actividad de ese día con la de una jornada cualquiera.\n\nImagina un taller con 12 personas pendientes de recibir respuesta. Cinco preguntaron por una revisión. Si normalmente se concretan dos de cada cinco solicitudes parecidas y cada revisión deja un margen de 60 €, esos dos trabajos representan un margen potencial de 120 €. Usa tus tasas observadas y añade el tiempo que dedica el personal a reconstruir cada caso. Parte de los clientes habrá encontrado otra solución cuando llegue el momento de llamarles.\n\n## ¿Qué puede hacer un recepcionista con IA?\n\nLa llamada pasa a un flujo configurado para la empresa. El sistema puede dar información verificada sobre los horarios, pedir un nombre y un número de contacto e identificar el motivo. Después prepara un resumen o transfiere la llamada si esa opción está disponible. Define qué atiende recepción, qué llega a ventas y qué situaciones debe asumir una persona de inmediato.\n\n### Recoge los datos que ayuden a dar el siguiente paso\n\nUna empresa de mantenimiento puede necesitar el municipio, el tipo de inmueble y una hora de contacto. Una clínica puede registrar una petición de devolución de llamada sin recopilar síntomas. Si el sistema tiene dudas sobre un nombre o una dirección, conviene confirmar el dato con una pregunta corta. Si la respuesta sigue siendo ambigua, traslada la solicitud a una persona.\n\nEl Reglamento Europeo de Inteligencia Artificial establece requisitos de transparencia para la interacción directa con sistemas de IA en las condiciones del artículo 50. Informa al principio de que la atención es automatizada e indica cómo contactar con el equipo. Define qué datos personales necesitas, quién puede verlos y cuándo se eliminan. Comprueba las obligaciones aplicables antes de incorporar grabaciones o transcripciones.\n\n## Empieza por una franja y un motivo\n\nEn un restaurante, el personal ocupado con el servicio puede perder preguntas sobre reservas y horarios. Un primer ensayo podría responder las preguntas habituales y recoger peticiones de contacto. Un taller puede empezar por las revisiones. Una empresa de reformas puede pedir la zona, la intervención que interesa y el mejor momento para hablar.\n\nPide a quienes atienden normalmente el teléfono que anoten las preguntas comunes y sus excepciones. Asigna responsables y plazos de respuesta. Decide dónde se consultarán los avisos y qué pasa si no hay nadie disponible para recibir una llamada. De poco sirve ofrecer un contacto al día siguiente si el aviso no llega a la persona que abre la oficina.\n\n## Conecta el teléfono con el resto del negocio\n\nUn [sitio web profesional](service:web) puede mostrar horarios, servicios y datos de contacto antes de que el cliente llame. Si utilizas [publicidad de pago](service:paid), revisa cuántas solicitudes llegan a una conversación que el equipo pueda gestionar. Si los datos quedan dispersos, estudia una [aplicación de gestión](service:management) para centralizar el seguimiento. Confirma las integraciones disponibles para tu caso.\n\n### Pon a prueba las llamadas que cuestan más\n\nSimula una pregunta sencilla, una dirección mal entendida, un servicio que no ofreces y una transferencia sin respuesta. Incluye ruido de fondo, distintos acentos y respuestas muy breves. Comprueba que el resumen refleja el motivo, que lo recibe el compañero adecuado y que se puede cumplir el plazo anunciado. El sistema puede pedir una aclaración o derivar la llamada cuando no tenga información suficiente.\n\nDurante el ensayo, mide el tiempo de devolución, los contactos aprovechables y los resúmenes que alguien tuvo que corregir. Pregunta al equipo si el formato del aviso le permite empezar a trabajar sin repetir toda la conversación. Amplía el alcance cuando la cola de llamadas se pueda gestionar con regularidad.\n\n## Lleva dos ejemplos a una demostración\n\nIdentifica una franja en la que normalmente se quedan llamadas sin atender. Lleva una pregunta corriente y una solicitud que requiera seguimiento a la demostración de la [Recepcionista IA de VELKS](service:receptionist). Podrás revisar cómo se presenta el sistema, qué datos pide y quién recibe la solicitud pendiente.",
+      "category": "ai",
+      "tags": [
+        "recepcionista IA",
+        "atención telefónica automatizada",
+        "llamadas fuera de horario",
+        "clasificación de solicitudes"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/after-hours-calls-1600.webp",
+        "small": "/insights/covers/after-hours-calls-640.webp",
+        "alt": "Teléfono con una llamada entrante sobre un mostrador de recepción al atardecer."
+      },
+      "metaTitle": "Recepcionista IA y llamadas fuera de horario | VELKS Insights",
+      "metaDescription": "Calcula qué solicitudes quedan pendientes y descubre cómo un recepcionista con IA puede registrar, derivar y facilitar el seguimiento de llamadas.",
+      "sources": [
+        {
+          "title": "Comisión Europea — transparencia de la IA",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Comisión Europea — principios del RGPD",
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "receptionist",
+        "paid",
+        "web",
+        "management"
+      ],
+      "productIds": [],
+      "cta": "receptionist",
+      "idempotencyKey": "seed:after-hours-calls:es"
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "pt-PT",
+      "slug": "placas-nfc-avaliacoes-google",
+      "title": "Como conseguir mais avaliações no Google com placas NFC",
+      "excerpt": "Aprenda a ligar uma placa NFC ao Perfil de Empresa no Google, disponibilizar um QR Code e pedir avaliações autênticas no momento certo.",
+      "body": "Uma placa NFC facilita o acesso à página de avaliações da sua empresa no Google. O cliente aproxima um telemóvel compatível, confirma a abertura da ligação e, se quiser, escreve sobre a experiência que teve. Um QR Code e uma ligação digital dão alternativas quando a leitura por aproximação não é conveniente. O benefício está em tirar passos ao processo e deixar a decisão nas mãos do cliente.\n\n## O que acontece quando o cliente aproxima o telemóvel?\n\nNFC é uma tecnologia de comunicação sem fios de curto alcance. Uma etiqueta pode guardar um endereço web, que o telemóvel lê quando se aproxima o suficiente. A posição da antena e o comportamento do leitor variam consoante o dispositivo. O ecrã pode mostrar uma notificação em vez de abrir logo a página. Teste a instrução que tenciona imprimir e a posição sugerida para o telemóvel.\n\nO QR Code guarda o endereço de forma visual. O cliente abre a câmara ou um leitor, aponta para o código e segue a ligação. Funciona sem aproximação direta, mas precisa de contraste, espaço à volta e luz suficiente. NFC é conveniente no balcão. O QR Code é útil junto a um menu ou quando a pessoa prefere usar a câmara. Disponibilize também uma forma de copiar ou enviar a ligação, se necessário.\n\n## Como ligar a placa ao perfil certo\n\n### Obtenha a ligação no Perfil de Empresa\n\nAbra o [Perfil de Empresa no Google](service:profile) e procure a opção para pedir mais avaliações. O Google disponibiliza uma ligação e um QR Code para partilhar. Se tem várias localizações, confirme nome e morada antes de copiar. Registe num documento interno qual ligação corresponde a cada placa. Assim, quando abrir outra loja ou trocar uma peça, consegue identificar o destino sem depender de quem a configurou.\n\n### Teste a prova antes da produção\n\nLeia a etiqueta e o código com pelo menos dois telemóveis diferentes. Confirme que ambos chegam ao mesmo perfil e que o nome da localização está correto. Experimente o QR Code no tamanho previsto e na iluminação do local. Quanto à placa, teste já com o material e suporte em que ficará, porque a superfície pode afetar a leitura. Verifique também o percurso de uma pessoa sem sessão iniciada. Para deixar uma avaliação, o Google pede que a pessoa entre na sua conta.\n\n## Escolha um local em que o pedido faça sentido\n\nNum restaurante, experimente a zona da saída ou o ponto de pagamento. Num hotel, um pequeno expositor na receção pode ser útil no check-out. Numa loja, deixe a placa junto da caixa sem ocupar o espaço do pagamento. Numa oficina, o momento da entrega do veículo permite fazer um convite claro. Numa clínica, um convite opcional na saída protege melhor a privacidade do que pedir à pessoa para escrever à frente de outros clientes.\n\nEscolha um ponto por localização para começar. Observe se os clientes conseguem ler a instrução, aproximar o telemóvel e continuar sem ajuda, sem bloquear a circulação. Um cartão com uma instrução breve e legível pode funcionar melhor do que uma placa grande num local escondido. Reserve espaço para uma alternativa, como o código impresso ou a ligação num recibo digital.\n\n## Peça avaliações de forma ética\n\nFaça o convite de modo neutro. Por exemplo, «Se quiser contar como correu a sua visita, pode deixar uma avaliação no nosso perfil do Google». Dê o mesmo acesso a clientes com experiências diferentes. A política do Google proíbe incentivos ligados a publicar, alterar ou retirar avaliações e proíbe solicitar seletivamente apenas opiniões positivas. Evite descontos, brindes, concursos e pedidos de cinco estrelas. A equipa pode explicar como abrir a página, deixando o conteúdo da avaliação ao critério da pessoa.\n\nAo responder a comentários, agradeça o contributo e procure resolver o problema pelo canal adequado. Evite divulgar dados de reservas, intervenções, saúde ou pagamentos. Se uma avaliação violar as regras da plataforma, utilize o mecanismo de denúncia. Uma avaliação crítica de uma experiência autêntica também pode mostrar onde há margem para melhorar.\n\n## Verifique se o percurso ficou mais simples\n\nComece pelo que controla: ligação correta, código legível, localização conveniente e equipa preparada. Compare durante algumas semanas as dúvidas sobre como avaliar e a facilidade de manter a placa no local. O número de comentários pode mudar por muitos motivos. Use-o em conjunto com as observações da equipa, sem atribuir o resultado só à placa.\n\nNo [catálogo de produtos e equipamentos](home:produtos) da VELKS encontra placas e cartões NFC para pedidos de orçamento. Para preparar a proposta, indique a quantidade, as localizações, o espaço disponível e envie a identidade gráfica quando solicitada. Se já tem a ligação de avaliações, traga-a para confirmar o destino antes da produção.",
+      "category": "brand",
+      "tags": [
+        "placas NFC para avaliações Google",
+        "cartões NFC Google",
+        "QR Code de avaliações",
+        "reputação local"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/nfc-reviews-1600.webp",
+        "small": "/insights/covers/nfc-reviews-640.webp",
+        "alt": "Placa de aproximação em metal escovado e telemóvel sobre o balcão de um café."
+      },
+      "metaTitle": "Placas NFC para avaliações Google: guia prático | VELKS Insights",
+      "metaDescription": "Aprenda a ligar uma placa NFC ao Perfil de Empresa no Google, disponibilizar um QR Code e pedir avaliações autênticas no momento certo.",
+      "sources": [
+        {
+          "title": "Google — criar ligação ou QR Code para avaliações",
+          "url": "https://support.google.com/business/answer/16816815?hl=en",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google Maps — políticas de conteúdo e avaliações",
+          "url": "https://support.google.com/contributionpolicy/answer/7400114",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "NFC Forum — comunicação de curto alcance",
+          "url": "https://nfc-forum.org/uploads/nfc-forum-multi-purpose-tap-v1.pdf",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "profile"
+      ],
+      "productIds": [
+        "reviewPlate",
+        "nfcCard"
+      ],
+      "cta": "nfc",
+      "idempotencyKey": "seed:nfc-reviews:pt-PT"
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "en",
+      "slug": "nfc-signs-google-reviews",
+      "title": "How to make it easier to leave Google reviews with NFC signs",
+      "excerpt": "Set up an NFC sign with your Google Business Profile review link, add a QR code and invite customers to share genuine feedback.",
+      "body": "An NFC sign gives customers a short route to your Google review page. They bring a compatible phone close to the sign, open the link and decide whether to write about their experience. A QR code or a shareable link offers another way in. The purpose is to make the route easier for anyone who wants to leave feedback.\n\n## What happens when you tap an NFC sign?\n\nNear field communication is a short-range wireless technology. The sign contains a tag that can hold a web address. A phone with a compatible reader can detect it and may present a notification or link to open. Where to hold the device and how it presents a link depend on the phone. Try a small range of devices before deciding what instruction to print.\n\nA QR code represents the link as a visual pattern. The customer opens their camera or a scanner, points it at the code and opens the resulting link. The pattern needs enough contrast, light and clear space around it. NFC suits a counter where the sign is within reach. A QR code can work from a short distance or when the customer would rather use the camera. A link on a digital receipt is another practical option.\n\n## Link the sign to the right place\n\n### Get the review link from your profile\n\nOpen your [Google Business Profile](service:profile) and find the option to request more reviews. Google supplies a link and a downloadable QR code. Check the trading name and address before copying it, especially if you manage several locations. Make a simple record of which link belongs to which sign so that a new employee can check it later.\n\n### Try the proof before ordering\n\nRead the NFC tag and scan the code using two different phones. Both should lead to the intended location. Test at the proposed size and under the lighting where the sign will sit. Try the tag on the intended stand or surface, since placement and material can affect reading. Open the page when signed out as well. A person needs to sign in to a Google Account to submit a review.\n\n## Put the sign where the customer has finished\n\nFor a restaurant, consider the payment point or a table near the exit. A hotel can try a small sign at reception during checkout. In a shop, leave the payment terminal and queuing route clear. A garage might invite feedback when the customer collects their vehicle. In a clinic, give people an optional way to leave feedback after they depart, with room to use it discreetly.\n\nStart with one spot at each location. Watch whether customers notice the prompt and can act on it without blocking the counter. Put one short instruction near the contactless mark and keep any QR code easy to find. If the lighting makes the print hard to read, move the sign or use a link with the follow-up message.\n\n## Invite honest feedback\n\nUse neutral wording such as “If you’d like to share how your visit went, you can leave a review on Google.” Make the invitation available regardless of how the visit went. Google prohibits incentives for posting, changing or removing reviews and prohibits selectively asking only for positive feedback. Avoid discounts, gifts, prize draws and requests for five stars. Offer help opening the page if needed and let the customer write their response privately.\n\nWhen replying to comments, acknowledge the experience and offer a suitable channel for follow-up. Keep details about bookings, payments and health private. If a review breaks the platform rules, you can report it. An honest negative review can also highlight an issue worth investigating with the team.\n\n## Assess what changed in the customer journey\n\nFirst check what you can control: the correct link, a readable code, a sensible place for the sign and staff who understand the invitation. Over a few weeks, note how often people ask for help and whether the sign gets moved out of sight. Review counts can change for a variety of reasons, so put the numbers in context alongside what staff observe.\n\nThe VELKS [business products catalogue](home:produtos) lists NFC signs and cards available by quotation. To discuss a personalised sign, bring the number of locations, the quantities you need, the space available and any brand artwork. Include your review link if you already have one. Confirming the destination and testing the proof can save the trouble of replacing a sign after it reaches your counter.",
+      "category": "brand",
+      "tags": [
+        "NFC signs for Google reviews",
+        "Google review NFC cards",
+        "Google review QR code",
+        "local business reputation"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/nfc-reviews-1600.webp",
+        "small": "/insights/covers/nfc-reviews-640.webp",
+        "alt": "A brushed-metal contactless sign and a smartphone on a café counter."
+      },
+      "metaTitle": "NFC signs for Google reviews: a practical guide | VELKS Insights",
+      "metaDescription": "Set up an NFC sign with your Google Business Profile review link, add a QR code and invite customers to share genuine feedback.",
+      "sources": [
+        {
+          "title": "Google — create a review link or QR code",
+          "url": "https://support.google.com/business/answer/16816815?hl=en",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google Maps — content and reviews policy",
+          "url": "https://support.google.com/contributionpolicy/answer/7400114",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "NFC Forum — short-range communication",
+          "url": "https://nfc-forum.org/uploads/nfc-forum-multi-purpose-tap-v1.pdf",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "profile"
+      ],
+      "productIds": [
+        "reviewPlate",
+        "nfcCard"
+      ],
+      "cta": "nfc",
+      "idempotencyKey": "seed:nfc-reviews:en"
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "fr",
+      "slug": "plaques-nfc-avis-google",
+      "title": "Comment faciliter les avis Google avec des plaques NFC",
+      "excerpt": "Reliez une plaque NFC à votre fiche d’établissement Google, proposez un QR code et invitez vos clients à partager leur expérience.",
+      "body": "Une plaque NFC facilite l’accès à la page d’avis Google d’un établissement. Le client approche un téléphone compatible, ouvre le lien et choisit de raconter son expérience. Un QR code ou un lien à partager offre un autre accès. L’intérêt de la plaque est de rendre la démarche plus simple pour les personnes qui souhaitent laisser un avis.\n\n## Que se passe-t-il quand on approche le téléphone ?\n\nLe NFC est une technologie de communication sans fil de courte portée. Sur une plaque, une puce peut contenir une adresse web. Un téléphone compatible la lit à proximité et peut afficher une notification invitant à ouvrir le lien. La position de l’antenne et l’affichage varient selon l’appareil. Essayez plusieurs téléphones avant de rédiger la consigne qui figurera sur votre support.\n\nLe QR code représente visuellement la même adresse. Le client pointe son appareil photo vers le motif, puis ouvre le lien reconnu. La lecture demande du contraste, une zone dégagée et un éclairage suffisant. Le NFC est pratique à portée de main au comptoir. Le QR code peut se lire à distance et convient aux personnes qui préfèrent passer par l’appareil photo. Un lien dans un reçu numérique complète ces deux possibilités.\n\n## Reliez la plaque au bon établissement\n\n### Récupérez le lien d’avis\n\nOuvrez votre [fiche d’établissement Google](service:profile) et recherchez l’option permettant de demander des avis. Google propose un lien à partager et un QR code à télécharger. Si vous gérez plusieurs adresses, vérifiez la raison commerciale et l’adresse avant de copier le lien. Notez la destination de chaque plaque dans un document partagé afin qu’un collègue puisse la contrôler plus tard.\n\n### Vérifiez le support avant de commander\n\nLisez la puce et scannez le code avec deux téléphones différents. Les deux accès doivent mener vers le bon établissement. Testez le QR code dans sa taille d’impression et avec l’éclairage prévu. Essayez la plaque sur son support final : la position et la matière peuvent influencer la lecture NFC. Vérifiez aussi le parcours sans session ouverte. Pour publier un avis, la personne doit se connecter à un compte Google.\n\n## Choisissez un endroit adapté\n\nDans un restaurant, le paiement ou la sortie peuvent convenir. Dans un hôtel, un petit support à la réception peut servir au départ. Dans un commerce, laissez le terminal de paiement et la file bien dégagés. Pour un garage, le moment où le client reprend son véhicule se prête à une invitation simple. Dans une clinique, proposez un accès discret à la sortie ou par un canal adapté pour éviter de solliciter un commentaire devant d’autres personnes.\n\nCommencez par un emplacement par établissement. Regardez si les clients remarquent la consigne et trouvent rapidement comment ouvrir la page. Préférez une phrase courte et lisible à un long mode d’emploi. Si le client doit déplacer plusieurs objets pour approcher son téléphone, choisissez un endroit plus accessible.\n\n## Demandez un retour sincère\n\nUne formulation neutre suffit : « Si vous souhaitez raconter votre visite, vous pouvez laisser un avis sur Google. » Proposez le même accès aux clients quelle que soit leur expérience. Les règles de Google interdisent d’offrir un avantage en échange de la publication, de la modification ou de la suppression d’un avis, ainsi que de solliciter uniquement les avis positifs. Évitez les cadeaux, les remises, les tirages au sort et les demandes de cinq étoiles. L’équipe peut expliquer comment ouvrir la page et laisser à chacun le choix de s’exprimer.\n\nQuand vous répondez à un avis, reconnaissez le problème soulevé et proposez si besoin un moyen de reprendre contact. Préservez la confidentialité des réservations, paiements et informations personnelles. Un avis qui enfreint les règles peut être signalé. Une critique authentique peut aussi faire ressortir un point d’amélioration dans votre accueil ou votre service.\n\n## Évaluez la simplicité du parcours\n\nVérifiez d’abord ce que vous pouvez maîtriser : une destination correcte, un code lisible, un emplacement adapté et une personne capable d’expliquer la démarche. Pendant quelques semaines, observez les questions qui reviennent et regardez si le support reste bien placé. Le volume d’avis dépend de plusieurs facteurs. Interprétez son évolution avec les observations de l’équipe.\n\nLe [catalogue VELKS de produits professionnels](home:produtos) présente des plaques et cartes NFC disponibles sur devis. Pour une plaque personnalisée, préparez la quantité, les établissements concernés, la place disponible et vos éléments graphiques. Ajoutez le lien d’avis si vous l’avez déjà. Ces informations permettent de vérifier la destination avant d’engager la fabrication.",
+      "category": "brand",
+      "tags": [
+        "plaque NFC avis Google",
+        "carte NFC Google",
+        "QR code pour avis Google",
+        "réputation locale"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/nfc-reviews-1600.webp",
+        "small": "/insights/covers/nfc-reviews-640.webp",
+        "alt": "Plaque métallique avec symbole sans contact et téléphone sur le comptoir d’un café."
+      },
+      "metaTitle": "Plaques NFC pour avis Google : guide pratique | VELKS Insights",
+      "metaDescription": "Reliez une plaque NFC à votre fiche d’établissement Google, proposez un QR code et invitez vos clients à partager leur expérience.",
+      "sources": [
+        {
+          "title": "Google — créer un lien ou un QR code d’avis",
+          "url": "https://support.google.com/business/answer/16816815?hl=en",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google Maps — règles sur les contenus et les avis",
+          "url": "https://support.google.com/contributionpolicy/answer/7400114",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "NFC Forum — communication de courte portée",
+          "url": "https://nfc-forum.org/uploads/nfc-forum-multi-purpose-tap-v1.pdf",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "profile"
+      ],
+      "productIds": [
+        "reviewPlate",
+        "nfcCard"
+      ],
+      "cta": "nfc",
+      "idempotencyKey": "seed:nfc-reviews:fr"
+    },
+    {
+      "groupId": "nfc-reviews",
+      "locale": "es",
+      "slug": "placas-nfc-resenas-google",
+      "title": "Cómo facilitar las reseñas de Google con placas NFC",
+      "excerpt": "Vincula una placa NFC al Perfil de Empresa en Google, ofrece un código QR e invita a tus clientes a compartir opiniones auténticas.",
+      "body": "Una placa NFC facilita el acceso a la página de reseñas de tu negocio en Google. El cliente acerca un móvil compatible, abre el enlace y decide si quiere contar cómo fue su experiencia. Un código QR o un enlace compartido ofrecen otras formas de llegar a la misma página. La placa sirve para acortar el recorrido y dejar la decisión en manos de quien ha utilizado el servicio.\n\n## ¿Cómo funciona la lectura por proximidad?\n\nNFC es una tecnología de comunicación inalámbrica de corto alcance. Una etiqueta puede guardar una dirección web. El móvil lee la etiqueta al acercarse y puede mostrar una notificación para abrir la página. La posición del lector y la respuesta del teléfono varían entre modelos. Prueba las instrucciones antes de imprimirlas para que indiquen dónde acercar el dispositivo.\n\nEl código QR representa la dirección con un patrón visual. El cliente apunta con la cámara o un lector al código y abre el enlace. Para que se lea bien, necesita contraste, luz y espacio alrededor. NFC funciona bien en un mostrador al alcance de la mano. El QR se puede leer a cierta distancia y resulta útil si el cliente prefiere la cámara. También puedes ofrecer el enlace en un recibo digital.\n\n## Prepara la dirección correcta\n\n### Obtén el enlace de reseñas\n\nEntra en tu [Perfil de Empresa en Google](service:profile) y busca la opción para solicitar más reseñas. Google proporciona un enlace y un código QR descargable. Comprueba nombre y dirección antes de copiarlos si tienes varios establecimientos. Guarda una lista que relacione cada placa con su ubicación para que el equipo pueda verificarla cuando cambie de sitio o se sustituya.\n\n### Valida la prueba en el establecimiento\n\nLee la etiqueta y escanea el QR con al menos dos teléfonos. Los dos deben llevar al mismo establecimiento. Comprueba la legibilidad en el tamaño final y con la iluminación del local. Haz una prueba con la placa colocada sobre el material previsto, porque la superficie puede afectar a la lectura NFC. Verifica también qué ve alguien que todavía no ha iniciado sesión. Google solicita una cuenta para dejar una reseña.\n\n## ¿Dónde conviene colocar una placa NFC?\n\nEn un restaurante puedes probar junto a la caja o cerca de la salida. En un hotel, la recepción puede ser adecuada cuando el huésped se marcha. En una tienda, reserva espacio para la placa sin tapar el terminal de pago. En un taller, la entrega del vehículo es un momento natural para hacer la invitación. En una clínica, elige una forma discreta de ofrecer el acceso después de la visita.\n\nEmpieza con un punto por local. Observa si los clientes leen la indicación, encuentran la zona donde acercar el teléfono y pueden apartarse sin bloquear el paso. Una frase breve en un lugar visible suele ser más fácil de seguir que varias instrucciones repartidas por el mostrador. Si el código refleja demasiada luz, cambia la posición antes de cambiar el diseño.\n\n## Pide opiniones sin condicionar su contenido\n\nPuedes decir «Si quieres contar cómo fue tu visita, puedes dejar una reseña en nuestro perfil de Google». Ofrece el mismo acceso con independencia de cómo haya ido la visita. Las políticas de Google prohíben ofrecer incentivos por publicar, modificar o retirar reseñas y solicitar selectivamente valoraciones positivas. Evita descuentos, regalos, sorteos y peticiones de cinco estrellas. El personal puede ayudar a abrir el enlace y dejar que cada persona escriba con libertad.\n\nAl responder, reconoce lo que cuenta el cliente y ofrece un canal adecuado si hace falta revisar su caso. Evita revelar detalles sobre citas, pagos o salud. Si una reseña infringe las políticas, puedes denunciarla en la plataforma. Una crítica honesta también puede señalar un problema concreto que merece atención.\n\n## Comprueba si el acceso ha mejorado\n\nEmpieza por lo que puedes comprobar: enlace correcto, código legible, ubicación cómoda y equipo preparado para explicar el acceso. Anota durante varias semanas si alguien necesita ayuda o si la placa acaba escondida detrás de otros objetos. Si sube o baja el número de reseñas, ten en cuenta cambios de afluencia, temporada y servicio antes de atribuirlo a la placa.\n\nEl [catálogo de productos para empresas](home:produtos) de VELKS incluye placas y tarjetas NFC mediante presupuesto. Para preparar una propuesta de placa personalizada, indica cantidades, locales, espacio disponible y elementos de marca. Si ya tienes el enlace a las reseñas, llévalo para comprobar el destino antes de la producción.",
+      "category": "brand",
+      "tags": [
+        "placas NFC para reseñas de Google",
+        "tarjetas NFC Google",
+        "código QR para reseñas",
+        "reputación local"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/nfc-reviews-1600.webp",
+        "small": "/insights/covers/nfc-reviews-640.webp",
+        "alt": "Placa metálica con símbolo sin contacto y teléfono sobre el mostrador de una cafetería."
+      },
+      "metaTitle": "Placas NFC para reseñas de Google: guía práctica | VELKS Insights",
+      "metaDescription": "Vincula una placa NFC al Perfil de Empresa en Google, ofrece un código QR e invita a tus clientes a compartir opiniones auténticas.",
+      "sources": [
+        {
+          "title": "Google — crear un enlace o código QR de reseñas",
+          "url": "https://support.google.com/business/answer/16816815?hl=en",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "Google Maps — políticas sobre contenido y reseñas",
+          "url": "https://support.google.com/contributionpolicy/answer/7400114",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "NFC Forum — comunicación de corto alcance",
+          "url": "https://nfc-forum.org/uploads/nfc-forum-multi-purpose-tap-v1.pdf",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "profile"
+      ],
+      "productIds": [
+        "reviewPlate",
+        "nfcCard"
+      ],
+      "cta": "nfc",
+      "idempotencyKey": "seed:nfc-reviews:es"
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "pt-PT",
+      "slug": "inteligencia-artificial-pequenas-empresas",
+      "title": "IA para pequenas empresas: como reduzir tarefas repetitivas e organizar o negócio",
+      "excerpt": "Escolha um processo para testar, distinga automação de IA e defina como avaliar os resultados e manter a supervisão da equipa.",
+      "body": "Uma pequena empresa pode começar a usar inteligência artificial numa tarefa frequente e fácil de rever, como resumir pedidos ou classificar mensagens. As regras de automação servem melhor quando as entradas, condições e resultados já estão definidos. Antes de comprar ferramentas, siga um pedido de ponta a ponta e veja onde alguém repete passos, transcreve dados ou espera por uma decisão.\n\n## Descubra onde se repete trabalho\n\nEscolha uma semana típica. Peça à equipa para apontar tarefas recorrentes, o tempo aproximado e o que acontece quando há um erro. Uma boa oportunidade inicial costuma ter três sinais: acontece muitas vezes, a entrada é reconhecível e alguém consegue verificar o resultado. Converter mensagens de orçamento numa lista de pedidos por responder é um exemplo. Aprovar uma compra de grande valor exige outro nível de controlo.\n\nProcure também falhas de processo que uma ferramenta sozinha não resolve. Se cada vendedor usa categorias diferentes, comece por acordar uma lista comum. Se um pedido pode ficar sem dono, defina quem o recebe e quando deve intervir. Automatizar um processo sem estas decisões pode simplesmente acelerar a chegada de trabalho a uma fila mal organizada.\n\n## Quando usar regras e quando experimentar IA?\n\nUma regra executa um passo conhecido. Se o stock descer abaixo de um limite confirmado, pode criar um alerta. Se um orçamento ficar por responder dois dias úteis, pode gerar um lembrete. São ações com condições explícitas que a equipa consegue explicar e testar.\n\nA IA pode ajudar quando a informação chega em linguagem livre, como num email que mistura orçamento, prazo e alteração de morada. Pode separar os assuntos ou sugerir uma resposta a partir de informação aprovada. Como a interpretação pode falhar, dê ao operador a mensagem original e uma forma simples de corrigir a sugestão. Em muitos casos, a melhor solução usa uma regra para encaminhar e a IA para preparar um resumo.\n\n## Aplique a ideia a situações da empresa\n\n### Contactos e atendimento\n\nUma empresa de manutenção pode reunir pedidos recebidos por telefone, formulário e email numa lista comum. Defina campos mínimos, como serviço, zona e responsável pelo retorno. Uma [Rececionista IA](service:receptionist) pode ser avaliada para recolher pedidos quando a equipa está ocupada. A prioridade é conseguir que os pedidos cheguem a alguém com contexto suficiente para responder.\n\n### Stock e processos\n\nSe o problema é registar entradas e saídas sob nomes diferentes, normalize códigos e unidades antes de procurar previsões. A proposta de [App Estoque AI](service:stock) permite discutir o controlo de movimentos e disponibilidade. Para aprovações, tarefas e acompanhamento de pedidos, veja que etapas poderiam ficar num [app de gestão](service:management). Se o fluxo tem requisitos específicos, descreva-os antes de avaliar uma [aplicação personalizada](service:custom).\n\n### Apresentação de projetos\n\nUma equipa que apresenta acabamentos ou reorganiza espaços pode experimentar visualizações indicativas durante a preparação de uma proposta. O [VELKS AI Visualizer 3D](service:visualizer) é um ponto de partida para explorar esse uso. Combine o que a imagem pode comunicar e o que deve ser confirmado numa planta ou ficha técnica. Peça autorização para utilizar imagens ou documentos de clientes e avalie se é possível trabalhar com dados de teste.\n\n## Faça um piloto que caiba no orçamento\n\nEscolha um fluxo, um responsável e um conjunto pequeno de exemplos. Anote o tempo que o processo demora hoje, quantos passos manuais exige e que erros são mais difíceis de corrigir. Em seguida, corra o piloto em paralelo ou com rascunhos. Separe o tempo poupado da revisão adicional. Inclua licenças, preparação, integrações, formação e manutenção ao comparar custos.\n\nObserve os casos em que o sistema inventa detalhes, troca registos ou não reconhece uma exceção. Defina quando deve parar e pedir ajuda e como voltar ao processo manual. Em linha com a orientação do NIST para gestão do risco em IA generativa, documente os resultados, reveja erros com a equipa e só alargue o uso quando tiver controlo sobre as consequências. Limite o acesso aos dados e evite entregar a uma ferramenta informação de clientes que o teste não exige.\n\n## Decida com base numa tarefa verificável\n\nUm bom primeiro projeto deixa um rasto fácil de seguir. Por exemplo, cada pedido recebido tem um motivo, um responsável e um prazo de retorno que alguém pode confirmar. Compare uma semana com o método anterior e uma semana de teste em condições semelhantes. A decisão pode ser manter regras mais simples, usar IA apenas para rascunhos ou pedir uma solução adaptada.\n\nLeve à conversa o processo atual, dois exemplos de exceções e o orçamento que faria sentido. Assim consegue discutir a primeira etapa com critérios que a sua equipa conhece, sem comprometer toda a operação com uma só ferramenta.",
+      "category": "strategy",
+      "tags": [
+        "IA para pequenas empresas",
+        "automação de processos",
+        "IA para PME",
+        "digitalização empresarial"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/small-business-ai-1600.webp",
+        "small": "/insights/covers/small-business-ai-640.webp",
+        "alt": "Empresária acompanha tarefas num portátil num escritório de atelier com prateleiras de materiais."
+      },
+      "metaTitle": "IA para pequenas empresas: automação e gestão | VELKS Insights",
+      "metaDescription": "Escolha um processo para testar, distinga automação de IA e defina como avaliar os resultados e manter a supervisão da equipa.",
+      "sources": [
+        {
+          "title": "National AI Centre — guia de adoção da IA",
+          "url": "https://api.oecd.ai/storage/policy-initiatives/Jun2026/117ojp24a81mqz8odv5-Guidance-for-AI-adoption-implementation-guidance_0_0.pdf",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "NIST — gestão de risco da IA generativa",
+          "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "management",
+        "stock",
+        "custom",
+        "receptionist",
+        "visualizer"
+      ],
+      "productIds": [],
+      "cta": "management",
+      "idempotencyKey": "seed:small-business-ai:pt-PT"
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "en",
+      "slug": "ai-small-business-repetitive-tasks",
+      "title": "AI for small businesses: how to reduce repetitive work and organise operations",
+      "excerpt": "Choose a workflow, decide which steps need rules or AI, and design a small trial your team can check and afford.",
+      "body": "A small business can start using AI on a frequent task that is easy to review, such as summarising enquiries or sorting messages. Use straightforward automation where an input reliably triggers a known action. Before buying software, follow one request from start to finish and look for delays, repeated typing and decisions that nobody owns.\n\n## Find the work worth changing\n\nDuring a typical week, ask your team to note recurring jobs, the approximate time they spend and what happens when a task goes wrong. A good candidate is frequent, starts with a recognisable input and produces an output someone can verify. Turning quote emails into a list for follow-up meets those conditions. Approving a large purchase calls for more caution and a clear human decision.\n\nLook for a process problem first. If everyone uses different names for the same service, agree a shared list. If a request can sit unassigned for days, decide who checks the queue and when. A common workflow helps even when you decide the current tools are enough.\n\n## When do rules work, and when can AI help?\n\nA rule carries out a defined step. If a stock count goes below an agreed threshold, it can raise an alert. If nobody has answered a quote request after two working days, it can create a reminder. These conditions should be simple for a colleague to explain and test.\n\nAI can assist when information arrives in different forms. An email may combine a delivery question, a corrected address and a request for a quote. A system can propose categories or draft a response using approved information. Keep the original message available so someone can check and amend the suggestion. You can combine the two approaches: a rule sends the message to the queue and AI drafts a short summary.\n\n## Apply the approaches to your business\n\n### Enquiries and customer calls\n\nA maintenance firm could collect email, phone and web enquiries in one place. Decide which fields matter, such as the service requested, the area and the person who will call back. An [AI receptionist](service:receptionist) can be evaluated for periods when staff are busy. Check if the handover tells colleagues enough to follow up without asking for the same details again.\n\n### Stock and internal workflows\n\nIf the same item has several names, settle on item codes and units before looking at forecasting. With [App Estoque AI](service:stock), you can discuss how to track stock movements and availability. A [management app](service:management) may suit a flow that needs task assignment and a common view of approvals. For a process that follows your own rules, bring sample cases to a discussion about [custom applications](service:custom).\n\n### Visual presentation\n\nA company preparing a proposal for a space or a product could try indicative visuals to help clients compare finishes or arrangements. The [VELKS AI Visualizer 3D](service:visualizer) is one option to explore. Agree what the image can illustrate and what must still be checked in a plan or specification. Use permitted images and see whether examples without customer data can do the job.\n\n## Plan a trial that fits your budget\n\nChoose one workflow, one owner and a manageable set of examples. Record how long the job takes today, the number of manual steps and which errors are expensive to put right. Run the trial alongside the old process or keep the results as drafts until reviewed. Include the time it takes to check each output, as well as licensing, set-up, integration, training and ongoing support.\n\nLog mistakes that could affect customers or the accounts. Test invalid inputs and decide how the team can take over if the system becomes unavailable. NIST's guidance on generative AI risk supports documenting checks, reviewing failures and setting limits for deployment. Restrict access to the information the trial needs and start with mock examples where possible.\n\n## Decide what a good result looks like\n\nStart with a result you can verify. For example, every enquiry has a reason, an owner and a callback deadline that someone can check. Compare a normal week using the old process with a comparable trial period. Staff can reveal costs a timer misses, such as an extra round of checking or confusion about who owns a request.\n\nThe right outcome might be a better reminder rule, AI support for drafting or a proposal for bespoke workflow software. Bring a description of the current process, two exceptions and a budget range to the conversation. With those details, you can define a useful first step that your team has time to run and review.",
+      "category": "strategy",
+      "tags": [
+        "AI for small businesses",
+        "business process automation",
+        "AI for SMEs",
+        "small business operations"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/small-business-ai-1600.webp",
+        "small": "/insights/covers/small-business-ai-640.webp",
+        "alt": "A business owner working on a laptop in a workshop office with material shelves."
+      },
+      "metaTitle": "AI for small business: automation and operations | VELKS Insights",
+      "metaDescription": "Choose a workflow, decide which steps need rules or AI, and design a small trial your team can check and afford.",
+      "sources": [
+        {
+          "title": "National AI Centre — guidance for AI adoption",
+          "url": "https://api.oecd.ai/storage/policy-initiatives/Jun2026/117ojp24a81mqz8odv5-Guidance-for-AI-adoption-implementation-guidance_0_0.pdf",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "NIST — generative AI risk management",
+          "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "management",
+        "stock",
+        "custom",
+        "receptionist",
+        "visualizer"
+      ],
+      "productIds": [],
+      "cta": "management",
+      "idempotencyKey": "seed:small-business-ai:en"
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "fr",
+      "slug": "ia-petites-entreprises-taches-repetitives",
+      "title": "IA pour les petites entreprises : réduire les tâches répétitives et mieux s’organiser",
+      "excerpt": "Choisissez un processus, distinguez automatisation et IA, puis testez une solution que votre équipe pourra contrôler.",
+      "body": "Une petite entreprise peut commencer par utiliser l’IA pour une tâche fréquente et facile à relire, comme résumer des demandes ou classer des courriels. Une automatisation à base de règles convient aux étapes dont les conditions sont déjà connues. Avant de choisir un outil, suivez une demande du début à la fin pour repérer les ressaisies, les attentes et les décisions qui restent sans responsable.\n\n## Repérez les tâches à améliorer\n\nPendant une semaine représentative, demandez à l’équipe de relever les tâches récurrentes, leur durée approximative et les conséquences d’une erreur. Un bon candidat revient souvent, commence avec des informations identifiables et produit un résultat qu’un collègue peut vérifier. Transformer les courriels de devis en liste de demandes à rappeler en est un exemple. Valider un achat important suppose une décision humaine et des contrôles plus poussés.\n\nRegardez d’abord si la méthode de travail est claire. Si chaque commercial utilise ses propres catégories, choisissez une liste commune. Si les demandes peuvent rester sans suite, désignez une personne pour consulter la file. Une meilleure organisation simplifie le suivi, même si l’entreprise conserve ses outils actuels.\n\n## Quand utiliser une règle ou l’IA ?\n\nUne règle exécute une étape connue. Si un stock passe sous un seuil déterminé, elle peut créer une alerte. Si un devis attend une réponse depuis deux jours ouvrés, elle peut générer un rappel. L’équipe doit pouvoir expliquer et tester chacune de ces conditions.\n\nL’IA peut aider lorsque l’information arrive en texte libre. Un courriel mélange parfois une demande de devis, une date souhaitée et une nouvelle adresse. Un système peut suggérer des catégories ou préparer une réponse à partir d’informations approuvées. Donnez au collaborateur accès au message d’origine pour vérifier cette suggestion. Vous pouvez utiliser une règle pour envoyer la demande au bon service et l’IA pour en préparer le résumé.\n\n## Appliquez cette méthode à votre activité\n\n### Contacts et accueil\n\nUne entreprise de maintenance peut regrouper les demandes téléphoniques, les courriels et les formulaires. Retenez les champs nécessaires : type de service, commune et personne responsable du rappel. Un [réceptionniste IA](service:receptionist) peut être évalué pour les périodes pendant lesquelles l’équipe est occupée. Vérifiez que la transmission permet de poursuivre l’échange sans faire répéter le client.\n\n### Stock et organisation interne\n\nSi un produit porte plusieurs noms, commencez par définir des codes et unités communs. Avec [App Estoque AI](service:stock), vous pouvez examiner la manière de suivre les mouvements et les disponibilités. Une [application de gestion](service:management) peut convenir à une procédure comprenant plusieurs validations. Si vous avez vos propres règles ou outils à prendre en compte, apportez des exemples lorsque vous étudiez une [application sur mesure](service:custom).\n\n### Présentation de projets\n\nUne équipe qui propose l’aménagement d’un espace peut essayer des visuels indicatifs pour comparer des finitions ou une disposition. Le [VELKS AI Visualizer 3D](service:visualizer) permet d’explorer ce type d’usage. Définissez ce que le visuel peut illustrer et les éléments qui doivent être confirmés sur un plan ou une fiche technique. Utilisez des images pour lesquelles vous disposez des droits et privilégiez des exemples sans données de clients lorsque c’est possible.\n\n## Organisez un essai à la mesure du budget\n\nChoisissez un processus, un responsable et quelques exemples à examiner. Relevez le temps consacré à la tâche aujourd’hui, le nombre d’étapes manuelles et les erreurs qui coûtent le plus à réparer. Faites fonctionner l’essai en parallèle de la méthode habituelle ou gardez les résultats en brouillon. Dans le calcul, prévoyez le temps de vérification, les licences, le paramétrage, les intégrations et la formation.\n\nConsignez les erreurs qui pourraient affecter un client ou un document comptable. Testez des demandes incomplètes et décidez quand l’équipe doit reprendre la main. Le NIST recommande de documenter les contrôles et de suivre les erreurs lorsqu’on déploie l’IA générative. Limitez l’accès aux données nécessaires et prévoyez le retour à la procédure manuelle si le système est indisponible.\n\n## Choisissez une amélioration vérifiable\n\nFixez un résultat que l’équipe peut constater. Par exemple, chaque demande reçue a un motif, un responsable et une date de rappel. Comparez une semaine habituelle avec une période d’essai comparable. Demandez aussi aux personnes concernées si la vérification crée un travail supplémentaire ou si la nouvelle file les aide à répondre.\n\nLe premier projet peut être une règle de rappel, une aide à la rédaction ou la mise en place d’un outil adapté. Apportez une description du processus actuel, deux exceptions et un ordre de grandeur du budget. Ces éléments permettront de discuter d’une première étape que l’équipe peut tester sans engager toute son organisation.",
+      "category": "strategy",
+      "tags": [
+        "IA pour les petites entreprises",
+        "automatisation des processus",
+        "IA pour TPE et PME",
+        "gestion d’entreprise"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/small-business-ai-1600.webp",
+        "small": "/insights/covers/small-business-ai-640.webp",
+        "alt": "Entrepreneuse sur un ordinateur portable dans le bureau d’un atelier, près d’étagères de matériel."
+      },
+      "metaTitle": "IA pour les petites entreprises : automatisation et gestion | VELKS Insights",
+      "metaDescription": "Choisissez un processus, distinguez automatisation et IA, puis testez une solution que votre équipe pourra contrôler.",
+      "sources": [
+        {
+          "title": "National AI Centre — guide d’adoption de l’IA",
+          "url": "https://api.oecd.ai/storage/policy-initiatives/Jun2026/117ojp24a81mqz8odv5-Guidance-for-AI-adoption-implementation-guidance_0_0.pdf",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "NIST — gestion des risques de l’IA générative",
+          "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "management",
+        "stock",
+        "custom",
+        "receptionist",
+        "visualizer"
+      ],
+      "productIds": [],
+      "cta": "management",
+      "idempotencyKey": "seed:small-business-ai:fr"
+    },
+    {
+      "groupId": "small-business-ai",
+      "locale": "es",
+      "slug": "ia-pequenas-empresas-tareas-repetitivas",
+      "title": "IA para pequeñas empresas: cómo reducir tareas repetitivas y organizar el negocio",
+      "excerpt": "Elige un proceso, distingue automatización e IA y diseña una prueba que el equipo pueda revisar y mantener dentro del presupuesto.",
+      "body": "Una pequeña empresa puede empezar a usar inteligencia artificial en una tarea frecuente y fácil de revisar, como resumir solicitudes o clasificar mensajes. Una automatización con reglas resulta más adecuada cuando están claras las condiciones y el paso siguiente. Antes de comprar una herramienta, sigue una solicitud de principio a fin e identifica dónde se duplican datos, se acumula trabajo o falta una decisión.\n\n## Identifica las tareas que compensa revisar\n\nDurante una semana habitual, pide al equipo que anote las tareas repetidas, el tiempo aproximado y las consecuencias de equivocarse. Un buen punto de partida ocurre a menudo, recibe información reconocible y tiene un resultado que alguien puede comprobar. Convertir correos de presupuesto en una lista de peticiones pendientes de respuesta encaja en estos criterios. Aprobar una compra importante exige controles distintos y una decisión humana.\n\nRevisa primero el proceso. Si cada comercial utiliza nombres diferentes para el mismo servicio, acuerda una lista común. Si los presupuestos se quedan sin seguimiento, decide quién revisa la cola. Aclarar estas decisiones resulta útil aunque al final conserves las herramientas que ya tienes.\n\n## ¿Cuándo funcionan las reglas y cuándo ayuda la IA?\n\nUna regla ejecuta un paso definido. Si el stock baja de un umbral verificado, puede avisar al responsable. Si una solicitud lleva dos días laborables sin respuesta, puede crear un recordatorio. Las condiciones deben ser fáciles de explicar y comprobar.\n\nLa IA resulta útil cuando la información llega en lenguaje libre. Un correo puede mezclar una solicitud de presupuesto, un cambio de dirección y una pregunta sobre plazos. Un sistema puede sugerir categorías o preparar un borrador a partir de contenidos aprobados. Mantén disponible el mensaje original para que una persona compruebe el resultado. Puedes combinar ambas técnicas: una regla envía la solicitud a una cola y la IA redacta un resumen.\n\n## Aplícalo a situaciones de tu empresa\n\n### Contactos y atención\n\nUna empresa de mantenimiento puede reunir solicitudes por teléfono, formulario y correo. Define campos mínimos como tipo de servicio, zona y persona que devolverá la llamada. Un [recepcionista con IA](service:receptionist) se puede evaluar para los momentos en que el equipo está ocupado. Comprueba que el aviso contiene lo que necesita la persona que se encargará del seguimiento.\n\n### Inventario y procesos internos\n\nSi un artículo aparece con varios nombres, define códigos y unidades comunes antes de buscar predicciones. Con [App Estoque AI](service:stock) puedes plantear el seguimiento de los movimientos y la disponibilidad. Una [aplicación de gestión](service:management) puede encajar si el proceso incluye asignaciones y aprobaciones. Si la empresa tiene reglas específicas, lleva casos concretos para valorar una [aplicación a medida](service:custom).\n\n### Presentación de proyectos\n\nUn equipo que prepara propuestas de distribución o acabados puede probar visualizaciones orientativas. El [VELKS AI Visualizer 3D](service:visualizer) ofrece un punto de partida para explorar ese uso. Aclara qué comunica una imagen y qué debe confirmarse con un plano o una ficha técnica. Usa imágenes autorizadas y comprueba si puedes trabajar con ejemplos que no contengan datos de clientes.\n\n## Diseña una prueba que encaje en el presupuesto\n\nElige un flujo, una persona responsable y un conjunto manejable de ejemplos. Anota cuánto tarda hoy la tarea, cuántos pasos manuales requiere y qué errores cuestan más corregir. Ejecuta la prueba en paralelo o trabaja primero con borradores. Incluye el tiempo de revisión en la comparación, además de las licencias, la configuración, la formación y el mantenimiento.\n\nRegistra fallos que puedan afectar a un cliente o a la contabilidad. Prueba entradas incompletas, prepara una manera de detener el proceso y define cómo se vuelve a la gestión manual. La guía del NIST para el riesgo de la IA generativa propone documentar controles y revisar errores antes de ampliar el uso. Concede acceso solo a los datos necesarios y utiliza ejemplos de prueba siempre que resulte posible.\n\n## Decide con un resultado que puedas comprobar\n\nPor ejemplo, cada solicitud puede quedar registrada con un motivo, un responsable y una fecha de devolución de llamada. Compara una semana habitual con otra de prueba en condiciones similares. Pregunta a quienes revisan los resultados si los avisos les ayudan o les obligan a comprobar el trabajo dos veces.\n\nPuede que el primer paso sea mejorar una regla, utilizar IA para preparar borradores o estudiar una propuesta personalizada. Lleva el proceso actual, dos excepciones y el presupuesto orientativo a la conversación. Con esos datos puedes plantear una prueba que aporte información para avanzar sin condicionar toda la operación.",
+      "category": "strategy",
+      "tags": [
+        "IA para pequeñas empresas",
+        "automatización de procesos",
+        "IA para pymes",
+        "digitalización empresarial"
+      ],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/small-business-ai-1600.webp",
+        "small": "/insights/covers/small-business-ai-640.webp",
+        "alt": "Empresaria trabajando con un portátil en la oficina de un taller, junto a estanterías de materiales."
+      },
+      "metaTitle": "IA para pequeñas empresas: automatización y gestión | VELKS Insights",
+      "metaDescription": "Elige un proceso, distingue automatización e IA y diseña una prueba que el equipo pueda revisar y mantener dentro del presupuesto.",
+      "sources": [
+        {
+          "title": "National AI Centre — guía de adopción de IA",
+          "url": "https://api.oecd.ai/storage/policy-initiatives/Jun2026/117ojp24a81mqz8odv5-Guidance-for-AI-adoption-implementation-guidance_0_0.pdf",
+          "accessedAt": "2026-11-28"
+        },
+        {
+          "title": "NIST — gestión de riesgos de la IA generativa",
+          "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "accessedAt": "2026-11-28"
+        }
+      ],
+      "serviceIds": [
+        "management",
+        "stock",
+        "custom",
+        "receptionist",
+        "visualizer"
+      ],
+      "productIds": [],
+      "cta": "management",
+      "idempotencyKey": "seed:small-business-ai:es"
+    }
+  ]
+}
