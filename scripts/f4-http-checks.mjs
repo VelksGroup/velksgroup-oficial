@@ -5,7 +5,8 @@ import { resolve, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { seedArticles } from '../server/editorial/seed.ts';
 import { articlePath, localizedPath, routesFor } from '../src/rebranding/routes.ts';
-import { locales } from '../src/rebranding/international.ts';
+import { escape } from '../server/editorial/render.ts';
+import { defaultLocale, locales, productionOrigin } from '../src/rebranding/international.ts';
 
 const original = process.cwd();
 const target = process.env.VELKS_RELEASE_ARTIFACT;
@@ -75,12 +76,12 @@ try{
     await guarded.body?.cancel();
     results.other.push({check:'Vercel Authentication',status:guarded.status});
   }else if(config){
-    assert.equal(config.rewrites.length,104);
+    assert.equal(config.rewrites.length,routesFor(true).length + seedArticles.length);
     assert(config.headers.every(g=>g.headers.every(h=>h.key!=='X-Robots-Tag')));
   }
   const entries=[
     ...routesFor(release).map(r=>({path:r.path,locale:r.locale,id:r.id})),
-    ...seedArticles.map(a=>({path:articlePath(a.locale,a.slug,release),locale:a.locale,id:a.groupId})),
+    ...seedArticles.map(a=>({path:articlePath(a.locale,a.slug,release),locale:a.locale,id:a.groupId,article:a})),
   ];
   for(const row of entries){
     const response=await get(row.path);
@@ -96,19 +97,38 @@ try{
       assert(html.includes('rel="canonical" href="https://velksgroup.com'+row.path+'"'),row.path);
       if(live) assert.doesNotMatch(robotsHeader,/noindex/i,row.path);
     }
+    if(row.article){
+      const article=row.article;
+      assert(html.includes('<h1>'+escape(article.title)+'</h1>'),row.path);
+      assert(html.includes('<meta name="description" content="'+escape(article.metaDescription)+'">'),row.path);
+      assert(html.includes('property="og:image" content="'+(preview ?? productionOrigin)+article.cover.src+'"'),row.path);
+      assert(html.includes('alt="'+escape(article.cover.alt)+'"'),row.path);
+      const match=html.match(/<script id="insights-structured-data" type="application\/ld\+json">([^<]+)<\/script>/);
+      assert(match,row.path);
+      const posting=JSON.parse(match[1])['@graph'].find(node=>node['@type']==='BlogPosting');
+      assert.deepEqual([posting.headline,posting.inLanguage,posting.datePublished,posting.dateModified],
+        [article.title,article.locale,article.publishedAt,article.updatedAt],row.path);
+      if(release){
+        const variants=seedArticles.filter(item=>item.groupId===article.groupId);
+        const expected=variants.map(item=>[item.locale,productionOrigin+articlePath(item.locale,item.slug,true)]);
+        expected.push(['x-default',expected.find(([locale])=>locale===defaultLocale)[1]]);
+        assert.deepEqual([...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)]
+          .map(([,lang,href])=>[lang,href]),expected,row.path);
+      }
+    }
     if(row.id==='faq') assert.equal(html.match(/<details id="faq-/g)?.length,45);
     if(row.id==='about') assert(html.includes('/brand/founders/velks-founders-social.jpg') && html.includes('"@type":"AboutPage"'),row.path);
     if(row.id==='faq'||row.id==='home'||row.id==='blog'){
       assert(html.includes('property="og:image:width" content="1200"'),row.path);
       assert(html.includes('property="og:image" content="'+(preview ?? 'https://velksgroup.com')+'/brand/velks-group-share.jpg"'),row.path);
     }
-    results.pages.push({...row,status:200});
+    results.pages.push({path:row.path,locale:row.locale,id:row.id,status:200});
   }
   for(const locale of locales){
     const base=localizedPath('blog',locale,release);
     const article=seedArticles.find(x=>x.groupId==='shopfront-signage'&&x.locale===locale);
     for(const [path,expected,count] of [
-      [base+'?page=2',200,2],
+      [base+'?page=2',200,5],
       [base+'?category=brand&q='+encodeURIComponent(article.tags[0]),200,null],
       [base+'?q=velks-no-results-anywhere',200,0],
       [base+'?page=37',404,0],
@@ -149,7 +169,7 @@ try{
     const r=await get(path,{Cookie:'velks-lab-locale=fr'});
     assert.equal(r.status,status,path);
     if(location) assert.equal(r.headers.get('location'),location,path);
-    if(path==='/sitemap.xml'&&release) assert.equal((await r.text()).match(/<loc>/g)?.length,104);
+    if(path==='/sitemap.xml'&&release) assert.equal((await r.text()).match(/<loc>/g)?.length,entries.length);
     else await r.body?.cancel();
     results.other.push({path,status});
   }

@@ -74,7 +74,7 @@ export async function runEditorialAudit({send,call,evaluate,until,go,click,scree
             await click('.insights-action a');
             await until('document.querySelector("#project-configurator")?.open','contextual Conversion Center');
             if (['profile','management'].includes(article.cta)) await evaluate('document.querySelector("#project-configurator [aria-controls=project-digital]").click()');
-            if (article.cta==='signage') await evaluate('document.querySelector("#project-configurator [aria-controls=project-physical]").click()');
+            if (['signage','stationery'].includes(article.cta)) await evaluate('document.querySelector("#project-configurator [aria-controls=project-physical]").click()');
             assert.equal(await call(id=>document.querySelector('#project-configurator input[value="'+id+'"]')?.checked,article.cta),true);
           }
         }

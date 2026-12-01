@@ -1,0 +1,460 @@
+{
+  "articles": [
+    {
+      "groupId": "local-service-area",
+      "locale": "pt-PT",
+      "slug": "perfil-google-area-servico-orcamentos-locais",
+      "title": "Atende ao domicílio? Configure a área de serviço no Google e prepare o website para receber pedidos",
+      "excerpt": "Mostre onde se desloca sem publicar a morada da base. Ligue o Perfil de Empresa no Google a uma página que esclareça a cobertura e facilite o pedido de orçamento.",
+      "body": "Se a sua empresa visita os clientes e não os recebe na base, indique a área de serviço no Perfil de Empresa no Google e retire a morada pública do perfil. Use o website para explicar o que faz em cada zona e o que precisa de saber para preparar um orçamento. As duas ferramentas resolvem dúvidas diferentes durante a mesma pesquisa: se a empresa se desloca até lá e se consegue resolver o problema.\n\n## Configure o perfil de acordo com o atendimento\n\n### Quando mostrar a morada\n\nUma empresa de limpezas que parte de um armazém fechado ao público pode indicar as zonas que serve sem apresentar o armazém como local de atendimento. Uma oficina com receção aberta a clientes e serviço de recolha pode enquadrar-se como empresa híbrida. Nesse caso, o horário de atendimento no local e a área de recolha são informações distintas. Antes de editar, confirme as condições aplicáveis na documentação do Google e faça a alteração no perfil existente.\n\n### Como escolher as zonas\n\nO Google permite selecionar cidades, códigos postais ou outras áreas sugeridas. Monte a lista com base nos percursos que a equipa consegue cumprir numa semana normal. Se a cobertura variar com o tipo de trabalho, registe essas diferenças na página do serviço. Um eletricista pode fazer instalações planeadas numa área mais ampla do que aquela em que aceita deslocações urgentes. Indicar uma zona descreve a cobertura que a empresa oferece. A posição nos resultados pode variar consoante a pesquisa e a localização de quem procura.\n\n## Faça a passagem do Maps para o orçamento\n\nLigue o perfil à página do seu [website profissional](service:web) que melhor esclarece a oferta. Se existir uma única página para serviços ao domicílio, coloque a descrição do serviço, os concelhos habituais e o botão de pedido perto do início. Se houver serviços com perguntas muito diferentes, use páginas próprias com informação concreta. Uma página de reparações pode explicar que tipos de equipamento são aceites e uma página de instalações pode explicar quando é necessária uma visita técnica.\n\n### Exemplo de um pedido para reparação de estores\n\nImagine que uma equipa cobre dois concelhos vizinhos para reparações, mas só instala motores num deles. No perfil indica a cobertura geral. Na página de reparações apresenta as duas zonas e, na de motorização, identifica onde consegue instalar. O formulário pede código postal, tipo de estore, descrição breve e um contacto. A equipa pode pedir uma fotografia depois, se for necessária para avaliar o trabalho. O ecrã de sucesso confirma a receção do pedido e explica o próximo passo. A deslocação fica confirmada quando a equipa combina uma hora.\n\n### Faça o teste no telemóvel\n\nAbra o perfil como visitante, toque no website e tente pedir um orçamento usando dados fictícios. Verifique se a página abre bem, se o telefonema chega ao destino certo, se o formulário aceita um pedido com poucos campos e se alguém recebe a mensagem. Faça um segundo teste com um código postal fora da cobertura. Disponibilize uma resposta clara para esse caso, como um contacto para confirmar exceções. Repita o teste quando mudar de número, de horário ou de página de destino.\n\n## O que rever antes de alargar a cobertura\n\nDurante algumas semanas, registe os pedidos dentro e fora da zona anunciada, a origem declarada quando o cliente a conhece e o motivo dos pedidos que a equipa recusou. Este registo ajuda a distinguir uma página pouco clara de uma limitação de deslocação. Se uma nova zona for viável, atualize as páginas relevantes e o perfil no mesmo dia. Para alinhar a configuração do [Perfil de Empresa no Google](service:profile) com o website, prepare a lista de serviços, as zonas efetivas e dois exemplos de pedidos que gostaria de receber.",
+      "category": "marketing",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/local-service-area-1600.webp",
+        "small": "/insights/covers/local-service-area-640.webp",
+        "alt": "Telemóvel com um mapa junto de ferramentas numa oficina, com uma carrinha de serviço ao fundo."
+      },
+      "metaTitle": "Atende ao domicílio? Configure a área de serviço no Google e prepare o website para receber pedidos | VELKS Insights",
+      "metaDescription": "Mostre onde se desloca sem publicar a morada da base. Ligue o Perfil de Empresa no Google a uma página que esclareça a cobertura e facilite o pedido de orçamento.",
+      "sources": [
+        {
+          "title": "Google Business Profile · Service areas",
+          "url": "https://support.google.com/business/answer/9157481",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "Google Business Profile · Edit your profile",
+          "url": "https://support.google.com/business/answer/3039617",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "profile",
+        "web"
+      ],
+      "productIds": [],
+      "cta": "profile",
+      "idempotencyKey": "seed:local-service-area:pt-PT"
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "en",
+      "slug": "google-business-profile-service-area-local-quotes",
+      "title": "Visit customers at their premises? Set up your Google service area and turn enquiries into quotes",
+      "excerpt": "Show where you work without displaying the address of a base that is closed to customers. Connect your Google Business Profile to a useful local service page.",
+      "body": "If your business visits customers and does not receive them at its base, set a service area in your Google Business Profile and remove the public address from that profile. Use your website to explain which jobs you take in each area and what you need before you can quote. Together, they help a customer answer two questions in one search: will this team come to me, and can it handle my job?\n\n## Set up the profile around the way you serve customers\n\n### When to display your address\n\nA cleaning company that works from a depot closed to the public can show its coverage without presenting the depot as a place for customers to visit. A repair shop with a staffed public counter and a collection service may qualify as a hybrid business. Its counter opening hours and collection area tell customers two different things. Before changing the listing, check Google's requirements for your setup and update your existing profile.\n\n### Choose areas your team can cover\n\nGoogle lets businesses select cities, postcodes or other suggested areas. Base the list on journeys your team can complete in a normal working week. If coverage changes by service, explain those differences on the relevant page. An electrician might accept planned installations across a wider area than the one available for urgent callouts. Entering an area tells customers where you operate. Where the profile appears in search results can vary with the search and the searcher's location.\n\n## Make the handoff from Maps to your quote form\n\nLink the profile to the page on your [business website](service:web) that best explains what you do. On a single home-visit service page, put the description, main areas and enquiry button near the top. Give substantially different services their own pages if customers need different information. A repair page can explain which equipment you accept, while an installation page can describe when a site visit is required.\n\n### Example: an enquiry about window shutter repair\n\nImagine a team that repairs shutters in two neighbouring districts but fits motors in only one. Its profile states the overall coverage. The repair page lists both districts, and the motor installation page explains the smaller area. The quote form asks for a postcode, the type of shutter, a short description and a way to reply. Staff can request a photograph later if it will help assess the job. The acknowledgement explains what happens next. The visit is confirmed after the team agrees a time with the customer.\n\n### Run the whole journey on a phone\n\nOpen the profile as a visitor, tap through to the website and submit a test request with dummy details. Check that the page works, the call button rings the right number and the message reaches a person who can respond. Try an out-of-area postcode in a second test. Offer clear guidance for that situation, such as a contact route to check whether an exception is possible. Repeat the test when the phone number, hours or landing page changes.\n\n## Review enquiries before expanding coverage\n\nFor a few weeks, note enquiries from inside and outside the advertised area, how customers say they found you when they know, and why your team declined individual jobs. This helps distinguish unclear information from a genuine travel constraint. If a new area is workable, update the relevant pages and the profile together. To align your [Google Business Profile](service:profile) and website, bring a list of services, the areas you cover and two examples of enquiries you would like to receive.",
+      "category": "marketing",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/local-service-area-1600.webp",
+        "small": "/insights/covers/local-service-area-640.webp",
+        "alt": "A phone displaying a map beside tools in a workshop, with a service van in the background."
+      },
+      "metaTitle": "Visit customers at their premises? Set up your Google service area and turn enquiries into quotes | VELKS Insights",
+      "metaDescription": "Show where you work without displaying the address of a base that is closed to customers. Connect your Google Business Profile to a useful local service page.",
+      "sources": [
+        {
+          "title": "Google Business Profile · Service areas",
+          "url": "https://support.google.com/business/answer/9157481",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "Google Business Profile · Edit your profile",
+          "url": "https://support.google.com/business/answer/3039617",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "profile",
+        "web"
+      ],
+      "productIds": [],
+      "cta": "profile",
+      "idempotencyKey": "seed:local-service-area:en"
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "fr",
+      "slug": "fiche-google-zone-intervention-demandes-devis",
+      "title": "Vous intervenez à domicile ? Configurez votre zone sur Google et facilitez les demandes de devis",
+      "excerpt": "Indiquez où vous intervenez sans afficher l’adresse d’un local fermé au public. Reliez votre fiche Google à une page qui aide vos clients à demander un devis.",
+      "body": "Votre entreprise se déplace chez ses clients et ne les reçoit pas dans ses locaux ? Renseignez une zone desservie dans votre fiche d’établissement Google et retirez l’adresse publique de la fiche. Sur votre site, précisez ce que vous faites dans chaque secteur et ce dont vous avez besoin pour établir un devis. Le client peut ainsi savoir si vous vous déplacez jusqu’à lui et si vous prenez en charge son type de demande.\n\n## Configurez la fiche selon votre mode de fonctionnement\n\n### Dans quels cas afficher l’adresse\n\nUne entreprise de nettoyage qui travaille depuis un dépôt fermé au public peut indiquer son secteur sans présenter le dépôt comme un point d’accueil. Un atelier qui reçoit des clients et propose aussi un service de collecte peut relever de la catégorie des établissements mixtes. Les horaires d’accueil et la zone de collecte apportent deux renseignements différents. Avant la modification, consultez les critères de Google pour votre situation et intervenez sur la fiche existante.\n\n### Choisissez les zones que l’équipe peut desservir\n\nGoogle permet de sélectionner des villes, des codes postaux ou d’autres zones suggérées. Partez des déplacements que vous pouvez assurer pendant une semaine normale. Si le périmètre varie selon la prestation, précisez-le sur la page du service. Un électricien peut programmer des installations dans un secteur plus large que celui couvert par ses dépannages urgents. La zone renseignée décrit votre périmètre de travail. La place de la fiche dans les résultats peut varier selon la recherche et la localisation de l’internaute.\n\n## Facilitez le passage de Maps au devis\n\nIndiquez dans la fiche la page de votre [site professionnel](service:web) qui explique le mieux votre offre. Sur une page unique de services à domicile, présentez assez haut la prestation, les communes principales et le bouton de demande. Si les questions diffèrent selon les prestations, consacrez-leur des pages utiles. Une page de dépannage peut expliquer les appareils acceptés. Une page d’installation peut préciser dans quels cas une visite technique est nécessaire.\n\n### Exemple d’une demande de réparation de volets\n\nImaginez une équipe qui répare des volets dans deux secteurs voisins mais ne pose des moteurs que dans l’un des deux. La fiche décrit le périmètre global. La page de réparation mentionne les deux secteurs et la page de motorisation indique le périmètre plus restreint. Le formulaire demande le code postal, le type de volet, une description et un moyen de réponse. Si une photo peut aider au diagnostic, l’équipe la demandera ensuite. Le message de réception explique la suite. Le déplacement devient ferme quand l’équipe convient d’un créneau avec le client.\n\n### Testez le parcours sur mobile\n\nOuvrez la fiche comme un visiteur, suivez le lien vers le site et envoyez une demande avec des données fictives. Vérifiez que la page fonctionne, que le bouton appelle le bon numéro et que le message arrive à une personne en mesure de répondre. Faites un second essai avec un code postal hors zone. Indiquez une marche à suivre claire, par exemple un contact pour vérifier si une exception est possible. Refaites le test quand le numéro, les horaires ou la page de destination changent.\n\n## Examinez les demandes avant d’étendre le secteur\n\nPendant quelques semaines, relevez les demandes dans et hors zone, leur origine déclarée quand le client la connaît et le motif des refus. Vous pourrez distinguer une information ambiguë d’une contrainte de déplacement. Si un nouveau secteur est viable, actualisez la fiche et les pages concernées ensemble. Pour rapprocher votre [fiche d’établissement Google](service:profile) et votre site, préparez la liste de vos prestations, les secteurs effectivement desservis et deux exemples de demandes que vous souhaitez recevoir.",
+      "category": "marketing",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/local-service-area-1600.webp",
+        "small": "/insights/covers/local-service-area-640.webp",
+        "alt": "Un téléphone affiche une carte près d’outils dans un atelier, avec un utilitaire en arrière-plan."
+      },
+      "metaTitle": "Vous intervenez à domicile ? Configurez votre zone sur Google et facilitez les demandes de devis | VELKS Insights",
+      "metaDescription": "Indiquez où vous intervenez sans afficher l’adresse d’un local fermé au public. Reliez votre fiche Google à une page qui aide vos clients à demander un devis.",
+      "sources": [
+        {
+          "title": "Google Business Profile · Service areas",
+          "url": "https://support.google.com/business/answer/9157481",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "Google Business Profile · Edit your profile",
+          "url": "https://support.google.com/business/answer/3039617",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "profile",
+        "web"
+      ],
+      "productIds": [],
+      "cta": "profile",
+      "idempotencyKey": "seed:local-service-area:fr"
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "es",
+      "slug": "perfil-empresa-google-zona-servicio-presupuestos",
+      "title": "¿Trabajas a domicilio? Configura tu zona de servicio en Google y facilita las solicitudes de presupuesto",
+      "excerpt": "Indica dónde trabajas sin mostrar la dirección de un local cerrado al público. Enlaza tu Perfil de Empresa en Google con una página que ayude a pedir presupuesto.",
+      "body": "Si tu empresa se desplaza a casa del cliente y no lo atiende en su base, configura una zona de servicio en el Perfil de Empresa en Google y retira la dirección pública de la ficha. Utiliza tu web para explicar qué trabajos haces en cada zona y qué datos necesitas para preparar un presupuesto. Así, en una misma búsqueda el cliente puede saber si te desplazas hasta allí y si puedes resolver su problema.\n\n## Configura el perfil según cómo atiendes al público\n\n### Cuándo mostrar la dirección\n\nUna empresa de limpieza que trabaja desde un almacén cerrado al público puede indicar su cobertura sin presentar el almacén como punto de atención. Un taller con recepción abierta y servicio de recogida puede encajar como empresa híbrida. Los horarios de recepción y la zona de recogida son datos distintos. Antes de cambiar la ficha, consulta las condiciones para tu caso y realiza la modificación en el perfil existente.\n\n### Elige zonas que el equipo pueda atender\n\nGoogle permite seleccionar ciudades, códigos postales u otras zonas sugeridas. Crea la lista con los recorridos que puedes hacer en una semana normal. Si la cobertura depende del trabajo, acláralo en la página del servicio. Un electricista puede programar instalaciones en un área mayor que la que cubre para averías urgentes. La zona indicada describe dónde puedes prestar el servicio. La posición de la ficha en los resultados puede variar con la búsqueda y la ubicación del usuario.\n\n## Facilita el paso de Maps al formulario\n\nEnlaza desde el perfil a la página de tu [web profesional](service:web) que mejor explica la oferta. Si tienes una sola página de servicios a domicilio, coloca cerca del inicio la descripción, los municipios habituales y el botón para pedir presupuesto. Puedes dedicar páginas propias a trabajos que generan dudas diferentes. En una página de reparaciones, explica qué equipos aceptas. En una de instalaciones, indica cuándo hace falta una visita técnica.\n\n### Ejemplo de una consulta para reparar una persiana\n\nImagina un equipo que repara persianas en dos municipios vecinos y solo instala motores en uno. El perfil recoge la cobertura general. La página de reparaciones indica los dos municipios y la de motorización muestra la zona más reducida. El formulario pide código postal, tipo de persiana, una descripción breve y un medio de contacto. Si una foto resulta útil, el equipo puede pedirla después. La pantalla de recepción explica cuál es el siguiente paso. La visita queda confirmada cuando el equipo acuerda una hora con el cliente.\n\n### Prueba el recorrido desde el móvil\n\nAbre el perfil como visitante, sigue el enlace a la web y envía una consulta con datos ficticios. Comprueba que la página funciona, que el botón llama al teléfono adecuado y que el mensaje llega a quien puede responder. Haz otra prueba con un código postal fuera de cobertura. Indica qué hacer en ese caso, por ejemplo, dónde consultar si se puede atender una excepción. Repite la prueba cuando cambie el número, el horario o la página de destino.\n\n## Revisa las solicitudes antes de ampliar la zona\n\nDurante unas semanas, anota las solicitudes de dentro y fuera de cobertura, el origen que indica el cliente si lo conoce y el motivo de los trabajos rechazados. El registro ayuda a distinguir una explicación confusa de una limitación de desplazamiento. Si puedes atender otra zona, actualiza el perfil y las páginas correspondientes al mismo tiempo. Para coordinar el [Perfil de Empresa en Google](service:profile) con tu web, prepara la lista de servicios, las zonas efectivas y dos ejemplos de solicitudes que quieras recibir.",
+      "category": "marketing",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/local-service-area-1600.webp",
+        "small": "/insights/covers/local-service-area-640.webp",
+        "alt": "Un móvil muestra un mapa junto a unas herramientas, con una furgoneta de servicio al fondo del taller."
+      },
+      "metaTitle": "¿Trabajas a domicilio? Configura tu zona de servicio en Google y facilita las solicitudes de presupuesto | VELKS Insights",
+      "metaDescription": "Indica dónde trabajas sin mostrar la dirección de un local cerrado al público. Enlaza tu Perfil de Empresa en Google con una página que ayude a pedir presupuesto.",
+      "sources": [
+        {
+          "title": "Google Business Profile · Service areas",
+          "url": "https://support.google.com/business/answer/9157481",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "Google Business Profile · Edit your profile",
+          "url": "https://support.google.com/business/answer/3039617",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "profile",
+        "web"
+      ],
+      "productIds": [],
+      "cta": "profile",
+      "idempotencyKey": "seed:local-service-area:es"
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "pt-PT",
+      "slug": "cartoes-visita-nfc-ou-tradicionais",
+      "title": "Cartões de visita em papel ou NFC: qual faz sentido para a sua equipa?",
+      "excerpt": "Compare cartões impressos e NFC pelo contexto, pelo destino e pela manutenção. Saiba distinguir um cartão de contacto de uma placa de avaliações e o que pedir no orçamento.",
+      "body": "Um cartão em papel funciona bem quando o quer deixar com a outra pessoa. Um cartão NFC reutilizável é útil quando se apresenta muitas vezes e quer encaminhar o interlocutor para um contacto, portefólio ou página de marcação. Para uma equipa que vai a feiras e também faz reuniões individuais, pode fazer sentido combinar os dois formatos com a mesma identidade visual e um destino digital comum.\n\n## Escolha pelo momento em que vai entregar o contacto\n\n### Papel para deixar no local\n\nNuma feira, num balcão ou numa visita comercial, o cartão impresso pode acompanhar um catálogo, uma proposta ou uma amostra. Nome, função e um contacto profissional devem perceber-se à primeira leitura. Se colocar um código QR, imprima também um endereço curto ou um telefone. Assim a pessoa pode guardar o cartão e escolher quando retomar a conversa. Use uma morada ou contacto de equipa se os cartões forem distribuídos em nome da empresa e os responsáveis mudarem com frequência.\n\n### NFC para apresentar e reutilizar\n\nO chip pode guardar um endereço web que um telemóvel compatível lê por aproximação. A abertura pode depender do aparelho, das definições e de uma confirmação no ecrã. Programe o cartão para um endereço estável sob controlo da empresa. Nessa página, apresente um contacto principal e, se for útil, uma opção para guardar a ficha de contacto. Pode atualizar a página sem alterar o endereço gravado. Confirme quem administra o domínio e o que acontece ao destino se terminar um serviço de terceiros.\n\n## Cartão de contacto e placa NFC de avaliações servem momentos diferentes\n\nO cartão de contacto acompanha uma apresentação. A placa de avaliações fica, por exemplo, no balcão de uma loja e abre o destino de avaliação do negócio. Se ambos partilharem a mesma identidade, use uma indicação explícita da ação em cada peça. Um cartão que pede uma avaliação durante uma primeira reunião pode confundir o interlocutor. Uma placa com o contacto particular de um vendedor também deixa o cliente sem o caminho que esperava. A tecnologia pode ser semelhante. O endereço programado e a ação pretendida determinam a utilidade.\n\n## Teste uma amostra antes de encomendar\n\nImagine um atelier que entrega pastas a visitantes e mostra trabalhos em reuniões. Pode incluir um cartão impresso na pasta e usar um cartão NFC para abrir o portefólio enquanto conversa. O teste termina quando a pessoa consegue guardar o contacto ou abrir a página no próprio telemóvel com instruções mínimas. Peça a outra pessoa da equipa para experimentar sem explicações prévias.\n\n- Leia a prova impressa à distância normal, em luz de balcão. Confira acentos, telefone, domínio e contraste.\n- Experimente a aproximação em mais de um tipo de telemóvel e verifique onde é mais fácil encostar o cartão. Teste o QR, se o incluir, na prova com o acabamento previsto.\n- Abra o destino com dados móveis e sem sessão iniciada. Veja se é possível contactar a empresa sem instalar uma aplicação.\n- Se o telefone não ler NFC ou estiver sem ligação, use os dados impressos como alternativa. Confirme que a equipa sabe explicar essa opção.\n\n## Prepare um pedido de orçamento comparável\n\nO [catálogo de produtos personalizados](home:produtos) apresenta cartões de visita impressos, cartões NFC que podem abrir um contacto ou outro endereço e placas NFC para avaliações. A disponibilidade, as quantidades e os acabamentos são confirmados no orçamento. Envie o uso previsto, a quantidade, a data de utilização, a arte de frente e verso e o destino digital. Indique se precisa de versões por pessoa ou de uma versão de equipa. Se o cartão fizer parte de pastas ou de [papelaria com identidade visual](service:brand), envie as peças existentes para alinhar cor, tipografia e legibilidade. Compare propostas com o mesmo briefing e aprove uma amostra antes de avançar para a tiragem.",
+      "category": "brand",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/business-cards-nfc-paper-1600.webp",
+        "small": "/insights/covers/business-cards-nfc-paper-640.webp",
+        "alt": "Uma mão aproxima um telemóvel de um cartão escuro, ao lado de um cartão de papel texturado."
+      },
+      "metaTitle": "Cartões de visita em papel ou NFC: qual faz sentido para a sua equipa? | VELKS Insights",
+      "metaDescription": "Compare cartões impressos e NFC pelo contexto, pelo destino e pela manutenção. Saiba distinguir um cartão de contacto de uma placa de avaliações e o que pedir no orçamento.",
+      "sources": [
+        {
+          "title": "NFC Forum · NFC Technology",
+          "url": "https://nfc-forum.org/learn/NFC-technology/",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "NFC Forum · Cross-platform NFC Tag UX",
+          "url": "https://nfc-forum.org/uploads/specifications/NFCForum-AD-CPUX-1.1.pdf#page=23",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "businessCard",
+        "nfcCard",
+        "reviewPlate"
+      ],
+      "cta": "stationery",
+      "idempotencyKey": "seed:business-cards-nfc-paper:pt-PT"
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "en",
+      "slug": "paper-or-nfc-business-cards",
+      "title": "Paper or NFC business cards: which suits your team?",
+      "excerpt": "Compare printed and NFC cards by how people use them, where they lead and who maintains them. Learn what separates a contact card from a Google review sign.",
+      "body": "A printed card works well when you want to leave something with the other person. A reusable NFC card earns its place when you introduce yourself often and want someone to open your contact details, portfolio or booking page. A team that exhibits at trade shows and also holds one-to-one meetings may benefit from both formats, sharing the same visual identity and digital destination.\n\n## Choose for the moment you share your details\n\n### Paper for leaving behind\n\nA printed card can go with a brochure, a quote or a sample at an exhibition, a counter or a site visit. Make the name, role and one work contact easy to find. If you include a QR code, print a short address or phone number as well. People can keep the card and follow up on their own time. Use a shared contact if staff turnover means individual names or numbers are likely to date before the batch runs out.\n\n### NFC for repeat introductions\n\nThe chip can store a web address that a compatible phone reads when held close. Opening it can depend on the handset, settings and an on-screen confirmation. Use a stable address the business controls. Give that page a main contact action and add an option to save the contact if helpful. You can update the page while keeping the address encoded on the card. Check who controls the domain and what happens to the link if you stop using a third-party service.\n\n## A contact card and a Google review sign have different jobs\n\nA contact card accompanies an introduction. A review sign might sit on a shop counter and open the business's review destination after a visit. If you use the same visual style, give each item an explicit instruction. A card that asks for a review during a first meeting can confuse a prospective customer. A countertop sign that opens a salesperson's private contact can also leave a customer looking for the action they expected. The technology can be similar. The programmed destination and intended action determine what the object is for.\n\n## Test a sample before ordering a batch\n\nImagine a design studio handing out folders and presenting past projects in meetings. It could enclose a printed card in each folder and use an NFC card to open its portfolio during a conversation. The test is complete when a visitor can open the page or save the contact on their own phone with minimal instructions. Ask a colleague who has not seen the design to try it.\n\n- Read the print proof in ordinary counter lighting. Check names, phone number, domain and contrast.\n- Try tapping on more than one type of phone and check where the card is easiest to read. Try the QR code, if included, on a proof with the intended finish.\n- Open the destination on mobile data while signed out. See if someone can reach the business without installing an app.\n- If the phone cannot read NFC or is offline, use the printed details as a fallback. Make sure the team can explain that option.\n\n## Get quotes against the same brief\n\nThe [custom products catalogue](home:produtos) lists printed business cards, NFC cards that can open a contact or other web address, and NFC signs for Google reviews. Availability, quantities and finishes are confirmed in the quote. Include the use, quantity, date needed, front and back artwork and digital destination. Say whether you need staff versions or a shared design. If the card is part of a folder or [branded stationery](service:brand) set, share the existing items so colour, typography and legibility can be aligned. Compare quotes against the same brief and approve a sample before commissioning the run.",
+      "category": "brand",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/business-cards-nfc-paper-1600.webp",
+        "small": "/insights/covers/business-cards-nfc-paper-640.webp",
+        "alt": "A hand holds a phone above a dark card next to a textured paper business card."
+      },
+      "metaTitle": "Paper or NFC business cards: which suits your team? | VELKS Insights",
+      "metaDescription": "Compare printed and NFC cards by how people use them, where they lead and who maintains them. Learn what separates a contact card from a Google review sign.",
+      "sources": [
+        {
+          "title": "NFC Forum · NFC Technology",
+          "url": "https://nfc-forum.org/learn/NFC-technology/",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "NFC Forum · Cross-platform NFC Tag UX",
+          "url": "https://nfc-forum.org/uploads/specifications/NFCForum-AD-CPUX-1.1.pdf#page=23",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "businessCard",
+        "nfcCard",
+        "reviewPlate"
+      ],
+      "cta": "stationery",
+      "idempotencyKey": "seed:business-cards-nfc-paper:en"
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "fr",
+      "slug": "cartes-visite-papier-ou-nfc",
+      "title": "Cartes de visite papier ou NFC : lesquelles choisir pour votre équipe ?",
+      "excerpt": "Comparez les cartes imprimées et NFC selon les usages, le lien et sa maintenance. Distinguez une carte de contact d’une plaque pour les avis Google.",
+      "body": "Une carte papier est pratique quand on veut laisser ses coordonnées à quelqu’un. Une carte NFC réutilisable est intéressante si vous vous présentez souvent et souhaitez ouvrir un contact, un portfolio ou une page de réservation sur le téléphone de votre interlocuteur. Une équipe qui participe à des salons et rencontre aussi des clients en tête-à-tête peut adopter les deux formats avec les mêmes codes visuels et la même destination en ligne.\n\n## Choisissez selon le moment où vous partagez vos coordonnées\n\n### Le papier à remettre à votre interlocuteur\n\nDans un salon, à un comptoir ou lors d’une visite, la carte imprimée peut accompagner une brochure, un devis ou un échantillon. Faites ressortir le nom, la fonction et un moyen de contact professionnel. Si vous ajoutez un QR code, imprimez aussi une adresse courte ou un numéro. Le destinataire pourra garder la carte et reprendre contact quand il le souhaite. Privilégiez une adresse commune lorsque l’équipe évolue et que les cartes nominatives risquent de devenir rapidement obsolètes.\n\n### Le NFC pour les présentations répétées\n\nLa puce peut contenir une adresse web lue par un téléphone compatible lorsqu’on approche la carte. L’ouverture peut dépendre de l’appareil, de ses réglages et d’une confirmation à l’écran. Choisissez une adresse stable maîtrisée par l’entreprise. La page présente un moyen de contact principal et, si cela rend service, une option pour enregistrer la fiche de contact. Vous pouvez faire évoluer la page en conservant l’adresse programmée. Vérifiez qui contrôle le domaine et ce que devient le lien si vous résiliez une prestation externe.\n\n## La carte de contact et la plaque d’avis répondent à deux usages\n\nLa première accompagne une présentation. La seconde peut être posée sur un comptoir pour ouvrir la page où les clients laissent un avis après leur visite. Si les objets partagent la même charte, indiquez clairement l’action attendue sur chacun. Une demande d’avis au premier rendez-vous risque de dérouter un prospect. Une plaque pointant vers le contact privé d’un commercial peut également égarer le client qui voulait donner son avis. La technologie peut être semblable. C’est le lien programmé et l’action attendue qui font la différence à l’usage.\n\n## Essayez un exemplaire avant de commander\n\nUn atelier de design pourrait glisser une carte papier dans les chemises qu’il distribue, puis utiliser une carte NFC pour présenter son portfolio en rendez-vous. Le test est réussi si le visiteur ouvre la page ou enregistre le contact sur son téléphone avec peu d’explications. Demandez à un collègue qui découvre la carte de faire l’essai.\n\n- Lisez le bon à tirer sous un éclairage courant. Vérifiez les noms, le téléphone, le domaine et les contrastes.\n- Testez la lecture sur plusieurs types de téléphones et cherchez la position la plus simple. Essayez le QR code, s’il est prévu, avec la finition envisagée.\n- Ouvrez la page en données mobiles et sans être connecté à un compte. Vérifiez qu’on peut joindre l’entreprise sans installer d’application.\n- Quand le téléphone ne lit pas le NFC ou ne capte pas, les coordonnées imprimées servent de recours. Apprenez à l’équipe à montrer cette option.\n\n## Préparez une demande de devis comparable\n\nLe [catalogue de produits personnalisés](home:produtos) propose des cartes imprimées, des cartes NFC pouvant ouvrir un contact ou un autre lien et des plaques NFC pour les avis Google. Le devis précise la disponibilité, les quantités et les finitions. Indiquez l’usage, la quantité, la date souhaitée, les visuels recto verso et le lien à programmer. Précisez s’il vous faut une version par personne ou un modèle d’équipe. Pour une [papeterie aux couleurs de l’entreprise](service:brand), joignez les éléments existants afin d’harmoniser couleurs, typographie et lisibilité. Comparez les offres sur le même cahier des charges et validez un exemplaire avant le tirage.",
+      "category": "brand",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/business-cards-nfc-paper-1600.webp",
+        "small": "/insights/covers/business-cards-nfc-paper-640.webp",
+        "alt": "Une main approche un téléphone d’une carte sombre, à côté d’une carte en papier texturé."
+      },
+      "metaTitle": "Cartes de visite papier ou NFC : lesquelles choisir pour votre équipe ? | VELKS Insights",
+      "metaDescription": "Comparez les cartes imprimées et NFC selon les usages, le lien et sa maintenance. Distinguez une carte de contact d’une plaque pour les avis Google.",
+      "sources": [
+        {
+          "title": "NFC Forum · NFC Technology",
+          "url": "https://nfc-forum.org/learn/NFC-technology/",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "NFC Forum · Cross-platform NFC Tag UX",
+          "url": "https://nfc-forum.org/uploads/specifications/NFCForum-AD-CPUX-1.1.pdf#page=23",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "businessCard",
+        "nfcCard",
+        "reviewPlate"
+      ],
+      "cta": "stationery",
+      "idempotencyKey": "seed:business-cards-nfc-paper:fr"
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "es",
+      "slug": "tarjetas-visita-papel-o-nfc",
+      "title": "Tarjetas de visita de papel o NFC: ¿cuáles le convienen a tu equipo?",
+      "excerpt": "Compara tarjetas impresas y NFC según el uso, el destino y el mantenimiento. Aprende a distinguir una tarjeta de contacto de una placa para reseñas en Google.",
+      "body": "Una tarjeta impresa viene bien cuando quieres dejar tus datos en manos de otra persona. Una tarjeta NFC reutilizable resulta útil si te presentas a menudo y quieres abrir un contacto, un portfolio o una página de reservas. Un equipo que participa en ferias y también mantiene reuniones individuales puede combinar ambos formatos con la misma identidad visual y un destino digital común.\n\n## Elige según el momento en que compartes el contacto\n\n### Papel para entregar y dejar\n\nEn una feria, un mostrador o una visita, la tarjeta impresa puede acompañar un catálogo, un presupuesto o una muestra. Procura que el nombre, el cargo y un contacto profesional se lean a la primera. Si añades un código QR, imprime también una dirección corta o un teléfono. Así la persona puede guardar la tarjeta y retomar la conversación cuando le convenga. Usa un contacto general cuando preveas cambios de personal y quieras aprovechar la tirada durante más tiempo.\n\n### NFC para presentarte y volver a usar la tarjeta\n\nEl chip puede guardar una dirección web que un móvil compatible lee al acercarlo. La apertura puede depender del dispositivo, de los ajustes y de una confirmación en pantalla. Elige una dirección estable controlada por la empresa. En esa página, destaca un medio de contacto y añade una opción para guardar la ficha si es útil. Puedes actualizar la página manteniendo la dirección grabada. Comprueba quién controla el dominio y qué pasa con el enlace si dejas de contratar un servicio externo.\n\n## Una tarjeta de contacto y una placa de reseñas tienen usos distintos\n\nLa tarjeta de contacto acompaña una presentación. La placa de reseñas puede quedarse en el mostrador y abrir el destino donde los clientes opinan después de una visita. Si comparten una misma identidad visual, escribe una indicación clara en cada pieza. Pedir una reseña en una primera reunión puede confundir a un posible cliente. Una placa que abre el contacto particular de un comercial también puede desorientar a quien quería opinar. La tecnología puede ser parecida. El enlace programado y la acción prevista determinan para qué sirve cada pieza.\n\n## Prueba una muestra antes de hacer el pedido\n\nImagina un estudio que reparte carpetas y presenta proyectos en reuniones. Puede incluir una tarjeta de papel en cada carpeta y usar una NFC para mostrar su portfolio durante la conversación. La prueba termina cuando el visitante abre la página o guarda el contacto en su propio móvil con pocas indicaciones. Pide a un compañero que no conozca el diseño que lo intente.\n\n- Lee la prueba de impresión con luz normal. Revisa nombres, teléfono, dominio y contraste.\n- Prueba la lectura en varios tipos de móviles y encuentra la posición más cómoda. Si incluyes un QR, pruébalo con el acabado previsto.\n- Abre el destino con datos móviles y sin iniciar sesión. Comprueba si es posible contactar con la empresa sin instalar una aplicación.\n- Si el teléfono no lee NFC o no tiene conexión, recurre a los datos impresos. Asegúrate de que el equipo sabe explicar esa opción.\n\n## Pide presupuestos con la misma información\n\nEl [catálogo de productos personalizados](home:produtos) incluye tarjetas impresas, tarjetas NFC que pueden abrir un contacto u otro enlace y placas NFC destinadas a reseñas en Google. El presupuesto confirma disponibilidad, cantidades y acabados. Indica el uso, la cantidad, la fecha, los diseños de ambas caras y el enlace. Di si necesitas una versión por persona o una común para el equipo. Si la tarjeta acompaña una carpeta o [papelería de marca](service:brand), comparte las piezas existentes para coordinar colores, tipografía y legibilidad. Compara los presupuestos con los mismos requisitos y aprueba una muestra antes de encargar la tirada.",
+      "category": "brand",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/business-cards-nfc-paper-1600.webp",
+        "small": "/insights/covers/business-cards-nfc-paper-640.webp",
+        "alt": "Una mano acerca un móvil a una tarjeta oscura junto a una tarjeta de papel texturizado."
+      },
+      "metaTitle": "Tarjetas de visita de papel o NFC: ¿cuáles le convienen a tu equipo? | VELKS Insights",
+      "metaDescription": "Compara tarjetas impresas y NFC según el uso, el destino y el mantenimiento. Aprende a distinguir una tarjeta de contacto de una placa para reseñas en Google.",
+      "sources": [
+        {
+          "title": "NFC Forum · NFC Technology",
+          "url": "https://nfc-forum.org/learn/NFC-technology/",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "NFC Forum · Cross-platform NFC Tag UX",
+          "url": "https://nfc-forum.org/uploads/specifications/NFCForum-AD-CPUX-1.1.pdf#page=23",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "brand"
+      ],
+      "productIds": [
+        "businessCard",
+        "nfcCard",
+        "reviewPlate"
+      ],
+      "cta": "stationery",
+      "idempotencyKey": "seed:business-cards-nfc-paper:es"
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "pt-PT",
+      "slug": "automatizar-marcacoes-remarcacoes-pequena-empresa",
+      "title": "Como automatizar marcações e remarcações sem perder a proximidade com o cliente",
+      "excerpt": "Organize uma agenda partilhada, confirme automaticamente as marcações simples e encaminhe pedidos especiais para alguém que os possa resolver.",
+      "body": "Comece por automatizar a confirmação e o lembrete das marcações que a equipa já consegue gerir com regras claras. Dê ao cliente uma forma de remarcar e um contacto humano para pedidos especiais. Para uma pequena empresa, a parte mais importante é saber em que momento a agenda está reservada e quem responde quando o pedido sai do previsto.\n\n## Defina uma agenda de referência\n\nDesenhe o percurso desde o primeiro contacto até ao serviço prestado. Pode começar com cinco estados: pedido recebido, a aguardar confirmação, confirmado, remarcado e cancelado. Faça com que a equipa de telefone, balcão e website consulte a mesma agenda antes de confirmar. Se a empresa usa uma folha, uma agenda digital e mensagens no telemóvel, escolha onde ficam as datas definitivas. O [software de gestão](service:management) pode organizar tarefas e responsáveis se for configurado de acordo com este processo.\n\n### Distinga uma preferência de uma reserva\n\nUm pedido para terça à tarde indica a preferência do cliente. A reserva exige uma hora, uma duração e um recurso disponível. Pode ser a pessoa que faz o serviço, uma sala ou, numa oficina, um posto de trabalho. Envie mensagens diferentes para cada caso. Ao acusar a receção, diga quem verifica disponibilidade e por que via responde. Ao confirmar, indique a hora acordada, a localização, o que trazer e como pedir uma alteração.\n\n## Automatize as regras que a equipa consegue explicar\n\nUma empresa de bicicletas pode permitir a remarcação automática de uma revisão simples dentro dos horários que reservou para esse trabalho. Uma reparação sem diagnóstico fica para confirmação da oficina. Num sistema que suporta alterações pelo cliente, informe a equipa quando muda uma marcação e faça o lembrete passar para a nova hora. A documentação do Microsoft Bookings exemplifica como políticas de prazo e gestão de reservas pelo cliente podem ser configuradas. Verifique o comportamento na ferramenta e no plano que usa.\n\n### Defina quando uma pessoa assume o pedido\n\nA [Rececionista IA](service:receptionist) pode ser considerada para recolher o contacto e o motivo de uma chamada, de acordo com o âmbito acordado para o projeto. Antes de ligar esse passo à agenda, escreva as regras de encaminhamento. Uma remarcação repetida, um pedido com necessidades especiais ou uma reclamação deve chegar a alguém com autonomia para decidir. Envie-lhe um resumo útil e o canal de resposta preferido. Diga ao cliente quando a equipa está disponível para retomar o contacto.\n\n## Ensaie as exceções antes do primeiro dia\n\n- Faça dois pedidos quase ao mesmo tempo para a última vaga. Verifique que só um recebe confirmação e que o outro fica à espera de resposta ou vê outra opção.\n- Remarque uma visita depois de existir um lembrete pendente. Confirme que a hora antiga deixa de gerar mensagens e que a equipa vê a nova agenda.\n- Simule um email devolvido e um pedido fora da política. Verifique que aparece uma tarefa com responsável, em vez de depender de alguém reparar no erro.\n- Faça a equipa executar o processo manual durante um teste de indisponibilidade. Defina onde regista pedidos e como os reconcilia quando o sistema volta.\n\n## Comece por um serviço e reveja os casos que exigiram ajuda\n\nTeste primeiro com um serviço de duração previsível. Registe alterações resolvidas pelo cliente, contactos repetidos, mensagens falhadas e intervenções da equipa. Leia alguns pedidos completos para perceber se as mensagens explicam o próximo passo. Se o volume for baixo, mantenha números absolutos e use os exemplos para ajustar regras. Para avaliar um projeto de automação, leve a agenda atual, dois exemplos de exceções e os textos de confirmação que usa hoje. Assim é possível decidir onde automatizar e em que etapa faz sentido manter a decisão com a equipa.",
+      "category": "strategy",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/appointment-rescheduling-1600.webp",
+        "small": "/insights/covers/appointment-rescheduling-640.webp",
+        "alt": "Rececionista de uma oficina atende o telefone enquanto consulta a agenda no computador."
+      },
+      "metaTitle": "Como automatizar marcações e remarcações sem perder a proximidade com o cliente | VELKS Insights",
+      "metaDescription": "Organize uma agenda partilhada, confirme automaticamente as marcações simples e encaminhe pedidos especiais para alguém que os possa resolver.",
+      "sources": [
+        {
+          "title": "Microsoft Learn · Shared Bookings scheduling policies",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/bookings/set-scheduling-policies?view=o365-worldwide",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "Microsoft Learn · Allowing customers to manage bookings",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/bookings/customers-manage-booking?view=o365-worldwide",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "management",
+        "receptionist"
+      ],
+      "productIds": [],
+      "cta": "management",
+      "idempotencyKey": "seed:appointment-rescheduling:pt-PT"
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "en",
+      "slug": "automate-appointments-rescheduling-small-business",
+      "title": "How to automate appointments and rescheduling while keeping customer service personal",
+      "excerpt": "Use one shared calendar, automate straightforward confirmations and give unusual requests a clear route to a person who can help.",
+      "body": "Start by automating confirmations and reminders for appointments your team already handles with clear rules. Give customers a way to reschedule and a human contact for cases that need judgement. For a small business, the most important details are when a slot is actually reserved and who responds if the request falls outside the usual process.\n\n## Give the team one calendar to work from\n\nMap the route from the first enquiry to the completed service. You can start with five states: received, awaiting confirmation, confirmed, rescheduled and cancelled. Staff answering the phone, handling the front desk and receiving web requests should all check the same calendar before confirming. If your dates currently appear in a spreadsheet, an online diary and phone messages, choose where the agreed booking will live. [Business management software](service:management) can organise responsibility and follow-up when configured to support that process.\n\n### Mark the difference between a request and a booking\n\nA message asking for Tuesday afternoon expresses a preference. Reserving the slot requires a time, a duration and the right resource. That might be a technician, a room or a workshop bay. Use different messages for the two situations. In the acknowledgement, say who checks availability and how they will reply. In the confirmation, give the agreed time, the location, anything the customer should bring and a way to ask for a change.\n\n## Automate rules your staff can explain\n\nA bicycle workshop could let a customer move a standard tune-up into another slot set aside for tune-ups. A repair needing diagnosis can wait for staff confirmation. If the system supports customer changes, notify the right team member and move the reminder to the updated time. Microsoft Bookings illustrates how a business can configure notice periods and let customers manage bookings. Verify the behaviour in the tool and plan you actually use.\n\n### Decide which cases need a person\n\nAn [AI receptionist](service:receptionist) may be suitable for collecting contact details and the reason for a call, depending on the project scope. Before connecting that step to a calendar, write down the handoff rules. Repeated rescheduling, an accessibility request or a complaint should go to a named person who can make a decision. Pass on a short summary and the customer's preferred way to be contacted. Let the customer know when a team member is available to pick up the request.\n\n## Rehearse exceptions before launch\n\n- Send two requests close together for the last appointment. Verify that only one is confirmed and the other is held for a reply or offered another option.\n- Reschedule a visit with a reminder pending. Check that the old time stops generating messages and staff see the new one.\n- Simulate a bounced email and a request outside your policy. Check that each creates work for a named person instead of relying on someone to spot the error.\n- Practise taking requests manually during a test outage. Decide where to log them and how to reconcile those records once the system is back.\n\n## Pilot it with one service and review the handoffs\n\nPick a service with a predictable length. Record changes customers complete themselves, repeat enquiries, failed messages and staff interventions. Read a few complete conversations to see whether the next step was clear. If volume is low, look at counts and individual cases when refining the rules. To discuss an automation project, bring your current calendar process, two exceptions and the confirmation messages you send today. That gives the team enough detail to decide which steps to automate and where to keep a human decision.",
+      "category": "strategy",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/appointment-rescheduling-1600.webp",
+        "small": "/insights/covers/appointment-rescheduling-640.webp",
+        "alt": "A repair shop receptionist talks on the phone while checking the appointment calendar on a laptop."
+      },
+      "metaTitle": "How to automate appointments and rescheduling while keeping customer service personal | VELKS Insights",
+      "metaDescription": "Use one shared calendar, automate straightforward confirmations and give unusual requests a clear route to a person who can help.",
+      "sources": [
+        {
+          "title": "Microsoft Learn · Shared Bookings scheduling policies",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/bookings/set-scheduling-policies?view=o365-worldwide",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "Microsoft Learn · Allowing customers to manage bookings",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/bookings/customers-manage-booking?view=o365-worldwide",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "management",
+        "receptionist"
+      ],
+      "productIds": [],
+      "cta": "management",
+      "idempotencyKey": "seed:appointment-rescheduling:en"
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "fr",
+      "slug": "automatiser-rendez-vous-deplacements-petite-entreprise",
+      "title": "Comment automatiser la prise et le report de rendez-vous tout en gardant un accueil humain",
+      "excerpt": "Utilisez un agenda partagé, automatisez les confirmations simples et donnez à vos clients un interlocuteur pour les demandes particulières.",
+      "body": "Commencez par automatiser les confirmations et rappels des rendez-vous que votre équipe sait déjà gérer avec des règles claires. Proposez un moyen de déplacer un rendez-vous et un contact humain pour les demandes qui exigent un jugement. Pour une petite entreprise, les deux points essentiels sont le moment où le créneau est réservé et la personne qui prend la suite en cas d’exception.\n\n## Choisissez un agenda commun\n\nRetracez les étapes du premier contact à la prestation réalisée. Vous pouvez partir de cinq états : demande reçue, en attente de confirmation, confirmée, déplacée et annulée. Les personnes chargées du téléphone, du comptoir et du site doivent consulter le même agenda avant de confirmer. Si les dates figurent dans un tableur, un agenda en ligne et des messages sur téléphone, désignez l’endroit où la réservation ferme sera enregistrée. Un [logiciel de gestion](service:management) peut organiser les tâches et leur attribution lorsqu’il est paramétré selon ce processus.\n\n### Distinguez un souhait d’une réservation ferme\n\nUne demande pour mardi après-midi indique une préférence. Pour réserver, il faut une heure, une durée et la disponibilité du moyen nécessaire, par exemple un technicien, une salle ou un poste de travail. Prévoyez deux messages. Dans l’accusé de réception, dites qui vérifiera le créneau et comment vous répondrez. Dans la confirmation, précisez l’heure convenue, le lieu, ce que le client doit apporter et comment modifier le rendez-vous.\n\n## Automatisez des règles que l’équipe sait expliquer\n\nUn atelier de vélos peut permettre de déplacer une révision standard vers un autre créneau consacré à cette activité. Une réparation à diagnostiquer reste en attente d’une confirmation de l’atelier. Si l’outil permet au client de déplacer son rendez-vous, prévenez le membre de l’équipe concerné et reportez le rappel à la nouvelle heure. La documentation de Microsoft Bookings illustre le réglage des délais et des options de gestion par le client. Vérifiez le comportement de l’outil et de l’offre que vous utilisez.\n\n### Prévoyez les cas qui nécessitent un interlocuteur\n\nUn [réceptionniste IA](service:receptionist) peut recueillir des coordonnées et le motif d’un appel selon le périmètre du projet. Avant de le relier à l’agenda, définissez comment transmettre les demandes. Un report répété, un besoin d’accessibilité ou une réclamation doit être confié à une personne habilitée à décider. Transmettez-lui un résumé et le canal préféré du client. Indiquez au client quand l’équipe sera disponible pour prendre le relais.\n\n## Répétez les cas difficiles avant la mise en service\n\n- Envoyez deux demandes rapprochées pour le dernier créneau. Vérifiez qu’une seule est confirmée et qu’une autre option ou une réponse est prévue pour l’autre personne.\n- Déplacez un rendez-vous dont le rappel est en attente. L’ancien horaire doit cesser de générer des messages et le nouveau doit apparaître dans l’agenda de l’équipe.\n- Simulez un courriel non distribué et une demande hors règles. Vérifiez qu’une personne reçoit une tâche pour chaque cas.\n- Entraînez-vous à enregistrer manuellement les demandes pendant une panne simulée. Décidez où les noter et comment les rapprocher des réservations au rétablissement du service.\n\n## Commencez par une prestation et examinez les exceptions\n\nChoisissez une prestation dont la durée est prévisible. Relevez les modifications faites par les clients, les contacts répétés, les échecs d’envoi et les interventions de l’équipe. Relisez quelques parcours complets pour repérer les étapes mal expliquées. Si le volume est faible, concentrez-vous sur les nombres bruts et les cas individuels. Pour étudier un projet d’automatisation, apportez le fonctionnement actuel de l’agenda, deux exemples d’exception et les messages envoyés aujourd’hui. Vous pourrez déterminer où les règles suffisent et à quel moment l’équipe doit décider.",
+      "category": "strategy",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/appointment-rescheduling-1600.webp",
+        "small": "/insights/covers/appointment-rescheduling-640.webp",
+        "alt": "Une réceptionniste d’atelier parle au téléphone en consultant l’agenda sur son ordinateur."
+      },
+      "metaTitle": "Comment automatiser la prise et le report de rendez-vous tout en gardant un accueil humain | VELKS Insights",
+      "metaDescription": "Utilisez un agenda partagé, automatisez les confirmations simples et donnez à vos clients un interlocuteur pour les demandes particulières.",
+      "sources": [
+        {
+          "title": "Microsoft Learn · Shared Bookings scheduling policies",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/bookings/set-scheduling-policies?view=o365-worldwide",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "Microsoft Learn · Allowing customers to manage bookings",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/bookings/customers-manage-booking?view=o365-worldwide",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "management",
+        "receptionist"
+      ],
+      "productIds": [],
+      "cta": "management",
+      "idempotencyKey": "seed:appointment-rescheduling:fr"
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "es",
+      "slug": "automatizar-citas-cambios-pequena-empresa",
+      "title": "Cómo automatizar citas y cambios sin perder el trato cercano con el cliente",
+      "excerpt": "Usa una agenda compartida, automatiza las confirmaciones sencillas y deriva las solicitudes especiales a una persona que pueda resolverlas.",
+      "body": "Empieza por automatizar la confirmación y los recordatorios de las citas que el equipo ya gestiona con reglas claras. Facilita al cliente una forma de cambiar la cita y un contacto humano para casos especiales. Para una pequeña empresa importa saber cuándo queda reservada una hora y quién responde cuando la solicitud sale de lo habitual.\n\n## Usa una agenda común como referencia\n\nDibuja el recorrido desde el primer contacto hasta el servicio completado. Puedes empezar con cinco estados: solicitud recibida, pendiente de confirmación, confirmada, cambiada y cancelada. Quien atiende el teléfono, el mostrador o la web debe consultar la misma agenda antes de confirmar. Si las fechas están repartidas entre una hoja de cálculo, un calendario y mensajes del móvil, decide dónde constará la reserva firme. El [software de gestión](service:management) puede organizar tareas y responsables si se configura para ese proceso.\n\n### Distingue la preferencia de la reserva\n\nUna solicitud para el martes por la tarde expresa una preferencia. Reservar exige una hora, una duración y un recurso disponible, como un técnico, una sala o un puesto de taller. Envía mensajes diferentes. En el acuse de recibo, explica quién revisará la disponibilidad y cómo responderá. En la confirmación, indica la hora acordada, el lugar, qué debe llevar el cliente y cómo pedir un cambio.\n\n## Automatiza reglas que el equipo pueda explicar\n\nUn taller de bicicletas podría permitir cambiar una revisión estándar a otra hora reservada para ese trabajo. Una reparación que requiere diagnóstico queda pendiente del visto bueno del taller. Si el sistema admite cambios por parte del cliente, avisa a la persona responsable y actualiza la hora del recordatorio. La documentación de Microsoft Bookings ejemplifica cómo establecer plazos y permitir que el cliente gestione sus reservas. Verifica el comportamiento en la herramienta y el plan que uses.\n\n### Decide qué casos debe asumir una persona\n\nUn [recepcionista con IA](service:receptionist) puede servir para recoger el contacto y el motivo de una llamada, según el alcance del proyecto. Antes de conectar ese paso a la agenda, define cómo se deriva una solicitud. Los cambios repetidos, las necesidades de accesibilidad y las reclamaciones deben llegar a alguien con autoridad para decidir. Envíale un resumen breve y el medio de contacto preferido. Dile al cliente cuándo estará disponible el equipo para continuar la conversación.\n\n## Ensaya las excepciones antes del primer día\n\n- Envía dos solicitudes casi simultáneas para la última plaza. Comprueba que solo se confirma una y que la otra recibe una alternativa o queda pendiente de respuesta.\n- Cambia una visita que tiene un recordatorio pendiente. Comprueba que la hora antigua deja de generar mensajes y que el equipo ve la nueva.\n- Simula un correo devuelto y una solicitud fuera de las condiciones. Comprueba que cada caso crea una tarea asignada a alguien.\n- Practica el proceso manual durante una caída simulada. Decide dónde registrar las solicitudes y cómo conciliarlas cuando vuelva el sistema.\n\n## Empieza por un servicio y revisa los casos que necesitaron ayuda\n\nElige un servicio de duración previsible. Registra los cambios que completan los clientes, los contactos repetidos, los mensajes fallidos y las intervenciones del equipo. Lee algunos recorridos completos para detectar pasos poco claros. Con poco volumen, utiliza los recuentos y ejemplos individuales para ajustar las reglas. Para valorar un proyecto de automatización, lleva el proceso actual de agenda, dos ejemplos de excepción y los mensajes de confirmación que utilizas. Con esa información puedes decidir qué pasos automatizar y cuándo conviene que el equipo conserve la decisión.",
+      "category": "strategy",
+      "tags": [],
+      "author": "velks-editorial",
+      "cover": {
+        "src": "/insights/covers/appointment-rescheduling-1600.webp",
+        "small": "/insights/covers/appointment-rescheduling-640.webp",
+        "alt": "Una recepcionista de taller habla por teléfono mientras consulta la agenda en el portátil."
+      },
+      "metaTitle": "Cómo automatizar citas y cambios sin perder el trato cercano con el cliente | VELKS Insights",
+      "metaDescription": "Usa una agenda compartida, automatiza las confirmaciones sencillas y deriva las solicitudes especiales a una persona que pueda resolverlas.",
+      "sources": [
+        {
+          "title": "Microsoft Learn · Shared Bookings scheduling policies",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/bookings/set-scheduling-policies?view=o365-worldwide",
+          "accessedAt": "2026-12-01"
+        },
+        {
+          "title": "Microsoft Learn · Allowing customers to manage bookings",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/bookings/customers-manage-booking?view=o365-worldwide",
+          "accessedAt": "2026-12-01"
+        }
+      ],
+      "serviceIds": [
+        "management",
+        "receptionist"
+      ],
+      "productIds": [],
+      "cta": "management",
+      "idempotencyKey": "seed:appointment-rescheduling:es"
+    }
+  ]
+}

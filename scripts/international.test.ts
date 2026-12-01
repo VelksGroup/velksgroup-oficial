@@ -6,6 +6,7 @@ import { describe, it } from 'node:test';
 import proxy from '../proxy';
 import { localeRedirect, preferredLocale } from '../src/rebranding/localeRedirect';
 import { localeInfo, localeCookie, locales, rememberLocale } from '../src/rebranding/international';
+import { seedArticles } from '../server/editorial/seed';
 import { alternatesFor, canonicalFor, catalogueDestination, pages, equivalentPath, localizedPath, prerenderRouteKey, resolveRoute, routesFor } from '../src/rebranding/routes';
 import { messages } from '../src/rebranding/messages';
 import { escapeHtml, metadataFor } from '../src/rebranding/routeMetadata';
@@ -168,7 +169,7 @@ describe('HTML from the builds', () => {
     assert.equal(alternates.length, 9);
     const sitemap = readFileSync('dist-international/sitemap.xml', 'utf8');
     const robots = readFileSync('dist-international/robots.txt', 'utf8');
-    assert.equal(sitemap.match(/<loc>/g)?.length, 104);
+    assert.equal(sitemap.match(/<loc>/g)?.length, routesFor(true).length + seedArticles.length);
     assert(!sitemap.includes('rebranding-preview'));
     assert(robots.includes('Sitemap: https://velksgroup.com/sitemap.xml'));
     assert.match(readFileSync('dist-international/index.html', 'utf8'), /<html lang="en">/);

@@ -188,6 +188,7 @@
                 "headwear",
                 "reviewPlate",
                 "nfcCard",
+                "businessCard",
                 "banner",
                 "windowVinyl",
                 "indoorSignage"
@@ -203,7 +204,8 @@
               "receptionist",
               "nfc",
               "signage",
-              "management"
+              "management",
+              "stationery"
             ]
           },
           "idempotencyKey": {

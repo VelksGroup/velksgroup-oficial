@@ -6,23 +6,23 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { randomBytes } from 'node:crypto';
 import { test } from 'node:test';
-import { locales, productionOrigin } from '../src/rebranding/international';
+import { defaultLocale, locales, productionOrigin } from '../src/rebranding/international';
 import { articlePath, localizedPath } from '../src/rebranding/routes';
 import { createEditorialHandler } from '../server/editorial/handler';
 import { seededState, seedArticles } from '../server/editorial/seed';
 import { applyMutation, imageType, lisbonTime, localStore } from '../server/editorial/store';
 import { validateArticle, visibleArticles, words } from '../server/editorial/model';
-import { markdown, renderInsights, sitemap } from '../server/editorial/render';
+import { markdown, renderInsights, sitemap, sitemapDocument } from '../server/editorial/render';
 import type { Shells } from '../server/editorial/document';
 
 const locale = 'pt-PT';
 const route = {id:'blog' as const,locale,release:false} as const;
 const edition = Date.parse('2026-11-28T19:00:00Z');
 
-test('36 complete localized seed versions have related links, unique slugs, sources and reusable covers',()=>{
-  assert.equal(seedArticles.length,36);
-  assert.equal(new Set(seedArticles.map(a=>a.locale+':'+a.slug)).size,36);
-  for(const language of locales) assert.equal(seedArticles.filter(a=>a.locale===language).length,9);
+test('Complete localized seed versions have related links, unique slugs, sources and reusable covers',()=>{
+  assert.equal(seedArticles.length,48);
+  assert.equal(new Set(seedArticles.map(a=>a.locale+':'+a.slug)).size,seedArticles.length);
+  for(const language of locales) assert.equal(seedArticles.filter(a=>a.locale===language).length,12);
   for(const article of seedArticles){
     assert(words(article.body)>=540,article.slug+' words '+words(article.body));
     assert(article.sources.length && article.cover.alt.length>20);
@@ -56,13 +56,13 @@ test('search and category filtering, pagination, 404 and published translations 
   assert.equal(renderInsights(state,route,new URLSearchParams('page=2'),productionOrigin,edition).status,200);
 });
 
-test('nine articles per locale, localized queries, import batches and commercial destinations',()=>{
+test('Localized articles, localized queries, import batches and commercial destinations',()=>{
   const state=seededState();
   const now=Math.max(...state.articles.map(article=>Date.parse(article.publishedAt!)));
-  const names=['after-hours-calls','nfc-reviews','small-business-ai','website-cost','shopfront-signage','search-discoverability'];
+  const names=['after-hours-calls','nfc-reviews','small-business-ai','website-cost','shopfront-signage','search-discoverability','local-service-area','business-cards-nfc-paper','appointment-rescheduling'];
   const byKey=new Map(seedArticles.map(a=>[a.idempotencyKey,a]));
   const exported=new Set<string>();
-  for(const part of [1,2,3]) {
+  for(const part of [1,2,3,4]) {
     const {articles}=JSON.parse(readFileSync('docs/VELKS_EDITORIAL_EXPORT_'+part+'.json','utf8'));
     assert.equal(articles.length,12);
     for(const entry of articles) {
@@ -71,7 +71,7 @@ test('nine articles per locale, localized queries, import batches and commercial
       exported.add(article.idempotencyKey);
     }
   }
-  assert.equal(exported.size,36);
+  assert.equal(exported.size,seedArticles.length);
   for(const language of locales){
     const current={...route,locale:language};
     const index=renderInsights(state,current,new URLSearchParams(),productionOrigin,now);
@@ -89,11 +89,61 @@ test('nine articles per locale, localized queries, import batches and commercial
     const params=new URLSearchParams({category:'brand',q:nfc.title});
     const second=renderInsights(state,current,new URLSearchParams('page=2'),productionOrigin,now);
     assert.equal(second.status,200);
-    assert.equal(second.html.match(/class="insights-card(?: |")/g)?.length,2);
+    assert.equal(second.html.match(/class="insights-card(?: |")/g)?.length,5);
     const result=renderInsights(state,current,params,productionOrigin,now);
     assert.equal(result.html.match(/class="insights-card"/g)?.length,1);
     assert(result.html.includes(nfc.slug));
   }
+});
+
+test('sitemap and public HTML follow publication, revision and withdrawal from the same state',()=>{
+  let state=seededState();
+  state.policy.releaseEnabled=true;
+  const publisher={actor:'test',role:'publisher'} as const;
+  const groupId='sitemap-fixture';
+  const variants=state.articles.filter(a=>a.groupId==='website-social').map(a=>({
+    ...validateArticle(a), groupId, slug:'sitemap-fixture-'+a.locale.toLowerCase(), idempotencyKey:'test:sitemap:'+a.locale,
+  }));
+  const time=Date.parse('2026-12-01T22:00:00Z');
+  const next=Date.parse('2026-12-02T10:00:00Z');
+  const paths=variants.map(a=>articlePath(a.locale,a.slug,true)!);
+  const publicRoute={...route,release:true,articleSlug:variants[0].slug};
+  const page=(now:number)=>renderInsights(state,publicRoute,new URLSearchParams(),productionOrigin,now);
+  const entry=(xml:string,path:string)=>xml.split('<url>').find(row=>row.startsWith('<loc>'+productionOrigin+path+'</loc>'));
+
+  state=applyMutation(state,{action:'save',articles:variants},publisher,time);
+  assert.throws(()=>applyMutation(state,{action:'save',articles:[{...variants[0],groupId:'duplicate',idempotencyKey:'test:duplicate'}]},publisher,time),/Slug already exists/);
+  const drafts=sitemapDocument(state,time);
+  for(const path of paths) assert.equal(entry(drafts,path),undefined);
+  assert.equal(page(time).status,404);
+
+  for(const a of variants) state=applyMutation(state,{action:'publish',groupId,locale:a.locale,revision:1},publisher,time);
+  const published=sitemapDocument(state,time);
+  const alternates=variants.map((a,i)=>[a.locale,productionOrigin+paths[i]]);
+  alternates.push(['x-default',productionOrigin+paths[variants.findIndex(a=>a.locale===defaultLocale)]]);
+  for(const path of paths){
+    const row=entry(published,path);
+    assert(row);
+    assert.match(row,/<lastmod>2026-12-01<\/lastmod>/);
+    assert.deepEqual([...row.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map(([,lang,href])=>[lang,href]),alternates);
+  }
+  assert.equal(page(time).status,200);
+  const locations=[...published.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([,location])=>location);
+  assert.equal(new Set(locations).size,locations.length);
+  assert(!locations.some(location=>/\/admin\/|\/api\/|\/rebranding-preview\/|[?#]/.test(location)));
+  assert(!sitemapDocument(state,time,false).includes('<loc>'+productionOrigin+'/pt/</loc>'));
+
+  const update={...variants[0],body:variants[0].body+'\n\nExample of a substantial correction to the operating procedure.'};
+  state=applyMutation(state,{action:'save',articles:[update],revisions:{[groupId+':'+locale]:2}},publisher,next);
+  const updated=sitemapDocument(state,next);
+  assert.match(entry(updated,paths[0])!,/<lastmod>2026-12-02<\/lastmod>/);
+  assert.match(entry(updated,paths[1])!,/<lastmod>2026-12-01<\/lastmod>/);
+  assert(page(next).head.includes('"datePublished":"2026-12-01T22:00:00.000Z"'));
+  state=applyMutation(state,{action:'unpublish',groupId,locale,revision:3},publisher,next);
+  const withdrawn=sitemapDocument(state,next);
+  assert.equal(entry(withdrawn,paths[0]),undefined);
+  assert(!withdrawn.includes('href="'+productionOrigin+paths[0]+'"'));
+  assert.equal(page(next).status,404);
 });
 
 test('HTML is escaped and only safe Markdown link schemes are rendered',()=>{

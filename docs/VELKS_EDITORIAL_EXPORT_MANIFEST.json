@@ -503,6 +503,174 @@
         "small": "/insights/covers/search-discoverability-640.webp",
         "alt": "Pantalla con una interfaz de búsqueda estilizada junto a un prisma de vidrio con reflejos dorados y violetas."
       }
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "pt-PT",
+      "slug": "perfil-google-area-servico-orcamentos-locais",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:local-service-area:pt-PT",
+      "cover": {
+        "src": "/insights/covers/local-service-area-1600.webp",
+        "small": "/insights/covers/local-service-area-640.webp",
+        "alt": "Telemóvel com um mapa junto de ferramentas numa oficina, com uma carrinha de serviço ao fundo."
+      }
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "en",
+      "slug": "google-business-profile-service-area-local-quotes",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:local-service-area:en",
+      "cover": {
+        "src": "/insights/covers/local-service-area-1600.webp",
+        "small": "/insights/covers/local-service-area-640.webp",
+        "alt": "A phone displaying a map beside tools in a workshop, with a service van in the background."
+      }
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "fr",
+      "slug": "fiche-google-zone-intervention-demandes-devis",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:local-service-area:fr",
+      "cover": {
+        "src": "/insights/covers/local-service-area-1600.webp",
+        "small": "/insights/covers/local-service-area-640.webp",
+        "alt": "Un téléphone affiche une carte près d’outils dans un atelier, avec un utilitaire en arrière-plan."
+      }
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "es",
+      "slug": "perfil-empresa-google-zona-servicio-presupuestos",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:local-service-area:es",
+      "cover": {
+        "src": "/insights/covers/local-service-area-1600.webp",
+        "small": "/insights/covers/local-service-area-640.webp",
+        "alt": "Un móvil muestra un mapa junto a unas herramientas, con una furgoneta de servicio al fondo del taller."
+      }
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "pt-PT",
+      "slug": "cartoes-visita-nfc-ou-tradicionais",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:business-cards-nfc-paper:pt-PT",
+      "cover": {
+        "src": "/insights/covers/business-cards-nfc-paper-1600.webp",
+        "small": "/insights/covers/business-cards-nfc-paper-640.webp",
+        "alt": "Uma mão aproxima um telemóvel de um cartão escuro, ao lado de um cartão de papel texturado."
+      }
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "en",
+      "slug": "paper-or-nfc-business-cards",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:business-cards-nfc-paper:en",
+      "cover": {
+        "src": "/insights/covers/business-cards-nfc-paper-1600.webp",
+        "small": "/insights/covers/business-cards-nfc-paper-640.webp",
+        "alt": "A hand holds a phone above a dark card next to a textured paper business card."
+      }
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "fr",
+      "slug": "cartes-visite-papier-ou-nfc",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:business-cards-nfc-paper:fr",
+      "cover": {
+        "src": "/insights/covers/business-cards-nfc-paper-1600.webp",
+        "small": "/insights/covers/business-cards-nfc-paper-640.webp",
+        "alt": "Une main approche un téléphone d’une carte sombre, à côté d’une carte en papier texturé."
+      }
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "es",
+      "slug": "tarjetas-visita-papel-o-nfc",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:business-cards-nfc-paper:es",
+      "cover": {
+        "src": "/insights/covers/business-cards-nfc-paper-1600.webp",
+        "small": "/insights/covers/business-cards-nfc-paper-640.webp",
+        "alt": "Una mano acerca un móvil a una tarjeta oscura junto a una tarjeta de papel texturizado."
+      }
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "pt-PT",
+      "slug": "automatizar-marcacoes-remarcacoes-pequena-empresa",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:appointment-rescheduling:pt-PT",
+      "cover": {
+        "src": "/insights/covers/appointment-rescheduling-1600.webp",
+        "small": "/insights/covers/appointment-rescheduling-640.webp",
+        "alt": "Rececionista de uma oficina atende o telefone enquanto consulta a agenda no computador."
+      }
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "en",
+      "slug": "automate-appointments-rescheduling-small-business",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:appointment-rescheduling:en",
+      "cover": {
+        "src": "/insights/covers/appointment-rescheduling-1600.webp",
+        "small": "/insights/covers/appointment-rescheduling-640.webp",
+        "alt": "A repair shop receptionist talks on the phone while checking the appointment calendar on a laptop."
+      }
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "fr",
+      "slug": "automatiser-rendez-vous-deplacements-petite-entreprise",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:appointment-rescheduling:fr",
+      "cover": {
+        "src": "/insights/covers/appointment-rescheduling-1600.webp",
+        "small": "/insights/covers/appointment-rescheduling-640.webp",
+        "alt": "Une réceptionniste d’atelier parle au téléphone en consultant l’agenda sur son ordinateur."
+      }
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "es",
+      "slug": "automatizar-citas-cambios-pequena-empresa",
+      "publishedAt": "2026-12-01T16:32:33.000Z",
+      "updatedAt": "2026-12-01T16:32:33.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:appointment-rescheduling:es",
+      "cover": {
+        "src": "/insights/covers/appointment-rescheduling-1600.webp",
+        "small": "/insights/covers/appointment-rescheduling-640.webp",
+        "alt": "Una recepcionista de taller habla por teléfono mientras consulta la agenda en el portátil."
+      }
     }
   ],
   "assets": [
@@ -523,6 +691,12 @@
     "/insights/covers/shopfront-signage-1600.webp",
     "/insights/covers/shopfront-signage-640.webp",
     "/insights/covers/search-discoverability-1600.webp",
-    "/insights/covers/search-discoverability-640.webp"
+    "/insights/covers/search-discoverability-640.webp",
+    "/insights/covers/local-service-area-1600.webp",
+    "/insights/covers/local-service-area-640.webp",
+    "/insights/covers/business-cards-nfc-paper-1600.webp",
+    "/insights/covers/business-cards-nfc-paper-640.webp",
+    "/insights/covers/appointment-rescheduling-1600.webp",
+    "/insights/covers/appointment-rescheduling-640.webp"
   ]
 }

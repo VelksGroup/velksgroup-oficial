@@ -6,6 +6,7 @@ import { acquisitionCopy } from './seed/acquisition.ts';
 import { callsArticles } from './seed/after-hours-calls.ts';
 import { nfcArticles } from './seed/nfc-reviews.ts';
 import { automationArticles } from './seed/small-business-ai.ts';
+import { december01Articles, december01Edition } from './seed/december-01.ts';
 import { releaseArticles, releaseEdition } from './seed/release.ts';
 
 const edition = '2026-11-28T00:00:00.000Z';
@@ -52,6 +53,10 @@ export const seedArticles:Article[] = [
   ...releaseArticles.map(row=>({
     ...validateArticle(row), status:'published' as const, publishedAt:releaseEdition,
     updatedAt:releaseEdition, scheduledAt:null, revision:1,
+  })),
+  ...december01Articles.map(row=>({
+    ...validateArticle(row), status:'published' as const, publishedAt:december01Edition,
+    updatedAt:december01Edition, scheduledAt:null, revision:1,
   })),
 ];
 

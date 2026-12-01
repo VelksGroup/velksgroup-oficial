@@ -257,6 +257,102 @@
       "title": "SEO, AEO y GEO: ¿cómo facilitar que encuentren tu empresa en buscadores y en la IA?",
       "preview": "/rebranding-preview/es/blog/seo-aeo-geo-visibilidad-buscadores-ia/",
       "candidate": "/es/blog/seo-aeo-geo-visibilidad-buscadores-ia/"
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "pt-PT",
+      "title": "Atende ao domicílio? Configure a área de serviço no Google e prepare o website para receber pedidos",
+      "preview": "/rebranding-preview/pt/blog/perfil-google-area-servico-orcamentos-locais/",
+      "candidate": "/pt/blog/perfil-google-area-servico-orcamentos-locais/",
+      "production": "https://velksgroup.com/pt/blog/perfil-google-area-servico-orcamentos-locais/"
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "en",
+      "title": "Visit customers at their premises? Set up your Google service area and turn enquiries into quotes",
+      "preview": "/rebranding-preview/en/blog/google-business-profile-service-area-local-quotes/",
+      "candidate": "/en/blog/google-business-profile-service-area-local-quotes/",
+      "production": "https://velksgroup.com/en/blog/google-business-profile-service-area-local-quotes/"
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "fr",
+      "title": "Vous intervenez à domicile ? Configurez votre zone sur Google et facilitez les demandes de devis",
+      "preview": "/rebranding-preview/fr/blog/fiche-google-zone-intervention-demandes-devis/",
+      "candidate": "/fr/blog/fiche-google-zone-intervention-demandes-devis/",
+      "production": "https://velksgroup.com/fr/blog/fiche-google-zone-intervention-demandes-devis/"
+    },
+    {
+      "groupId": "local-service-area",
+      "locale": "es",
+      "title": "¿Trabajas a domicilio? Configura tu zona de servicio en Google y facilita las solicitudes de presupuesto",
+      "preview": "/rebranding-preview/es/blog/perfil-empresa-google-zona-servicio-presupuestos/",
+      "candidate": "/es/blog/perfil-empresa-google-zona-servicio-presupuestos/",
+      "production": "https://velksgroup.com/es/blog/perfil-empresa-google-zona-servicio-presupuestos/"
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "pt-PT",
+      "title": "Cartões de visita em papel ou NFC: qual faz sentido para a sua equipa?",
+      "preview": "/rebranding-preview/pt/blog/cartoes-visita-nfc-ou-tradicionais/",
+      "candidate": "/pt/blog/cartoes-visita-nfc-ou-tradicionais/",
+      "production": "https://velksgroup.com/pt/blog/cartoes-visita-nfc-ou-tradicionais/"
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "en",
+      "title": "Paper or NFC business cards: which suits your team?",
+      "preview": "/rebranding-preview/en/blog/paper-or-nfc-business-cards/",
+      "candidate": "/en/blog/paper-or-nfc-business-cards/",
+      "production": "https://velksgroup.com/en/blog/paper-or-nfc-business-cards/"
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "fr",
+      "title": "Cartes de visite papier ou NFC : lesquelles choisir pour votre équipe ?",
+      "preview": "/rebranding-preview/fr/blog/cartes-visite-papier-ou-nfc/",
+      "candidate": "/fr/blog/cartes-visite-papier-ou-nfc/",
+      "production": "https://velksgroup.com/fr/blog/cartes-visite-papier-ou-nfc/"
+    },
+    {
+      "groupId": "business-cards-nfc-paper",
+      "locale": "es",
+      "title": "Tarjetas de visita de papel o NFC: ¿cuáles le convienen a tu equipo?",
+      "preview": "/rebranding-preview/es/blog/tarjetas-visita-papel-o-nfc/",
+      "candidate": "/es/blog/tarjetas-visita-papel-o-nfc/",
+      "production": "https://velksgroup.com/es/blog/tarjetas-visita-papel-o-nfc/"
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "pt-PT",
+      "title": "Como automatizar marcações e remarcações sem perder a proximidade com o cliente",
+      "preview": "/rebranding-preview/pt/blog/automatizar-marcacoes-remarcacoes-pequena-empresa/",
+      "candidate": "/pt/blog/automatizar-marcacoes-remarcacoes-pequena-empresa/",
+      "production": "https://velksgroup.com/pt/blog/automatizar-marcacoes-remarcacoes-pequena-empresa/"
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "en",
+      "title": "How to automate appointments and rescheduling while keeping customer service personal",
+      "preview": "/rebranding-preview/en/blog/automate-appointments-rescheduling-small-business/",
+      "candidate": "/en/blog/automate-appointments-rescheduling-small-business/",
+      "production": "https://velksgroup.com/en/blog/automate-appointments-rescheduling-small-business/"
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "fr",
+      "title": "Comment automatiser la prise et le report de rendez-vous tout en gardant un accueil humain",
+      "preview": "/rebranding-preview/fr/blog/automatiser-rendez-vous-deplacements-petite-entreprise/",
+      "candidate": "/fr/blog/automatiser-rendez-vous-deplacements-petite-entreprise/",
+      "production": "https://velksgroup.com/fr/blog/automatiser-rendez-vous-deplacements-petite-entreprise/"
+    },
+    {
+      "groupId": "appointment-rescheduling",
+      "locale": "es",
+      "title": "Cómo automatizar citas y cambios sin perder el trato cercano con el cliente",
+      "preview": "/rebranding-preview/es/blog/automatizar-citas-cambios-pequena-empresa/",
+      "candidate": "/es/blog/automatizar-citas-cambios-pequena-empresa/",
+      "production": "https://velksgroup.com/es/blog/automatizar-citas-cambios-pequena-empresa/"
     }
   ],
   "services": {

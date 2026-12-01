@@ -115,7 +115,7 @@ function articlePage(article:PublicArticle, all:PublicArticle[], route:Route) {
   const copy = editorialCopy[route.locale], services = getShowroom(route.locale).services;
   const option = article.cta;
   const specialised = newEditorialCTA[route.locale];
-  const cta = option==='receptionist' || option==='nfc' || option==='management' || option==='signage' ? specialised[option]
+  const cta = option in specialised ? specialised[option as keyof typeof specialised]
     : option==='apparel' ? copy.quote : copy.project;
   const links = article.serviceIds.slice(0,4).flatMap(id=>{
     const service = services.find(item=>item.id===id), destination = catalogueDestination(id,route.locale,route.release);
@@ -130,7 +130,7 @@ function articlePage(article:PublicArticle, all:PublicArticle[], route:Route) {
     +markdown(article.body,route)+'</div><section class="insights-sources"><h2>'+copy.sources+'</h2><ul>'
     +article.sources.map(({url,title,accessedAt})=>'<li><a href="'+escape(safeHttps(url)!)+'" target="_blank" rel="noopener noreferrer">'+escape(title)
       +'</a> <time datetime="'+escape(accessedAt)+'">'+escape(date(accessedAt+'T12:00:00Z',route.locale))+'</time></li>').join('')
-    +'</ul></section><div class="insights-action"><a href="'+localizedPath('home',route.locale,route.release)+'#'+(option==='apparel'||option==='nfc'||option==='signage'?'produtos':'contacto')
+    +'</ul></section><div class="insights-action"><a href="'+localizedPath('home',route.locale,route.release)+'#'+(option==='apparel'||option==='nfc'||option==='signage'||option==='stationery'?'produtos':'contacto')
     +'" data-insights-project="'+article.cta+'">'+cta+' <span aria-hidden="true">↗</span></a></div>'
     +(links.length?'<section class="insights-related-links"><h2>'+copy.services+'</h2><ul>'+links.join('')+'</ul></section>':'')
     +(nearby.length?'<section><h2>'+copy.articles+'</h2><div class="insights-grid">'+nearby.map(a=>card(a,route.release)).join('')+'</div></section>':'')

@@ -33,12 +33,12 @@ export const editorialCopy = {
   },
 } as const;
 
-export const editorialProjectOptions = ['web','apparel','profile','receptionist','nfc','management','signage'] as const;
+export const editorialProjectOptions = ['web','apparel','profile','receptionist','nfc','management','signage','stationery'] as const;
 export type EditorialProjectOption = typeof editorialProjectOptions[number];
 
 export const newEditorialCTA = {
-  'pt-PT': { receptionist:'Descobrir a Rececionista IA para a sua empresa', nfc:'Pedir orçamento para placas NFC personalizadas', signage:'Pedir orçamento para lonas, montras e sinalética', management:'Avaliar um projeto de automação' },
-  en: { receptionist:'Explore an AI receptionist for your business', nfc:'Request a quote for custom NFC signs', signage:'Request a quote for banners, window graphics and signage', management:'Discuss an automation project' },
-  fr: { receptionist:'Découvrir le réceptionniste IA pour votre entreprise', nfc:'Demander un devis pour des plaques NFC personnalisées', signage:'Demander un devis pour bâches, vitrines et signalétique', management:'Étudier un projet d’automatisation' },
-  es: { receptionist:'Descubrir el recepcionista IA para tu empresa', nfc:'Pedir presupuesto para placas NFC personalizadas', signage:'Pedir presupuesto para lonas, escaparates y rótulos', management:'Valorar un proyecto de automatización' },
+  'pt-PT': { stationery:'Pedir orçamento para cartões e papelaria', receptionist:'Descobrir a Rececionista IA para a sua empresa', nfc:'Pedir orçamento para placas NFC personalizadas', signage:'Pedir orçamento para lonas, montras e sinalética', management:'Avaliar um projeto de automação' },
+  en: { stationery:'Request a quote for cards and stationery', receptionist:'Explore an AI receptionist for your business', nfc:'Request a quote for custom NFC signs', signage:'Request a quote for banners, window graphics and signage', management:'Discuss an automation project' },
+  fr: { stationery:'Demander un devis pour des cartes et de la papeterie', receptionist:'Découvrir le réceptionniste IA pour votre entreprise', nfc:'Demander un devis pour des plaques NFC personnalisées', signage:'Demander un devis pour bâches, vitrines et signalétique', management:'Étudier un projet d’automatisation' },
+  es: { stationery:'Pedir presupuesto de tarjetas y papelería', receptionist:'Descubrir el recepcionista IA para tu empresa', nfc:'Pedir presupuesto para placas NFC personalizadas', signage:'Pedir presupuesto para lonas, escaparates y rótulos', management:'Valorar un proyecto de automatización' },
 } as const;

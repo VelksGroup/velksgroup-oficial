@@ -3,7 +3,8 @@ import { existsSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { localeRedirect } from '../src/rebranding/localeRedirect.ts';
 import { locales, productionOrigin } from '../src/rebranding/international.ts';
-import { alternatesFor, localizedPath, resolveRoute } from '../src/rebranding/routes.ts';
+import { seedArticles } from '../server/editorial/seed';
+import { alternatesFor, localizedPath, resolveRoute, routesFor } from '../src/rebranding/routes.ts';
 import { faqGroups, faqQuestionCount } from '../src/rebranding/faqContent.ts';
 import { faqStructuredData } from '../src/rebranding/faqSchema.ts';
 
@@ -39,7 +40,8 @@ test('the international HTML and sitemap form a closed, reciprocal indexable set
   const root='dist-international';
   const xml=readFileSync(root+'/sitemap.xml','utf8');
   const paths=[...xml.matchAll(/<loc>(https:\/\/velksgroup\.com[^<]+)<\/loc>/g)].map(([,href])=>new URL(href).pathname);
-  assert.equal(new Set(paths).size,104);
+  assert.equal(paths.length,routesFor(true).length + seedArticles.length);
+  assert.equal(new Set(paths).size,paths.length);
   const titles=new Set<string>();
   for(const path of paths) {
     const html=readFileSync(root+path+'index.html','utf8');
@@ -49,13 +51,12 @@ test('the international HTML and sitemap form a closed, reciprocal indexable set
     assert(html.includes('property="og:image:alt"'),path);
     const title=html.match(/<title>([^<]+)<\/title>/)?.[1];
     assert(title);
-    if (path.endsWith('/blog/')) {
-      const tags=[...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map(([,lang,href])=>({lang,href}));
-      assert.deepEqual(tags,alternatesFor('blog'),path);
-      const sitemapEntry=xml.split('<url>').find(entry=>entry.startsWith('<loc>'+productionOrigin+path+'</loc>'))!;
-      const sitemapTags=[...sitemapEntry.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map(([,lang,href])=>({lang,href}));
-      assert.deepEqual(tags,sitemapTags,path);
-    } else assert(!titles.has(title),path);
+    const tags=[...html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map(([,lang,href])=>({lang,href}));
+    const sitemapEntry=xml.split('<url>').find(entry=>entry.startsWith('<loc>'+productionOrigin+path+'</loc>'))!;
+    const sitemapTags=[...sitemapEntry.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)].map(([,lang,href])=>({lang,href}));
+    assert.deepEqual(tags,sitemapTags,path);
+    if (path.endsWith('/blog/')) assert.deepEqual(tags,alternatesFor('blog'),path);
+    else assert(!titles.has(title),path);
     titles.add(title);
     for(const [,lang,url] of html.matchAll(/hreflang="([^"]+)" href="([^"]+)"/g)) {
       assert(paths.includes(new URL(url).pathname),url);
