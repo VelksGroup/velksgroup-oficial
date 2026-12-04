@@ -353,6 +353,102 @@
       "preview": "/rebranding-preview/es/blog/automatizar-citas-cambios-pequena-empresa/",
       "candidate": "/es/blog/automatizar-citas-cambios-pequena-empresa/",
       "production": "https://velksgroup.com/es/blog/automatizar-citas-cambios-pequena-empresa/"
+    },
+    {
+      "groupId": "ads-qualified-enquiries",
+      "locale": "pt-PT",
+      "title": "Google Ads gera contactos, mas não clientes? Veja onde os pedidos se perdem",
+      "preview": "/rebranding-preview/pt/blog/google-ads-contactos-sem-clientes/",
+      "candidate": "/pt/blog/google-ads-contactos-sem-clientes/",
+      "production": "https://velksgroup.com/pt/blog/google-ads-contactos-sem-clientes/"
+    },
+    {
+      "groupId": "ads-qualified-enquiries",
+      "locale": "en",
+      "title": "Getting leads from Google Ads but no customers? Find where enquiries drop off",
+      "preview": "/rebranding-preview/en/blog/google-ads-leads-no-customers/",
+      "candidate": "/en/blog/google-ads-leads-no-customers/",
+      "production": "https://velksgroup.com/en/blog/google-ads-leads-no-customers/"
+    },
+    {
+      "groupId": "ads-qualified-enquiries",
+      "locale": "fr",
+      "title": "Google Ads génère des prospects, mais peu de clients ? Où se perdent les demandes",
+      "preview": "/rebranding-preview/fr/blog/google-ads-prospects-sans-clients/",
+      "candidate": "/fr/blog/google-ads-prospects-sans-clients/",
+      "production": "https://velksgroup.com/fr/blog/google-ads-prospects-sans-clients/"
+    },
+    {
+      "groupId": "ads-qualified-enquiries",
+      "locale": "es",
+      "title": "¿Google Ads genera contactos, pero no clientes? Localiza dónde se pierden las solicitudes",
+      "preview": "/rebranding-preview/es/blog/google-ads-contactos-sin-clientes/",
+      "candidate": "/es/blog/google-ads-contactos-sin-clientes/",
+      "production": "https://velksgroup.com/es/blog/google-ads-contactos-sin-clientes/"
+    },
+    {
+      "groupId": "workwear-logo-techniques",
+      "locale": "pt-PT",
+      "title": "Bordado ou estampagem no fardamento? Como decidir pelo logótipo, tecido e tiragem",
+      "preview": "/rebranding-preview/pt/blog/bordado-estampagem-logotipo-fardamento/",
+      "candidate": "/pt/blog/bordado-estampagem-logotipo-fardamento/",
+      "production": "https://velksgroup.com/pt/blog/bordado-estampagem-logotipo-fardamento/"
+    },
+    {
+      "groupId": "workwear-logo-techniques",
+      "locale": "en",
+      "title": "Embroidery or printing for workwear? Choose by logo, fabric and order size",
+      "preview": "/rebranding-preview/en/blog/embroidery-vs-printing-workwear-logo/",
+      "candidate": "/en/blog/embroidery-vs-printing-workwear-logo/",
+      "production": "https://velksgroup.com/en/blog/embroidery-vs-printing-workwear-logo/"
+    },
+    {
+      "groupId": "workwear-logo-techniques",
+      "locale": "fr",
+      "title": "Broderie ou impression sur les vêtements de travail ? Le choix selon le logo et le tissu",
+      "preview": "/rebranding-preview/fr/blog/broderie-ou-impression-logo-vetements-travail/",
+      "candidate": "/fr/blog/broderie-ou-impression-logo-vetements-travail/",
+      "production": "https://velksgroup.com/fr/blog/broderie-ou-impression-logo-vetements-travail/"
+    },
+    {
+      "groupId": "workwear-logo-techniques",
+      "locale": "es",
+      "title": "¿Bordado o estampado para ropa de trabajo? Elige según el logo, el tejido y la tirada",
+      "preview": "/rebranding-preview/es/blog/bordado-o-estampado-logo-ropa-trabajo/",
+      "candidate": "/es/blog/bordado-o-estampado-logo-ropa-trabajo/",
+      "production": "https://velksgroup.com/es/blog/bordado-o-estampado-logo-ropa-trabajo/"
+    },
+    {
+      "groupId": "freelance-ai-prospecting",
+      "locale": "pt-PT",
+      "title": "Como encontrar clientes com IA? Um guia de prospeção para freelancers",
+      "preview": "/rebranding-preview/pt/blog/como-encontrar-clientes-prospecao-com-ia/",
+      "candidate": "/pt/blog/como-encontrar-clientes-prospecao-com-ia/",
+      "production": "https://velksgroup.com/pt/blog/como-encontrar-clientes-prospecao-com-ia/"
+    },
+    {
+      "groupId": "freelance-ai-prospecting",
+      "locale": "en",
+      "title": "How to find clients with AI: a prospecting guide for freelancers",
+      "preview": "/rebranding-preview/en/blog/how-to-find-clients-ai-prospecting-freelancers/",
+      "candidate": "/en/blog/how-to-find-clients-ai-prospecting-freelancers/",
+      "production": "https://velksgroup.com/en/blog/how-to-find-clients-ai-prospecting-freelancers/"
+    },
+    {
+      "groupId": "freelance-ai-prospecting",
+      "locale": "fr",
+      "title": "Comment trouver des clients avec l’IA ? Un guide de prospection pour freelances",
+      "preview": "/rebranding-preview/fr/blog/trouver-clients-freelance-prospection-ia/",
+      "candidate": "/fr/blog/trouver-clients-freelance-prospection-ia/",
+      "production": "https://velksgroup.com/fr/blog/trouver-clients-freelance-prospection-ia/"
+    },
+    {
+      "groupId": "freelance-ai-prospecting",
+      "locale": "es",
+      "title": "¿Cómo encontrar clientes con IA? Guía de prospección para profesionales independientes",
+      "preview": "/rebranding-preview/es/blog/como-encontrar-clientes-ia-prospeccion-freelance/",
+      "candidate": "/es/blog/como-encontrar-clientes-ia-prospeccion-freelance/",
+      "production": "https://velksgroup.com/es/blog/como-encontrar-clientes-ia-prospeccion-freelance/"
     }
   ],
   "services": {

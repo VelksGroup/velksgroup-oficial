@@ -53,7 +53,11 @@ export async function runEditorialAudit({send,call,evaluate,until,go,click,scree
           const searchDocument=await evaluate('performance.timeOrigin');
           await click('.insights-filters button');
           await until('performance.timeOrigin !== '+searchDocument+' && document.readyState !== "loading" && location.search.includes("fardamento")','server-side search document');
-          assert.equal(await evaluate('document.querySelectorAll(".insights-card").length'),1);
+          const matches=await evaluate('[...document.querySelectorAll(".insights-card")].map(card=>card.getAttribute("href"))');
+          assert.deepEqual(matches.toSorted(),[
+            articlePath(locale,'fardamento-personalizado'),
+            articlePath(locale,'bordado-estampagem-logotipo-fardamento'),
+          ].toSorted());
           await go(origin+base+'?q=velks-no-matching-result');
           assert.equal(await evaluate('!!document.querySelector(".insights-empty")'),true);
         }

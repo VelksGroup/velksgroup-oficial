@@ -30,7 +30,7 @@ export const editorialPolicy:Policy = { releaseEnabled:false, autopublish:false 
 export const dateTime = (value:unknown) => typeof value==='string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(value)
   && Number.isFinite(Date.parse(value));
 export const coverPath = (value:unknown):value is string => typeof value==='string'
-  && /^(?:\/insights\/covers\/(?:website-social|workwear|acquisition|after-hours-calls|nfc-reviews|small-business-ai|website-cost|shopfront-signage|search-discoverability|local-service-area|business-cards-nfc-paper|appointment-rescheduling)-(?:640|1600)\.webp|\/insights-media\/[a-f0-9]{64}\.(?:webp|jpg|png))$/.test(value);
+  && /^(?:\/insights\/covers\/(?:website-social|workwear|acquisition|after-hours-calls|nfc-reviews|small-business-ai|website-cost|shopfront-signage|search-discoverability|local-service-area|business-cards-nfc-paper|appointment-rescheduling|ads-qualified-enquiries|workwear-logo-techniques|freelance-ai-prospecting)-(?:640|1600)\.webp|\/insights-media\/[a-f0-9]{64}\.(?:webp|jpg|png))$/.test(value);
 
 export function safeHttps(value:string) {
   try {

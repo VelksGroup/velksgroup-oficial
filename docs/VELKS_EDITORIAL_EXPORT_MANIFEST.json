@@ -671,6 +671,174 @@
         "small": "/insights/covers/appointment-rescheduling-640.webp",
         "alt": "Una recepcionista de taller habla por teléfono mientras consulta la agenda en el portátil."
       }
+    },
+    {
+      "groupId": "ads-qualified-enquiries",
+      "locale": "pt-PT",
+      "slug": "google-ads-contactos-sem-clientes",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:ads-qualified-enquiries:pt-PT",
+      "cover": {
+        "src": "/insights/covers/ads-qualified-enquiries-1600.webp",
+        "small": "/insights/covers/ads-qualified-enquiries-640.webp",
+        "alt": "Dono de uma oficina revê pedidos em papel junto de um portátil."
+      }
+    },
+    {
+      "groupId": "ads-qualified-enquiries",
+      "locale": "en",
+      "slug": "google-ads-leads-no-customers",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:ads-qualified-enquiries:en",
+      "cover": {
+        "src": "/insights/covers/ads-qualified-enquiries-1600.webp",
+        "small": "/insights/covers/ads-qualified-enquiries-640.webp",
+        "alt": "A workshop owner reviews paper enquiries beside a laptop."
+      }
+    },
+    {
+      "groupId": "ads-qualified-enquiries",
+      "locale": "fr",
+      "slug": "google-ads-prospects-sans-clients",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:ads-qualified-enquiries:fr",
+      "cover": {
+        "src": "/insights/covers/ads-qualified-enquiries-1600.webp",
+        "small": "/insights/covers/ads-qualified-enquiries-640.webp",
+        "alt": "Un artisan consulte des demandes sur papier, à côté de son ordinateur portable."
+      }
+    },
+    {
+      "groupId": "ads-qualified-enquiries",
+      "locale": "es",
+      "slug": "google-ads-contactos-sin-clientes",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:ads-qualified-enquiries:es",
+      "cover": {
+        "src": "/insights/covers/ads-qualified-enquiries-1600.webp",
+        "small": "/insights/covers/ads-qualified-enquiries-640.webp",
+        "alt": "El dueño de un taller revisa solicitudes en papel junto a un portátil."
+      }
+    },
+    {
+      "groupId": "workwear-logo-techniques",
+      "locale": "pt-PT",
+      "slug": "bordado-estampagem-logotipo-fardamento",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:workwear-logo-techniques:pt-PT",
+      "cover": {
+        "src": "/insights/covers/workwear-logo-techniques-1600.webp",
+        "small": "/insights/covers/workwear-logo-techniques-640.webp",
+        "alt": "Polo com bordado em relevo junto de uma T-shirt estampada e de uma sweatshirt dobrada."
+      }
+    },
+    {
+      "groupId": "workwear-logo-techniques",
+      "locale": "en",
+      "slug": "embroidery-vs-printing-workwear-logo",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:workwear-logo-techniques:en",
+      "cover": {
+        "src": "/insights/covers/workwear-logo-techniques-1600.webp",
+        "small": "/insights/covers/workwear-logo-techniques-640.webp",
+        "alt": "A textured embroidered polo beside a printed T-shirt and a folded sweatshirt."
+      }
+    },
+    {
+      "groupId": "workwear-logo-techniques",
+      "locale": "fr",
+      "slug": "broderie-ou-impression-logo-vetements-travail",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:workwear-logo-techniques:fr",
+      "cover": {
+        "src": "/insights/covers/workwear-logo-techniques-1600.webp",
+        "small": "/insights/covers/workwear-logo-techniques-640.webp",
+        "alt": "Un polo brodé en relief à côté d’un T-shirt imprimé et d’un sweat plié."
+      }
+    },
+    {
+      "groupId": "workwear-logo-techniques",
+      "locale": "es",
+      "slug": "bordado-o-estampado-logo-ropa-trabajo",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:workwear-logo-techniques:es",
+      "cover": {
+        "src": "/insights/covers/workwear-logo-techniques-1600.webp",
+        "small": "/insights/covers/workwear-logo-techniques-640.webp",
+        "alt": "Un polo con bordado en relieve junto a una camiseta estampada y una sudadera doblada."
+      }
+    },
+    {
+      "groupId": "freelance-ai-prospecting",
+      "locale": "pt-PT",
+      "slug": "como-encontrar-clientes-prospecao-com-ia",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:freelance-ai-prospecting:pt-PT",
+      "cover": {
+        "src": "/insights/covers/freelance-ai-prospecting-1600.webp",
+        "small": "/insights/covers/freelance-ai-prospecting-640.webp",
+        "alt": "Consultora verifica documentos de empresas num escritório com portátil e um ecrã desfocado."
+      }
+    },
+    {
+      "groupId": "freelance-ai-prospecting",
+      "locale": "en",
+      "slug": "how-to-find-clients-ai-prospecting-freelancers",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:freelance-ai-prospecting:en",
+      "cover": {
+        "src": "/insights/covers/freelance-ai-prospecting-1600.webp",
+        "small": "/insights/covers/freelance-ai-prospecting-640.webp",
+        "alt": "A consultant reviews company documents beside a laptop and a blurred screen."
+      }
+    },
+    {
+      "groupId": "freelance-ai-prospecting",
+      "locale": "fr",
+      "slug": "trouver-clients-freelance-prospection-ia",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:freelance-ai-prospecting:fr",
+      "cover": {
+        "src": "/insights/covers/freelance-ai-prospecting-1600.webp",
+        "small": "/insights/covers/freelance-ai-prospecting-640.webp",
+        "alt": "Une consultante vérifie des documents d’entreprise à côté d’un ordinateur et d’un écran flou."
+      }
+    },
+    {
+      "groupId": "freelance-ai-prospecting",
+      "locale": "es",
+      "slug": "como-encontrar-clientes-ia-prospeccion-freelance",
+      "publishedAt": "2026-12-04T13:19:06.000Z",
+      "updatedAt": "2026-12-04T13:19:06.000Z",
+      "revision": 1,
+      "idempotencyKey": "seed:freelance-ai-prospecting:es",
+      "cover": {
+        "src": "/insights/covers/freelance-ai-prospecting-1600.webp",
+        "small": "/insights/covers/freelance-ai-prospecting-640.webp",
+        "alt": "Una consultora revisa documentos de empresas junto a un portátil y una pantalla desenfocada."
+      }
     }
   ],
   "assets": [
@@ -697,6 +865,12 @@
     "/insights/covers/business-cards-nfc-paper-1600.webp",
     "/insights/covers/business-cards-nfc-paper-640.webp",
     "/insights/covers/appointment-rescheduling-1600.webp",
-    "/insights/covers/appointment-rescheduling-640.webp"
+    "/insights/covers/appointment-rescheduling-640.webp",
+    "/insights/covers/ads-qualified-enquiries-1600.webp",
+    "/insights/covers/ads-qualified-enquiries-640.webp",
+    "/insights/covers/workwear-logo-techniques-1600.webp",
+    "/insights/covers/workwear-logo-techniques-640.webp",
+    "/insights/covers/freelance-ai-prospecting-1600.webp",
+    "/insights/covers/freelance-ai-prospecting-640.webp"
   ]
 }

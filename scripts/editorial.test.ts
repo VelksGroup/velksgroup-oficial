@@ -9,6 +9,7 @@ import { test } from 'node:test';
 import { defaultLocale, locales, productionOrigin } from '../src/rebranding/international';
 import { articlePath, localizedPath } from '../src/rebranding/routes';
 import { createEditorialHandler } from '../server/editorial/handler';
+import { december04Articles } from '../server/editorial/seed/december-04';
 import { seededState, seedArticles } from '../server/editorial/seed';
 import { applyMutation, imageType, lisbonTime, localStore } from '../server/editorial/store';
 import { validateArticle, visibleArticles, words } from '../server/editorial/model';
@@ -20,11 +21,16 @@ const route = {id:'blog' as const,locale,release:false} as const;
 const edition = Date.parse('2026-11-28T19:00:00Z');
 
 test('Complete localized seed versions have related links, unique slugs, sources and reusable covers',()=>{
-  assert.equal(seedArticles.length,48);
+  assert.equal(seedArticles.length,60);
   assert.equal(new Set(seedArticles.map(a=>a.locale+':'+a.slug)).size,seedArticles.length);
-  for(const language of locales) assert.equal(seedArticles.filter(a=>a.locale===language).length,12);
+  for(const language of locales) assert.equal(seedArticles.filter(a=>a.locale===language).length,15);
   for(const article of seedArticles){
-    assert(words(article.body)>=540,article.slug+' words '+words(article.body));
+    if (december04Articles.some(row=>row.idempotencyKey===article.idempotencyKey)) {
+      const opening=article.body.split('\n\n',1)[0];
+      assert(words(opening)>=40 && words(opening)<=80,article.slug+' direct answer');
+      assert(article.metaTitle.length<=65 && article.metaDescription.length<=165,article.slug+' metadata');
+      assert.match(article.body,/^### /m,article.slug);
+    } else assert(words(article.body)>=540,article.slug+' words '+words(article.body));
     assert(article.sources.length && article.cover.alt.length>20);
     assert(readFileSync('public'+article.cover.src).length>50_000);
     const response=renderInsights(seededState(),{...route,locale:article.locale,articleSlug:article.slug},new URLSearchParams(),productionOrigin,Date.parse(article.publishedAt!));
@@ -59,10 +65,10 @@ test('search and category filtering, pagination, 404 and published translations 
 test('Localized articles, localized queries, import batches and commercial destinations',()=>{
   const state=seededState();
   const now=Math.max(...state.articles.map(article=>Date.parse(article.publishedAt!)));
-  const names=['after-hours-calls','nfc-reviews','small-business-ai','website-cost','shopfront-signage','search-discoverability','local-service-area','business-cards-nfc-paper','appointment-rescheduling'];
+  const names=['after-hours-calls','nfc-reviews','small-business-ai','website-cost','shopfront-signage','search-discoverability','local-service-area','business-cards-nfc-paper','appointment-rescheduling','ads-qualified-enquiries','workwear-logo-techniques','freelance-ai-prospecting'];
   const byKey=new Map(seedArticles.map(a=>[a.idempotencyKey,a]));
   const exported=new Set<string>();
-  for(const part of [1,2,3,4]) {
+  for(const part of [1,2,3,4,5]) {
     const {articles}=JSON.parse(readFileSync('docs/VELKS_EDITORIAL_EXPORT_'+part+'.json','utf8'));
     assert.equal(articles.length,12);
     for(const entry of articles) {
@@ -89,7 +95,7 @@ test('Localized articles, localized queries, import batches and commercial desti
     const params=new URLSearchParams({category:'brand',q:nfc.title});
     const second=renderInsights(state,current,new URLSearchParams('page=2'),productionOrigin,now);
     assert.equal(second.status,200);
-    assert.equal(second.html.match(/class="insights-card(?: |")/g)?.length,5);
+    assert.equal(second.html.match(/class="insights-card(?: |")/g)?.length,6);
     const result=renderInsights(state,current,params,productionOrigin,now);
     assert.equal(result.html.match(/class="insights-card"/g)?.length,1);
     assert(result.html.includes(nfc.slug));

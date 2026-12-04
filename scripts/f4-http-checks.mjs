@@ -128,7 +128,7 @@ try{
     const base=localizedPath('blog',locale,release);
     const article=seedArticles.find(x=>x.groupId==='shopfront-signage'&&x.locale===locale);
     for(const [path,expected,count] of [
-      [base+'?page=2',200,5],
+      [base+'?page=2',200,6],
       [base+'?category=brand&q='+encodeURIComponent(article.tags[0]),200,null],
       [base+'?q=velks-no-results-anywhere',200,0],
       [base+'?page=37',404,0],
@@ -139,7 +139,8 @@ try{
       const html=await r.text();
       if(count!==null) assert.equal([...html.matchAll(/class="insights-card(?: |")/g)].length,count,path);
       if(path.includes('category=brand')) assert(html.includes(article.slug),path);
-      if(!path.endsWith('page=2')) assert.match(r.headers.get('x-robots-tag')??'',/noindex, nofollow/);
+      if(path.endsWith('/inexistente-f4/') && release) assert.match(html,/<meta name="robots" content="noindex, nofollow">/,path);
+      else if(!path.endsWith('page=2')) assert.match(r.headers.get('x-robots-tag')??'',/noindex, nofollow/,path);
       results.queries.push({path,status:r.status});
     }
   }
